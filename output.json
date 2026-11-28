@@ -1,6 +1,282 @@
 {
-  "last_run": "2026-11-27T17:46:53.717196+00:00",
+  "last_run": "2026-11-28T16:31:59.995659+00:00",
   "entries": [
+    {
+      "title": "Riordan & Caleb Laurenson - Beat The Street | Deep Tech House",
+      "link": "https://www.youtube.com/watch?v=iLb2WFTfi4E",
+      "published": "2026-11-27T18:00:02+00:00",
+      "published_iso": "2026-11-27T18:00:02+00:00",
+      "source": "blanc",
+      "genres": [
+        "Electronic/Dance"
+      ],
+      "artist": "Riordan & Caleb Laurenson",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "iLb2WFTfi4E"
+      },
+      "scanned_at": "2026-11-28T16:28:27.685515+00:00"
+    },
+    {
+      "title": "cowboy bebop 🚬  jazzhop mix",
+      "link": "https://www.youtube.com/watch?v=JHkZdKo60Jw",
+      "published": "2026-11-28T02:27:38+00:00",
+      "published_iso": "2026-11-28T02:27:38+00:00",
+      "source": "Ambition",
+      "genres": [
+        "Jazz"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "JHkZdKo60Jw"
+      },
+      "scanned_at": "2026-11-28T16:28:26.849059+00:00"
+    },
+    {
+      "title": "Johan Agebjörn & Dana Jean Phoenix - Will You Be Home For Christmas",
+      "link": "https://www.youtube.com/watch?v=vHLql3u7InU",
+      "published": "2026-11-27T20:00:11+00:00",
+      "published_iso": "2026-11-27T20:00:11+00:00",
+      "source": "NewRetroWave",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "vHLql3u7InU"
+      },
+      "scanned_at": "2026-11-28T16:27:57.018278+00:00"
+    },
+    {
+      "title": "Watch Goo Goo Dolls’ Complete NFL Halftime Show",
+      "link": "https://www.rollingstone.com/music/music-news/goo-goo-dolls-complete-nfl-halftime-show-iris-slide-1235665349/",
+      "published": "Fri, 27 Nov 2026 19:58:36 +0000",
+      "published_iso": "2026-11-27T19:58:36+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:23.626690+00:00"
+    },
+    {
+      "title": "Raye Opens Macy’s Thanksgiving Day Parade With ‘Joy’",
+      "link": "https://www.rollingstone.com/music/music-news/raye-macys-thanksgiving-day-parade-amma-absolutely-1235664291/",
+      "published": "Sat, 28 Nov 2026 14:39:44 +0000",
+      "published_iso": "2026-11-28T14:39:44+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:23.626635+00:00"
+    },
+    {
+      "title": "Duane Betts Finally Learns to Roll With Life’s Punches",
+      "link": "https://www.rollingstone.com/music/music-features/duane-allman-interview-isle-of-hope-album-1235664631/",
+      "published": "Sat, 28 Nov 2026 15:00:00 +0000",
+      "published_iso": "2026-11-28T15:00:00+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:23.626581+00:00"
+    },
+    {
+      "title": "Queen Latifah Performs ‘U.N.I.T.Y.’ at Thanksgiving Day Parade",
+      "link": "https://www.rollingstone.com/music/music-news/queen-latifah-thanksgiving-day-parade-1235664206/",
+      "published": "Sat, 28 Nov 2026 16:20:21 +0000",
+      "published_iso": "2026-11-28T16:20:21+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Rock"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:23.626515+00:00"
+    },
+    {
+      "title": "Mad Cool unveils huge first wave of artists for 2027",
+      "link": "https://diymag.com/news/mad-cool-by-zurich-festival-2027-lineup",
+      "published": "Fri, 27 Nov 2026 13:00:00 +0000",
+      "published_iso": "2026-11-27T13:00:00+00:00",
+      "source": "DIY Magazine",
+      "genres": [
+        "Indie"
+      ],
+      "artist": "Mad Cool",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:23.452536+00:00"
+    },
+    {
+      "title": "Ticketmaster Launches Black Friday 2026 Sale",
+      "link": "https://consequence.net/2026/11/ticketmaster-black-friday-2026-sale/",
+      "published": "Fri, 27 Nov 2026 19:39:16 +0000",
+      "published_iso": "2026-11-27T19:39:16+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Ticketmaster",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:22.065032+00:00"
+    },
+    {
+      "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
+      "link": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
+      "published": "Sat, 28 Nov 2026 15:37:47 +0000",
+      "published_iso": "2026-11-28T15:37:47+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:22.064968+00:00"
+    },
+    {
+      "title": "“Small group of organised criminals” sought over Don Toliver show evacuation at Manchester’s Co-op Live",
+      "link": "https://www.nme.com/news/music/small-group-organised-criminals-don-toliver-evacuation-manchesters-co-op-live-3977184",
+      "published": "Sat, 28 Nov 2026 08:36:57 +0000",
+      "published_iso": "2026-11-28T08:36:57+00:00",
+      "source": "NME",
+      "genres": [
+        "Hip-Hop/Rap"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:21.654788+00:00"
+    },
+    {
+      "title": "Former Buzzcocks drummer Phil Barker dies aged 61",
+      "link": "https://www.nme.com/news/music/former-buzzcocks-drummer-phil-barker-dies-aged-61-3977188",
+      "published": "Sat, 28 Nov 2026 09:32:06 +0000",
+      "published_iso": "2026-11-28T09:32:06+00:00",
+      "source": "NME",
+      "genres": [
+        "Punk"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:21.654695+00:00"
+    },
+    {
+      "title": "Lost Daft Punk mix from 1997 discovered, restored and released: “It’s nice to make people happy”",
+      "link": "https://www.nme.com/news/music/lost-daft-punk-mix-1997-discovered-restored-and-released-3977192",
+      "published": "Sat, 28 Nov 2026 10:38:50 +0000",
+      "published_iso": "2026-11-28T10:38:50+00:00",
+      "source": "NME",
+      "genres": [
+        "Punk"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:21.654616+00:00"
+    },
+    {
+      "title": "Morrissey writes to Queen Mary University to end “grotesque” sepsis experiments on mice",
+      "link": "https://www.nme.com/news/music/morrissey-queen-mary-university-end-grotesque-sepsis-experiments-mice-3977196",
+      "published": "Sat, 28 Nov 2026 11:41:31 +0000",
+      "published_iso": "2026-11-28T11:41:31+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:21.654517+00:00"
+    },
+    {
+      "title": "Double Virgo – “City Zen”",
+      "link": "https://stereogum.com/2522115/double-virgo-city-zen/music/",
+      "published": "Fri, 27 Nov 2026 18:05:25 +0000",
+      "published_iso": "2026-11-27T18:05:25+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Double Virgo",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:21.031543+00:00"
+    },
+    {
+      "title": "Dating – “Lesbians”",
+      "link": "https://stereogum.com/2522123/dating-lesbians/music/",
+      "published": "Fri, 27 Nov 2026 18:59:17 +0000",
+      "published_iso": "2026-11-27T18:59:17+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Dating",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:21.031486+00:00"
+    },
+    {
+      "title": "Listen To Torture Methods’ Bewitching Dark Realities For The Quasi-Angelic",
+      "link": "https://stereogum.com/2522132/listen-to-torture-methods-bewitching-dark-realities-for-the-quasi-angelic/music/",
+      "published": "Fri, 27 Nov 2026 19:41:37 +0000",
+      "published_iso": "2026-11-27T19:41:37+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:21.031423+00:00"
+    },
+    {
+      "title": "John Carpenter Will Give “Piece Of Shit” William Shatner Another Chance To Greet Him",
+      "link": "https://stereogum.com/2522275/john-carpenter-will-give-piece-of-shit-william-shatner-another-chance-to-greet-him/news/",
+      "published": "Sat, 28 Nov 2026 14:02:23 +0000",
+      "published_iso": "2026-11-28T14:02:23+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:21.031347+00:00"
+    },
+    {
+      "title": "Oathbreaker Share Previously Unreleased Cocteau Twins Cover",
+      "link": "https://stereogum.com/2522279/oathbreaker-share-previously-unreleased-cocteau-twins-cover/music/",
+      "published": "Sat, 28 Nov 2026 14:14:18 +0000",
+      "published_iso": "2026-11-28T14:14:18+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Oathbreaker",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-11-28T16:26:21.031258+00:00"
+    },
     {
       "title": "This List Broke Me a Little Bit",
       "link": "https://www.youtube.com/watch?v=HWIdMsDEkBk",
@@ -27507,34 +27783,6 @@
       "scanned_at": "2026-11-02T17:29:21.144159+00:00"
     },
     {
-      "title": "Massive Attack and The Chemical Brothers for Pohoda 2027",
-      "link": "https://diymag.com/news/massive-attack-and-the-chemical-brothers-for-pohoda-2027",
-      "published": "Thu, 29 Oct 2026 14:20:00 +0000",
-      "published_iso": "2026-10-29T14:20:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:20.144841+00:00"
-    },
-    {
-      "title": "Primavera Sound Porto to host Fontaines DC, Hayley Williams, Chvrches and more",
-      "link": "https://diymag.com/news/primavera-sound-porto-to-host-fontaines-dc-hayley-williams-chvrches-and-more",
-      "published": "Thu, 29 Oct 2026 14:45:00 +0000",
-      "published_iso": "2026-10-29T14:45:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:20.144799+00:00"
-    },
-    {
       "title": "Rock Werchter adds Turnstile and Massive Attack to 2027 lineup&nbsp;",
       "link": "https://diymag.com/news/belgium-rock-werchter-festival-turnstile-massive-attack-2027-lineup",
       "published": "Mon, 02 Nov 2026 11:52:00 +0000",
@@ -29781,23 +30029,6 @@
       "scanned_at": "2026-10-30T14:39:29.855832+00:00"
     },
     {
-      "title": "Basajan - Full Performance (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=YdSY5DPq9n4",
-      "published": "2026-10-29T15:00:19+00:00",
-      "published_iso": "2026-10-29T15:00:19+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Basajan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "YdSY5DPq9n4"
-      },
-      "scanned_at": "2026-10-30T14:39:03.093929+00:00"
-    },
-    {
       "title": "Russian Circles - Harper Lewis (Live on KEXP)",
       "link": "https://www.youtube.com/watch?v=_rsT45DtcAI",
       "published": "2026-10-30T11:00:18+00:00",
@@ -30187,20 +30418,6 @@
       "scanned_at": "2026-10-30T14:38:01.427437+00:00"
     },
     {
-      "title": "Get To Know… Die Twice&nbsp;",
-      "link": "https://diymag.com/interview/get-to-know-die-twice",
-      "published": "Thu, 29 Oct 2026 12:00:00 +0000",
-      "published_iso": "2026-10-29T12:00:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:38:00.555085+00:00"
-    },
-    {
       "title": "Rachel Chinouriri: Change Of Tune",
       "link": "https://diymag.com/in-deep/rachel-chinouriri-i-think-i-spoke-too-soon-diy-in-deep",
       "published": "Thu, 29 Oct 2026 17:00:00 +0000",
@@ -30439,34 +30656,6 @@
       "scanned_at": "2026-10-30T14:37:56.858222+00:00"
     },
     {
-      "title": "Listen to a FADER Mix from Panda Bear and Sonic Boom",
-      "link": "https://www.thefader.com/2026/10/29/panda-bear-sonic-boom-fader-mix",
-      "published": "Thu, 29 Oct 2026 10:41:35 -0400",
-      "published_iso": "2026-10-29T14:41:35+00:00",
-      "source": "The Fader",
-      "genres": [
-        "Hip-Hop/Pop"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:37:56.680969+00:00"
-    },
-    {
-      "title": "Worldpeace DMT announce 20-date U.S. tour",
-      "link": "https://www.thefader.com/2026/10/29/worldpeace-dmt-announce-20-date-us-tour",
-      "published": "Thu, 29 Oct 2026 12:29:13 -0400",
-      "published_iso": "2026-10-29T16:29:13+00:00",
-      "source": "The Fader",
-      "genres": [
-        "Hip-Hop/Pop"
-      ],
-      "artist": "Worldpeace DMT",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:37:56.680915+00:00"
-    },
-    {
       "title": "Katseye extends sold-out “Wildworld Tour” with 11 shows in 2027",
       "link": "https://www.thefader.com/2026/10/29/katseye-wildworld-tour-2027-asia-australia-nz",
       "published": "Thu, 29 Oct 2026 15:00:31 -0400",
@@ -30493,20 +30682,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-10-30T14:37:56.680804+00:00"
-    },
-    {
-      "title": "Family row breaks out over George Michael items up for auction – including iconic ‘Faith’ guitar",
-      "link": "https://www.nme.com/news/music/family-row-breaks-out-over-george-michael-items-up-for-auction-faith-guitar-3974573?utm_source=rss&utm_medium=rss&utm_campaign=family-row-breaks-out-over-george-michael-items-up-for-auction-faith-guitar",
-      "published": "Thu, 29 Oct 2026 15:51:35 +0000",
-      "published_iso": "2026-10-29T15:51:35+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:37:56.488682+00:00"
     },
     {
       "title": "As The Strokes wrapped up their European tour, Nick Valensi joined Duran Duran on stage in Paris",
@@ -30591,76 +30766,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-10-30T14:37:56.488093+00:00"
-    },
-    {
-      "title": "Sphere Coming To Maryland",
-      "link": "https://stereogum.com/2515937/sphere-coming-to-maryland/news/",
-      "published": "Thu, 29 Oct 2026 14:36:44 +0000",
-      "published_iso": "2026-10-29T14:36:44+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:37:55.929462+00:00"
-    },
-    {
-      "title": "Hasan Piker Explains Damon Albarn Meetup At Gorillaz Show",
-      "link": "https://stereogum.com/2515949/hasan-piker-explains-damon-albarn-meetup-at-gorillaz-show/news/",
-      "published": "Thu, 29 Oct 2026 15:36:53 +0000",
-      "published_iso": "2026-10-29T15:36:53+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:37:55.929417+00:00"
-    },
-    {
-      "title": "Merry Halloween: A Scarily Early Guide To This Year’s New Christmas Albums",
-      "link": "https://stereogum.com/2515875/merry-halloween-a-scarily-early-guide-to-this-years-new-christmas-albums/lists/album-list/",
-      "published": "Thu, 29 Oct 2026 16:03:18 +0000",
-      "published_iso": "2026-10-29T16:03:18+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:37:55.929361+00:00"
-    },
-    {
-      "title": "Caroline Polachek Phones It In For Angèle’s US TV Debut",
-      "link": "https://stereogum.com/2515964/caroline-polachek-phones-it-in-for-angeles-us-tv-debut/news/",
-      "published": "Thu, 29 Oct 2026 16:16:34 +0000",
-      "published_iso": "2026-10-29T16:16:34+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Caroline Polachek Phones It In For Angèle’s US TV",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:37:55.929295+00:00"
-    },
-    {
-      "title": "Frost Children Made Some Dubstep With IShowSpeed",
-      "link": "https://stereogum.com/2515971/frost-children-made-some-dubstep-with-ishowspeed/music/",
-      "published": "Thu, 29 Oct 2026 16:23:41 +0000",
-      "published_iso": "2026-10-29T16:23:41+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:37:55.929235+00:00"
     },
     {
       "title": "Bryan Adams Drops Another Trump Diss Track And This One Mentions The Epstein Files",
@@ -30860,20 +30965,6 @@
       "scanned_at": "2026-10-30T14:37:55.928328+00:00"
     },
     {
-      "title": "Junior Boys Return With New Album The Gore",
-      "link": "https://pitchfork.com/story/junior-boys-return-with-new-album-the-gore/",
-      "published": "Thu, 29 Oct 2026 15:16:52 +0000",
-      "published_iso": "2026-10-29T15:16:52+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Junior Boys",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-30T14:37:55.669550+00:00"
-    },
-    {
       "title": "Nick Valensi Is Busy Playing With Everyone But the Strokes",
       "link": "https://pitchfork.com/story/nick-valensi-is-busy-playing-with-everyone-but-the-strokes/",
       "published": "Thu, 29 Oct 2026 16:46:28 +0000",
@@ -30928,881 +31019,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-10-30T14:37:55.669316+00:00"
-    },
-    {
-      "title": "SHUT UP BILLY",
-      "link": "https://www.youtube.com/watch?v=sRbV3fwn7N4",
-      "published": "2026-10-29T10:01:21+00:00",
-      "published_iso": "2026-10-29T10:01:21+00:00",
-      "source": "fantano",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "sRbV3fwn7N4"
-      },
-      "scanned_at": "2026-10-29T14:46:35.828507+00:00"
-    },
-    {
-      "title": "ADMNTi - GigaHertZ",
-      "link": "https://www.youtube.com/watch?v=WKbete1uYsA",
-      "published": "2026-10-28T18:00:04+00:00",
-      "published_iso": "2026-10-28T18:00:04+00:00",
-      "source": "blanc",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "ADMNTi",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "WKbete1uYsA"
-      },
-      "scanned_at": "2026-10-29T14:44:19.855541+00:00"
-    },
-    {
-      "title": "Dungeon Sessions: N8NOFACE - My Life In LA",
-      "link": "https://www.youtube.com/watch?v=_9hZjhB_rvs",
-      "published": "2026-10-28T18:59:18+00:00",
-      "published_iso": "2026-10-28T18:59:18+00:00",
-      "source": "Stones Throw",
-      "genres": [
-        "Hip-Hop/Rap"
-      ],
-      "artist": "Dungeon Sessions",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "_9hZjhB_rvs"
-      },
-      "scanned_at": "2026-10-29T14:44:08.144574+00:00"
-    },
-    {
-      "title": "ChatterDemon - Seven Gates",
-      "link": "https://www.youtube.com/watch?v=97kgHFzGjmE",
-      "published": "2026-10-28T20:50:56+00:00",
-      "published_iso": "2026-10-28T20:50:56+00:00",
-      "source": "NewRetroWave",
-      "genres": [
-        "Emo"
-      ],
-      "artist": "ChatterDemon",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "97kgHFzGjmE"
-      },
-      "scanned_at": "2026-10-29T14:43:54.151456+00:00"
-    },
-    {
-      "title": "Basajan - Nadoman (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=vHVPpmSYWbc",
-      "published": "2026-10-29T11:00:11+00:00",
-      "published_iso": "2026-10-29T11:00:11+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Basajan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "vHVPpmSYWbc"
-      },
-      "scanned_at": "2026-10-29T14:43:13.068170+00:00"
-    },
-    {
-      "title": "Basajan - Pileuleuyan / Uleman (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=nto3RG0_EDo",
-      "published": "2026-10-29T11:00:13+00:00",
-      "published_iso": "2026-10-29T11:00:13+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Basajan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "nto3RG0_EDo"
-      },
-      "scanned_at": "2026-10-29T14:43:12.895969+00:00"
-    },
-    {
-      "title": "Basajan - Budak Leutik Bisa Ngapung (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=SFeLVXqLLeQ",
-      "published": "2026-10-29T11:00:19+00:00",
-      "published_iso": "2026-10-29T11:00:19+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Basajan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "SFeLVXqLLeQ"
-      },
-      "scanned_at": "2026-10-29T14:43:12.725908+00:00"
-    },
-    {
-      "title": "Basajan - Panonpoé (Live on KEXP) (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=8-FkJpU3JqY",
-      "published": "2026-10-29T11:00:36+00:00",
-      "published_iso": "2026-10-29T11:00:36+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Basajan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "8-FkJpU3JqY"
-      },
-      "scanned_at": "2026-10-29T14:43:12.525540+00:00"
-    },
-    {
-      "title": "Basajan - Waas (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=MJYbHo6VG_c",
-      "published": "2026-10-29T13:00:29+00:00",
-      "published_iso": "2026-10-29T13:00:29+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Basajan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "MJYbHo6VG_c"
-      },
-      "scanned_at": "2026-10-29T14:43:12.347595+00:00"
-    },
-    {
-      "title": "KEXP Facilities Manager Barry Vail on Nappy Nina and Having a “Good Ass Day”",
-      "link": "https://omny.fm/shows/kexp-song-of-the-day/kexp-facilities-manager-barry-vail-on-nappy-nina-and-having-a-good-ass-day",
-      "published": "Thu, 29 Oct 2026 07:00:00 +0000",
-      "published_iso": "2026-10-29T07:00:00+00:00",
-      "source": "KEXP (In Our Headphones)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "audio",
-        "url": "https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/4a58477a-2135-40f1-b8ef-b4f10127743d/audio.mp3?utm_source=Podcast&in_playlist=4ac1c451-4315-4096-ab9b-aa40002038c4"
-      },
-      "scanned_at": "2026-10-29T14:42:50.828479+00:00"
-    },
-    {
-      "title": "Therapy Helped Jim James So Much, He Wrote a Book About His Breakthroughs",
-      "link": "https://www.rollingstone.com/music/music-news/my-morning-jacket-jim-james-memoir-one-wonders-1235649311/",
-      "published": "Wed, 28 Oct 2026 18:23:15 +0000",
-      "published_iso": "2026-10-28T18:23:15+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Emo"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:08.059391+00:00"
-    },
-    {
-      "title": "The Beach Boys Canceled Another Show. A John Stamos Spinoff Group Is Taking Their Spot",
-      "link": "https://www.rollingstone.com/music/music-news/beach-boys-pull-out-john-stamos-california-sound-1235649359/",
-      "published": "Wed, 28 Oct 2026 18:50:41 +0000",
-      "published_iso": "2026-10-28T18:50:41+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:08.059347+00:00"
-    },
-    {
-      "title": "My Chemical Romance Waves White Flag in Dallas Cowboys Cheerleader Flap: ‘Agreement Reached’",
-      "link": "https://www.rollingstone.com/music/music-news/my-chemical-romance-dallas-cowboys-cheerleaders-lawsuit-1235648369/",
-      "published": "Wed, 28 Oct 2026 22:56:24 +0000",
-      "published_iso": "2026-10-28T22:56:24+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:08.059299+00:00"
-    },
-    {
-      "title": "Becky G Remembers ‘True Legend’ Dolores Huerta: ‘Knowing You is One of My Life’s Greatest Joys’",
-      "link": "https://www.rollingstone.com/music/music-news/dolores-huerta-becky-g-tribute-1235649527/",
-      "published": "Thu, 29 Oct 2026 00:51:39 +0000",
-      "published_iso": "2026-10-29T00:51:39+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:08.059251+00:00"
-    },
-    {
-      "title": "Paris Jackson Calls Estate Executor’s $109 Million Fee Request ‘Offensive,’ Seeks Reduction",
-      "link": "https://www.rollingstone.com/music/music-news/michael-jackson-paris-estate-john-branca-pay-dispute-1235649557/",
-      "published": "Thu, 29 Oct 2026 04:07:00 +0000",
-      "published_iso": "2026-10-29T04:07:00+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:08.059206+00:00"
-    },
-    {
-      "title": "How Dropkick Murphys Became Punk’s Loudest Anti-Trump Voice",
-      "link": "https://www.rollingstone.com/music/music-features/dropkick-murphys-boston-punk-anti-trump-interview-1235648956/",
-      "published": "Thu, 29 Oct 2026 13:00:00 +0000",
-      "published_iso": "2026-10-29T13:00:00+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Punk",
-        "Ambient/Experimental"
-      ],
-      "artist": "How Dropkick Murphys Became Punk’s Loudest Anti",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:08.059160+00:00"
-    },
-    {
-      "title": "Noah Kahan Will Be Playing Even Bigger Stadiums Next Year",
-      "link": "https://www.rollingstone.com/music/music-news/noah-kahan-the-great-divide-2027-tour-dates-1235649440/",
-      "published": "Thu, 29 Oct 2026 14:00:00 +0000",
-      "published_iso": "2026-10-29T14:00:00+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:08.059114+00:00"
-    },
-    {
-      "title": "George Michael at His Eighties Pop Peak: See Photos From ‘The Faith Tour’",
-      "link": "https://www.rollingstone.com/music/music-pictures/george-michael-faith-tour-documentary-photos-1235597764/",
-      "published": "Thu, 29 Oct 2026 14:00:34 +0000",
-      "published_iso": "2026-10-29T14:00:34+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Pop"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:08.059067+00:00"
-    },
-    {
-      "title": "DIIV Announce 2027 World Tour, Share New Single “Dare Me”: Stream",
-      "link": "https://consequence.net/2026/10/diiv-2027-world-tour-new-single-dare-me/",
-      "published": "Wed, 28 Oct 2026 18:32:00 +0000",
-      "published_iso": "2026-10-28T18:32:00+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "DIIV",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.867301+00:00"
-    },
-    {
-      "title": "The Chats Announce New Album Half Cut, Unleash “Off It”: Stream",
-      "link": "https://consequence.net/2026/10/the-chats-new-album-half-cut/",
-      "published": "Wed, 28 Oct 2026 19:15:13 +0000",
-      "published_iso": "2026-10-28T19:15:13+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Punk"
-      ],
-      "artist": "The Chats",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.867253+00:00"
-    },
-    {
-      "title": "Everything But The Girl Announce New Album Blue Reservoir, Share “Young and Dumb”",
-      "link": "https://consequence.net/2026/10/everything-but-the-girl-young-and-dumb/",
-      "published": "Wed, 28 Oct 2026 19:51:37 +0000",
-      "published_iso": "2026-10-28T19:51:37+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Everything But The Girl",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.867207+00:00"
-    },
-    {
-      "title": "Queens of the Stone Age Unveil New Single “Run Away from the Mob”: Stream",
-      "link": "https://consequence.net/2026/10/queens-of-the-stone-age-run-away-from-the-mob/",
-      "published": "Wed, 28 Oct 2026 20:12:54 +0000",
-      "published_iso": "2026-10-28T20:12:54+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Queens of the Stone Age",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.867155+00:00"
-    },
-    {
-      "title": "Kid Rock and Eminem’s New Song Fails to Bring People Together, at Least on the Charts",
-      "link": "https://consequence.net/2026/10/kid-rock-and-eminems-new-song-fails-to-bring-people-together-at-least-on-the-charts/",
-      "published": "Wed, 28 Oct 2026 20:22:00 +0000",
-      "published_iso": "2026-10-28T20:22:00+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.867105+00:00"
-    },
-    {
-      "title": "Spanish Punk Band Airbag Loved Weezer So Much They Played Entire Sets of Covers in Their Early Years: “We Wanted to Be Like Them”",
-      "link": "https://consequence.net/2026/10/spanish-punk-rock-airbag-covers-weezer/",
-      "published": "Wed, 28 Oct 2026 20:40:35 +0000",
-      "published_iso": "2026-10-28T20:40:35+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Punk",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.867037+00:00"
-    },
-    {
-      "title": "John Stamos Unveils California Sound as Mike Love’s Health Issues Cloud The Beach Boys’ Future",
-      "link": "https://consequence.net/2026/10/john-stamos-california-sound-beach-boys-wo-mike-love/",
-      "published": "Wed, 28 Oct 2026 20:48:28 +0000",
-      "published_iso": "2026-10-28T20:48:28+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Classical"
-      ],
-      "artist": "John Stamos",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.866970+00:00"
-    },
-    {
-      "title": "South Park Reveals New Grand Theft Auto VI Gameplay Footage",
-      "link": "https://consequence.net/2026/10/south-park-reveals-new-grand-theft-auto-vi-gameplay-footage/",
-      "published": "Thu, 29 Oct 2026 10:43:40 +0000",
-      "published_iso": "2026-10-29T10:43:40+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "South Park",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.866913+00:00"
-    },
-    {
-      "title": "U2 Bringing “The Greatest Show On Earth World Tour” to the UK and Europe",
-      "link": "https://consequence.net/2026/10/u2-uk-europe-the-greatest-show-on-earth-world-tour/",
-      "published": "Thu, 29 Oct 2026 12:37:45 +0000",
-      "published_iso": "2026-10-29T12:37:45+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.866850+00:00"
-    },
-    {
-      "title": "Justice Recruit Gesaffelstein for New GTA 6 Song “Pusher”: Stream",
-      "link": "https://consequence.net/2026/10/justice-gesaffelstein-pusher-gta-6-stream/",
-      "published": "Thu, 29 Oct 2026 13:27:06 +0000",
-      "published_iso": "2026-10-29T13:27:06+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Justice",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.866789+00:00"
-    },
-    {
-      "title": "Noah Kahan Announces Massive 2027 Stadium Tour",
-      "link": "https://consequence.net/2026/10/noah-kahan-2027-stadium-tour/",
-      "published": "Thu, 29 Oct 2026 14:00:35 +0000",
-      "published_iso": "2026-10-29T14:00:35+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Noah Kahan",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.866739+00:00"
-    },
-    {
-      "title": "Guitarricadelafuente Teases New Album After Oscar-Buzzed Acting Debut Revealed “A New Poetic Way” to Write Songs",
-      "link": "https://consequence.net/2026/10/guitarricadelafuente-acting-debut-new-way-write-songs/",
-      "published": "Thu, 29 Oct 2026 14:13:11 +0000",
-      "published_iso": "2026-10-29T14:13:11+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Guitarricadelafuente",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.866695+00:00"
-    },
-    {
-      "title": "The Dune 3 Popcorn Bucket: Built for Double Popcorn Penetration",
-      "link": "https://consequence.net/2026/10/the-dune-3-popcorn-bucket/",
-      "published": "Thu, 29 Oct 2026 14:23:26 +0000",
-      "published_iso": "2026-10-29T14:23:26+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.866636+00:00"
-    },
-    {
-      "title": "Benedict Cumberbatch and Michael Bay Are Stuttering Messes in First Cunk on Cinema Trailer: Watch",
-      "link": "https://consequence.net/2026/10/cunk-on-cinema-trailer-diane-morgan/",
-      "published": "Thu, 29 Oct 2026 14:30:32 +0000",
-      "published_iso": "2026-10-29T14:30:32+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.866583+00:00"
-    },
-    {
-      "title": "Haywire Play Wild Pop-Up Show in Times Square That Gets Shut Down by NYPD: Watch",
-      "link": "https://consequence.net/2026/10/haywire-times-square-nypd/",
-      "published": "Thu, 29 Oct 2026 14:40:07 +0000",
-      "published_iso": "2026-10-29T14:40:07+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Punk"
-      ],
-      "artist": "Haywire Play Wild Pop",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.866518+00:00"
-    },
-    {
-      "title": "Dead Man’s Bones’s “Lost In The Night” and other songs you need right now",
-      "link": "https://www.thefader.com/2026/10/28/songs-you-need-in-your-life-october-28-2026",
-      "published": "Wed, 28 Oct 2026 14:18:21 -0400",
-      "published_iso": "2026-10-28T18:18:21+00:00",
-      "source": "The Fader",
-      "genres": [
-        "Hip-Hop/Pop"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.608522+00:00"
-    },
-    {
-      "title": "Holidays in United States bend the boundaries of midwest emo",
-      "link": "https://www.thefader.com/2026/10/28/holidays-in-united-states-interview-midwest-emo-how-count-five-",
-      "published": "Wed, 28 Oct 2026 15:25:19 -0400",
-      "published_iso": "2026-10-28T19:25:19+00:00",
-      "source": "The Fader",
-      "genres": [
-        "Emo",
-        "Alternative/Indie",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.608477+00:00"
-    },
-    {
-      "title": "We celebrated 20 years of Amy Winehouse and Back To Black",
-      "link": "https://www.thefader.com/2026/10/28/amy-winehouse-back-to-black-20-anniversary-event-photo",
-      "published": "Wed, 28 Oct 2026 17:07:34 -0400",
-      "published_iso": "2026-10-28T21:07:34+00:00",
-      "source": "The Fader",
-      "genres": [
-        "Hip-Hop/Pop"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.608426+00:00"
-    },
-    {
-      "title": "The ‘NME The Cover 2025-2026’ coffee table book is now on sale – don’t miss the launch discount",
-      "link": "https://www.nme.com/news/music/nme-the-cover-2025-2026-book-on-sale-how-to-buy-3974497?utm_source=rss&utm_medium=rss&utm_campaign=nme-the-cover-2025-2026-book-on-sale-how-to-buy",
-      "published": "Thu, 29 Oct 2026 08:00:23 +0000",
-      "published_iso": "2026-10-29T08:00:23+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "The ‘NME The",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.053125+00:00"
-    },
-    {
-      "title": "Slipknot’s Eloy Casagrande on new album: “We are making real music, we are not thinking about business”",
-      "link": "https://www.nme.com/news/music/slipknots-eloy-casagrande-on-new-album-we-are-making-real-music-we-are-not-thinking-about-business-3974508?utm_source=rss&utm_medium=rss&utm_campaign=slipknots-eloy-casagrande-on-new-album-we-are-making-real-music-we-are-not-thinking-about-business",
-      "published": "Thu, 29 Oct 2026 10:28:41 +0000",
-      "published_iso": "2026-10-29T10:28:41+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.053066+00:00"
-    },
-    {
-      "title": "Sam Fender Newcastle ticket sale delayed after “sophisticated bot attack”",
-      "link": "https://www.nme.com/news/music/sam-fender-newcastle-ticket-sale-delayed-after-sophisticated-bot-attack-3974522?utm_source=rss&utm_medium=rss&utm_campaign=sam-fender-newcastle-ticket-sale-delayed-after-sophisticated-bot-attack",
-      "published": "Thu, 29 Oct 2026 11:22:29 +0000",
-      "published_iso": "2026-10-29T11:22:29+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.052989+00:00"
-    },
-    {
-      "title": "Justice and Gesaffelstein drop new ‘Grand Theft Auto 6’ track ‘Pusher’",
-      "link": "https://www.nme.com/news/gaming-news/justice-and-gesaffelstein-drop-new-grand-theft-auto-6-track-pusher-3974523?utm_source=rss&utm_medium=rss&utm_campaign=justice-and-gesaffelstein-drop-new-grand-theft-auto-6-track-pusher",
-      "published": "Thu, 29 Oct 2026 11:23:22 +0000",
-      "published_iso": "2026-10-29T11:23:22+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Justice and Gesaffelstein",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.052914+00:00"
-    },
-    {
-      "title": "Watch Fontaines D.C. play ‘Demolition’ live for first time as band hail student victory over government in Belgrade",
-      "link": "https://www.nme.com/news/music/watch-fontaines-dc-play-demolition-live-in-serbia-hail-student-victory-over-government-3974534?utm_source=rss&utm_medium=rss&utm_campaign=watch-fontaines-dc-play-demolition-live-in-serbia-hail-student-victory-over-government",
-      "published": "Thu, 29 Oct 2026 12:02:45 +0000",
-      "published_iso": "2026-10-29T12:02:45+00:00",
-      "source": "NME",
-      "genres": [
-        "Emo"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.052829+00:00"
-    },
-    {
-      "title": "U2 announce ‘The Greatest Show On Earth’ 2027 UK and European stadium tour with Wolf Alice",
-      "link": "https://www.nme.com/news/music/u2-announce-the-greatest-show-on-earth-2027-uk-and-european-stadium-tour-with-wolf-alice-tickets-3974542?utm_source=rss&utm_medium=rss&utm_campaign=u2-announce-the-greatest-show-on-earth-2027-uk-and-european-stadium-tour-with-wolf-alice-tickets",
-      "published": "Thu, 29 Oct 2026 12:22:15 +0000",
-      "published_iso": "2026-10-29T12:22:15+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "U2",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.052749+00:00"
-    },
-    {
-      "title": "Manic Street Preachers tease debut album anniversary announcement as Suede premiere new song ‘My City’ as they kick off their 2026 co-headline UK tour",
-      "link": "https://www.nme.com/news/music/manic-street-preachers-tease-debut-album-anniversary-announcement-as-suede-premiere-new-song-my-city-as-they-kick-off-their-2026-co-headline-uk-tour-3974559?utm_source=rss&utm_medium=rss&utm_campaign=manic-street-preachers-tease-debut-album-anniversary-announcement-as-suede-premiere-new-song-my-city-as-they-kick-off-their-2026-co-headline-uk-tour",
-      "published": "Thu, 29 Oct 2026 13:32:22 +0000",
-      "published_iso": "2026-10-29T13:32:22+00:00",
-      "source": "NME",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Manic Street Preachers",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:04.052679+00:00"
-    },
-    {
-      "title": "Boldy James & Real Bad Man Release New Album Strobelight",
-      "link": "https://stereogum.com/2515832/boldy-james-real-bad-man-release-new-album-strobelight/music/",
-      "published": "Wed, 28 Oct 2026 18:04:00 +0000",
-      "published_iso": "2026-10-28T18:04:00+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Boldy James & Real Bad Man",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384467+00:00"
-    },
-    {
-      "title": "Guided By Voices Announce 45th Album Speculation And Gossip",
-      "link": "https://stereogum.com/2515829/guided-by-voices-announce-45th-album-speculation-and-gossip/music/",
-      "published": "Wed, 28 Oct 2026 18:07:11 +0000",
-      "published_iso": "2026-10-28T18:07:11+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Guided By Voices",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384423+00:00"
-    },
-    {
-      "title": "Robyn Mashes Up Tinashe & Teddybears In The Live Lounge",
-      "link": "https://stereogum.com/2515838/robyn-mashes-up-tinashe-teddybears-in-the-live-lounge/news/",
-      "published": "Wed, 28 Oct 2026 18:25:01 +0000",
-      "published_iso": "2026-10-28T18:25:01+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384382+00:00"
-    },
-    {
-      "title": "Jim James Announces Memoir",
-      "link": "https://stereogum.com/2515840/jim-james-announces-memoir/news/",
-      "published": "Wed, 28 Oct 2026 18:37:12 +0000",
-      "published_iso": "2026-10-28T18:37:12+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Emo"
-      ],
-      "artist": "Jim James",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384335+00:00"
-    },
-    {
-      "title": "Slow Pulp Cover A Pearl Jam Hit With A Familiar Title",
-      "link": "https://stereogum.com/2515855/slow-pulp-cover-a-pearl-jam-hit-with-a-familiar-title/news/",
-      "published": "Wed, 28 Oct 2026 19:24:18 +0000",
-      "published_iso": "2026-10-28T19:24:18+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Slow Pulp",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384299+00:00"
-    },
-    {
-      "title": "Queens Of The Stone Age – “Run Away From The Mob”",
-      "link": "https://stereogum.com/2515884/queens-of-the-stone-age-run-away-from-the-mob-perfecth-song/music/",
-      "published": "Wed, 28 Oct 2026 21:56:18 +0000",
-      "published_iso": "2026-10-28T21:56:18+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Queens Of The Stone Age",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384259+00:00"
-    },
-    {
-      "title": "DIIV – “Dare Me”",
-      "link": "https://stereogum.com/2515877/diiv-dare-me-zirp-song/music/",
-      "published": "Wed, 28 Oct 2026 21:58:35 +0000",
-      "published_iso": "2026-10-28T21:58:35+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "DIIV",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384211+00:00"
-    },
-    {
-      "title": "The Strokes’ Nick Valensi Joins Duran Duran In Paris",
-      "link": "https://stereogum.com/2515919/the-strokes-nick-valensi-joins-duran-duran-in-paris/news/",
-      "published": "Thu, 29 Oct 2026 12:58:17 +0000",
-      "published_iso": "2026-10-29T12:58:17+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "The Strokes’ Nick Valensi",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384172+00:00"
-    },
-    {
-      "title": "New York City Cops Shut Down Haywire’s Times Square Pop-Up",
-      "link": "https://stereogum.com/2515923/new-york-city-cops-shut-down-haywires-times-square-pop-up/news/",
-      "published": "Thu, 29 Oct 2026 13:46:18 +0000",
-      "published_iso": "2026-10-29T13:46:18+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384129+00:00"
-    },
-    {
-      "title": "Junior Boys Announce New Album The Gore: Hear “Underneath The Moon”",
-      "link": "https://stereogum.com/2515864/junior-boys-the-gore-underneath-the-moon-album-announce/music/",
-      "published": "Thu, 29 Oct 2026 13:54:04 +0000",
-      "published_iso": "2026-10-29T13:54:04+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Junior Boys",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384077+00:00"
-    },
-    {
-      "title": "Justice – “Pusher” (Feat. Gesaffelstein)",
-      "link": "https://stereogum.com/2515856/justice-gesaffelstein-pusher-grand-theft-auto-vi-soundtrack-score/music/",
-      "published": "Thu, 29 Oct 2026 14:09:59 +0000",
-      "published_iso": "2026-10-29T14:09:59+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Justice",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.384030+00:00"
-    },
-    {
-      "title": "Flower Face Announces New Album Kill The Muse, Stereogum Presents Show In Brooklyn Next Week",
-      "link": "https://stereogum.com/2515849/flower-face-announces-new-album-kill-the-muse-stereogum-presents-show-in-brooklyn-next-week/music/",
-      "published": "Thu, 29 Oct 2026 14:15:24 +0000",
-      "published_iso": "2026-10-29T14:15:24+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Flower Face",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:03.383974+00:00"
-    },
-    {
-      "title": "Jim James Announces Memoir One Wonders",
-      "link": "https://pitchfork.com/story/jim-james-announces-memoir-one-wonders/",
-      "published": "Wed, 28 Oct 2026 17:47:16 +0000",
-      "published_iso": "2026-10-28T17:47:16+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Emo"
-      ],
-      "artist": "Jim James",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:02.568312+00:00"
-    },
-    {
-      "title": "Xaviersobased Wants to Collab With Sabrina Carpenter",
-      "link": "https://pitchfork.com/story/xaviersobased-wants-to-collaborate-with-sabrina-carpenter/",
-      "published": "Wed, 28 Oct 2026 18:38:43 +0000",
-      "published_iso": "2026-10-28T18:38:43+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:02.568272+00:00"
-    },
-    {
-      "title": "Diiv Announce Massive 2027 World Tour",
-      "link": "https://pitchfork.com/story/diiv-announce-2027-world-tour/",
-      "published": "Wed, 28 Oct 2026 18:39:27 +0000",
-      "published_iso": "2026-10-28T18:39:27+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Diiv",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:02.568229+00:00"
-    },
-    {
-      "title": "Watch Robyn Cover Tinashe’s “Popstar”",
-      "link": "https://pitchfork.com/story/watch-robyn-cover-tinashes-popstar/",
-      "published": "Wed, 28 Oct 2026 21:12:08 +0000",
-      "published_iso": "2026-10-28T21:12:08+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Punk",
-        "Rock"
-      ],
-      "artist": "Watch Robyn",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:02.568196+00:00"
-    },
-    {
-      "title": "Maryland Is Getting Its Own (Mini) Sphere",
-      "link": "https://pitchfork.com/story/maryland-is-getting-its-own-mini-sphere/",
-      "published": "Wed, 28 Oct 2026 22:41:52 +0000",
-      "published_iso": "2026-10-28T22:41:52+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-10-29T14:42:02.568150+00:00"
     }
   ]
 }
