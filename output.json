@@ -1,6 +1,1420 @@
 {
-  "last_run": "2026-12-02T05:09:52.264143+00:00",
+  "last_run": "2026-12-03T09:36:01.114292+00:00",
   "entries": [
+    {
+      "title": "Tom Morello - I Am Not Yours to Command (Official Music Video)",
+      "link": "https://www.youtube.com/watch?v=MiaNnlF28Wc",
+      "published": "2026-12-02T18:00:03+00:00",
+      "published_iso": "2026-12-02T18:00:03+00:00",
+      "source": "Tom Morello",
+      "genres": [
+        "Electronic/Dance",
+        "Rock"
+      ],
+      "artist": "Tom Morello",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "MiaNnlF28Wc"
+      },
+      "scanned_at": "2026-12-03T09:35:29.347925+00:00"
+    },
+    {
+      "title": "The Tupac Tapes Situation",
+      "link": "https://www.youtube.com/watch?v=WlAPvnJxtIA",
+      "published": "2026-12-02T15:00:16+00:00",
+      "published_iso": "2026-12-02T15:00:16+00:00",
+      "source": "fantano",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "WlAPvnJxtIA"
+      },
+      "scanned_at": "2026-12-03T09:35:02.798994+00:00"
+    },
+    {
+      "title": "The Story of Jay-Z and Roc-A-Fella Records",
+      "link": "https://www.youtube.com/watch?v=OCiGt1I3-mU",
+      "published": "2026-12-03T05:37:10+00:00",
+      "published_iso": "2026-12-03T05:37:10+00:00",
+      "source": "fantano",
+      "genres": [
+        "General"
+      ],
+      "artist": "The Story of Jay",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "OCiGt1I3-mU"
+      },
+      "scanned_at": "2026-12-03T09:35:01.559203+00:00"
+    },
+    {
+      "title": "Masamichi Katayama / Wonderwall® for Aimé Leon Dore and New Balance",
+      "link": "https://www.youtube.com/watch?v=wL3PTpBu64E",
+      "published": "2026-12-02T12:55:55+00:00",
+      "published_iso": "2026-12-02T12:55:55+00:00",
+      "source": "Aimé Leon Dore",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "wL3PTpBu64E"
+      },
+      "scanned_at": "2026-12-03T09:34:22.184351+00:00"
+    },
+    {
+      "title": "The Drummer HATES This Drum Break?! - 25 Days of Samples",
+      "link": "https://www.youtube.com/watch?v=aQRINDWwRYI",
+      "published": "2026-12-02T16:00:06+00:00",
+      "published_iso": "2026-12-02T16:00:06+00:00",
+      "source": "Digging The Greats",
+      "genres": [
+        "R&B/Soul"
+      ],
+      "artist": "The Drummer HATES This Drum Break?! - 25 Days of",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "aQRINDWwRYI"
+      },
+      "scanned_at": "2026-12-03T09:34:03.858437+00:00"
+    },
+    {
+      "title": "Bodhi (NL) - No Control",
+      "link": "https://www.youtube.com/watch?v=xvIOLZvWsJQ",
+      "published": "2026-12-02T18:00:18+00:00",
+      "published_iso": "2026-12-02T18:00:18+00:00",
+      "source": "blanc",
+      "genres": [
+        "Electronic/Dance"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "xvIOLZvWsJQ"
+      },
+      "scanned_at": "2026-12-03T09:32:49.569548+00:00"
+    },
+    {
+      "title": "cozy christmas beats 🎄lofi playlist (NO AI)",
+      "link": "https://www.youtube.com/watch?v=W-YhJoZYgog",
+      "published": "2026-12-03T02:11:27+00:00",
+      "published_iso": "2026-12-03T02:11:27+00:00",
+      "source": "Ambition",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "W-YhJoZYgog"
+      },
+      "scanned_at": "2026-12-03T09:32:49.076541+00:00"
+    },
+    {
+      "title": "NewRetroWave TV - (Synthwave / Retrowave) | 2 Hr Longplay | Dec 2026",
+      "link": "https://www.youtube.com/watch?v=82m29xWVjGM",
+      "published": "2026-12-02T19:42:51+00:00",
+      "published_iso": "2026-12-02T19:42:51+00:00",
+      "source": "NewRetroWave",
+      "genres": [
+        "NewRetroWave"
+      ],
+      "artist": "NewRetroWave TV",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "82m29xWVjGM"
+      },
+      "scanned_at": "2026-12-03T09:32:19.199467+00:00"
+    },
+    {
+      "title": "The Lightning Kids x SelloRekt/ LA Dreams - In Your Room",
+      "link": "https://www.youtube.com/watch?v=nqBZnrIoUHY",
+      "published": "2026-12-02T23:13:31+00:00",
+      "published_iso": "2026-12-02T23:13:31+00:00",
+      "source": "NewRetroWave",
+      "genres": [
+        "NewRetroWave"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "nqBZnrIoUHY"
+      },
+      "scanned_at": "2026-12-03T09:32:19.098786+00:00"
+    },
+    {
+      "title": "Fine - Jazz dreams ALBUM REVIEW",
+      "link": "https://www.youtube.com/watch?v=aUbQARG1nPc",
+      "published": "2026-12-02T05:15:02+00:00",
+      "published_iso": "2026-12-02T05:15:02+00:00",
+      "source": "theneedledrop",
+      "genres": [
+        "Folk/Americana",
+        "Jazz",
+        "Pop"
+      ],
+      "artist": "Fine",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "aUbQARG1nPc"
+      },
+      "scanned_at": "2026-12-03T09:32:17.677055+00:00"
+    },
+    {
+      "title": "Artificial Brain - Antillia ALBUM REVIEW",
+      "link": "https://www.youtube.com/watch?v=PgsdkXZo8c8",
+      "published": "2026-12-03T04:32:32+00:00",
+      "published_iso": "2026-12-03T04:32:32+00:00",
+      "source": "theneedledrop",
+      "genres": [
+        "Metal"
+      ],
+      "artist": "Artificial Brain",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "PgsdkXZo8c8"
+      },
+      "scanned_at": "2026-12-03T09:32:16.557287+00:00"
+    },
+    {
+      "title": "Sa-Roc - Machine Messiah feat. Conway the Machine (Prod. Sol Messiah) [Official Video]",
+      "link": "https://www.youtube.com/watch?v=aeD16tdjM0g",
+      "published": "2026-12-02T15:00:19+00:00",
+      "published_iso": "2026-12-02T15:00:19+00:00",
+      "source": "Rhymesayers Entertainment",
+      "genres": [
+        "Rap/Hip-Hop"
+      ],
+      "artist": "Sa",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "aeD16tdjM0g"
+      },
+      "scanned_at": "2026-12-03T09:32:09.096171+00:00"
+    },
+    {
+      "title": "dogheadsurigeri | Boiler Room: Warsaw",
+      "link": "https://www.youtube.com/watch?v=zmP8QpmeVKc",
+      "published": "2026-12-02T13:26:46+00:00",
+      "published_iso": "2026-12-02T13:26:46+00:00",
+      "source": "Boiler Room",
+      "genres": [
+        "Electronic/Dance"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "zmP8QpmeVKc"
+      },
+      "scanned_at": "2026-12-03T09:31:55.728314+00:00"
+    },
+    {
+      "title": "Part Time Killer | Boiler Room: Warsaw",
+      "link": "https://www.youtube.com/watch?v=w0Zr2b7KILU",
+      "published": "2026-12-02T13:27:15+00:00",
+      "published_iso": "2026-12-02T13:27:15+00:00",
+      "source": "Boiler Room",
+      "genres": [
+        "Electronic/Dance"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "w0Zr2b7KILU"
+      },
+      "scanned_at": "2026-12-03T09:31:55.639415+00:00"
+    },
+    {
+      "title": "PETERBLUE | Boiler Room: Warsaw",
+      "link": "https://www.youtube.com/watch?v=LdeurUjKv7A",
+      "published": "2026-12-02T13:27:45+00:00",
+      "published_iso": "2026-12-02T13:27:45+00:00",
+      "source": "Boiler Room",
+      "genres": [
+        "Electronic/Dance",
+        "Latin"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "LdeurUjKv7A"
+      },
+      "scanned_at": "2026-12-03T09:31:55.494469+00:00"
+    },
+    {
+      "title": "Tamanaramen | Boiler Room: Tokyo",
+      "link": "https://www.youtube.com/watch?v=W5qSRfKqH0k",
+      "published": "2026-12-02T13:38:06+00:00",
+      "published_iso": "2026-12-02T13:38:06+00:00",
+      "source": "Boiler Room",
+      "genres": [
+        "Electronic/Dance"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "W5qSRfKqH0k"
+      },
+      "scanned_at": "2026-12-03T09:31:55.379638+00:00"
+    },
+    {
+      "title": "southstar | Boiler Room: Warsaw",
+      "link": "https://www.youtube.com/watch?v=Cb74XSNMMz0",
+      "published": "2026-12-02T13:53:01+00:00",
+      "published_iso": "2026-12-02T13:53:01+00:00",
+      "source": "Boiler Room",
+      "genres": [
+        "Electronic/Dance"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "Cb74XSNMMz0"
+      },
+      "scanned_at": "2026-12-03T09:31:55.281666+00:00"
+    },
+    {
+      "title": "Chanel Beads - Urn (Live on KEXP)",
+      "link": "https://www.youtube.com/watch?v=kHqrxX2aVy8",
+      "published": "2026-12-02T12:00:08+00:00",
+      "published_iso": "2026-12-02T12:00:08+00:00",
+      "source": "KEXP (YouTube)",
+      "genres": [
+        "Eclectic/Radio Pick"
+      ],
+      "artist": "Chanel Beads",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "kHqrxX2aVy8"
+      },
+      "scanned_at": "2026-12-03T09:31:51.573039+00:00"
+    },
+    {
+      "title": "Chanel Beads - The Coward Forgets His Nightmare (Live on KEXP)",
+      "link": "https://www.youtube.com/watch?v=KrfgOz2lDAE",
+      "published": "2026-12-02T12:00:10+00:00",
+      "published_iso": "2026-12-02T12:00:10+00:00",
+      "source": "KEXP (YouTube)",
+      "genres": [
+        "Eclectic/Radio Pick"
+      ],
+      "artist": "Chanel Beads",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "KrfgOz2lDAE"
+      },
+      "scanned_at": "2026-12-03T09:31:51.482691+00:00"
+    },
+    {
+      "title": "Chanel Beads - Song For the Messenger (Live on KEXP)",
+      "link": "https://www.youtube.com/watch?v=tn6ygtdJviQ",
+      "published": "2026-12-02T12:00:28+00:00",
+      "published_iso": "2026-12-02T12:00:28+00:00",
+      "source": "KEXP (YouTube)",
+      "genres": [
+        "Eclectic/Radio Pick"
+      ],
+      "artist": "Chanel Beads",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "tn6ygtdJviQ"
+      },
+      "scanned_at": "2026-12-03T09:31:51.345445+00:00"
+    },
+    {
+      "title": "Chanel Beads - Outside Your Life (Live on KEXP)",
+      "link": "https://www.youtube.com/watch?v=HwuEnJiV59E",
+      "published": "2026-12-02T12:00:37+00:00",
+      "published_iso": "2026-12-02T12:00:37+00:00",
+      "source": "KEXP (YouTube)",
+      "genres": [
+        "Eclectic/Radio Pick"
+      ],
+      "artist": "Chanel Beads",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "HwuEnJiV59E"
+      },
+      "scanned_at": "2026-12-03T09:31:51.254048+00:00"
+    },
+    {
+      "title": "Chanel Beads - Tyler Richard (Live on KEXP)",
+      "link": "https://www.youtube.com/watch?v=69B5PdQnBSU",
+      "published": "2026-12-02T14:00:30+00:00",
+      "published_iso": "2026-12-02T14:00:30+00:00",
+      "source": "KEXP (YouTube)",
+      "genres": [
+        "Eclectic/Radio Pick"
+      ],
+      "artist": "Chanel Beads",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "69B5PdQnBSU"
+      },
+      "scanned_at": "2026-12-03T09:31:51.153097+00:00"
+    },
+    {
+      "title": "Chanel Beads - Full Performance (Live on KEXP)",
+      "link": "https://www.youtube.com/watch?v=J5vFMnMvW78",
+      "published": "2026-12-02T16:00:37+00:00",
+      "published_iso": "2026-12-02T16:00:37+00:00",
+      "source": "KEXP (YouTube)",
+      "genres": [
+        "Eclectic/Radio Pick"
+      ],
+      "artist": "Chanel Beads",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "J5vFMnMvW78"
+      },
+      "scanned_at": "2026-12-03T09:31:51.062529+00:00"
+    },
+    {
+      "title": "JJUUJJUU on Art Feynman and His Pandemic Soundtrack",
+      "link": "https://omny.fm/shows/kexp-song-of-the-day/jjuujjuu-on-art-feynman-and-his-pandemic-soundtrack",
+      "published": "Thu, 03 Dec 2026 08:00:00 +0000",
+      "published_iso": "2026-12-03T08:00:00+00:00",
+      "source": "KEXP (In Our Headphones)",
+      "genres": [
+        "Eclectic/Radio Pick"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "audio",
+        "url": "https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/10c48956-3830-4749-b571-b5140125b09e/audio.mp3?utm_source=Podcast&in_playlist=4ac1c451-4315-4096-ab9b-aa40002038c4"
+      },
+      "scanned_at": "2026-12-03T09:31:32.664369+00:00"
+    },
+    {
+      "title": "EX.821 Pinch & Carré",
+      "link": "https://soundcloud.com/resident-advisor/ex-821-pinch-carre",
+      "published": "Wed, 02 Dec 2026 11:50:08 +0000",
+      "published_iso": "2026-12-02T11:50:08+00:00",
+      "source": "RA Podcast",
+      "genres": [
+        "Electronic/Dance",
+        "New Wave/Synth"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "audio",
+        "url": "https://feeds.soundcloud.com/stream/2448670503-resident-advisor-ex-821-pinch-carre.mp3"
+      },
+      "scanned_at": "2026-12-03T09:31:28.313595+00:00"
+    },
+    {
+      "title": "Taylor Swift Is Playing ‘Whack-a-Mole’ Against AI Music and the Wedding Details She Won’t Share",
+      "link": "https://www.rollingstone.com/music/music-news/taylor-swift-on-ai-wedding-dress-criticism-1235667933/",
+      "published": "Wed, 02 Dec 2026 15:36:58 +0000",
+      "published_iso": "2026-12-02T15:36:58+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455595+00:00"
+    },
+    {
+      "title": "Slayyyter Will Bring ‘Wor$t Man in the World’ Tour to Arenas in 2027",
+      "link": "https://www.rollingstone.com/music/music-news/slayyyter-2027-arena-tour-dates-1235667973/",
+      "published": "Wed, 02 Dec 2026 16:31:43 +0000",
+      "published_iso": "2026-12-02T16:31:43+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455532+00:00"
+    },
+    {
+      "title": "Bad Bunny Is Spotify Wrapped’s Global Top Artist for the Fifth Time",
+      "link": "https://www.rollingstone.com/music/music-news/bad-bunny-spotify-wrapped-global-top-artist-2026-1235667965/",
+      "published": "Wed, 02 Dec 2026 16:42:49 +0000",
+      "published_iso": "2026-12-02T16:42:49+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455473+00:00"
+    },
+    {
+      "title": "Foo Fighters Unveil 2027 Take Cover World Tour Dates",
+      "link": "https://www.rollingstone.com/music/music-news/foo-fighters-2027-take-cover-world-tour-north-america-dates-1235668014/",
+      "published": "Wed, 02 Dec 2026 17:05:40 +0000",
+      "published_iso": "2026-12-02T17:05:40+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Foo Fighters",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455411+00:00"
+    },
+    {
+      "title": "George Clinton Remembers ‘The Heartbeat of the Groove’ Maceo Parker",
+      "link": "https://www.rollingstone.com/music/music-news/george-clinton-maceo-parker-tribute-1235668278/",
+      "published": "Wed, 02 Dec 2026 20:34:04 +0000",
+      "published_iso": "2026-12-02T20:34:04+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455362+00:00"
+    },
+    {
+      "title": "What Taylor Swift Thinks It Takes to Be a Leader",
+      "link": "https://www.rollingstone.com/music/music-news/taylor-swift-sherry-lansing-women-leadership-award-speech-1235667913/",
+      "published": "Wed, 02 Dec 2026 22:54:33 +0000",
+      "published_iso": "2026-12-02T22:54:33+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455299+00:00"
+    },
+    {
+      "title": "Alicia Keys and Swizz Beatz Set Release Date for Joint Album ‘Lovers Rose’",
+      "link": "https://www.rollingstone.com/music/music-news/alicia-keys-swizz-beatz-joint-album-release-date-1235668371/",
+      "published": "Wed, 02 Dec 2026 23:24:04 +0000",
+      "published_iso": "2026-12-02T23:24:04+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Alicia Keys and Swizz Beatz",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455243+00:00"
+    },
+    {
+      "title": "Troye Sivan and Role Model Switch Places in Spotify Wrapped Video Troll",
+      "link": "https://www.rollingstone.com/music/music-news/role-model-troye-sivan-switch-places-spotify-wrapped-1235668460/",
+      "published": "Thu, 03 Dec 2026 00:10:46 +0000",
+      "published_iso": "2026-12-03T00:10:46+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455168+00:00"
+    },
+    {
+      "title": "Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
+      "link": "https://www.rollingstone.com/music/music-news/blueface-arrested-domestic-violence-beverly-hills-1235668866/",
+      "published": "Thu, 03 Dec 2026 05:06:15 +0000",
+      "published_iso": "2026-12-03T05:06:15+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455115+00:00"
+    },
+    {
+      "title": "Watch Jamie Foxx Perform ‘Little Drummer Boy’ on Snoop Dogg’s Christmas Special",
+      "link": "https://www.rollingstone.com/music/music-news/jamie-foxx-little-drummer-boy-snoop-doggs-christmas-special-1235668882/",
+      "published": "Thu, 03 Dec 2026 08:21:59 +0000",
+      "published_iso": "2026-12-03T08:21:59+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.455057+00:00"
+    },
+    {
+      "title": "Madra Salach and Little Grandad to play DIY’s Class of 2027 launch party&nbsp;",
+      "link": "https://diymag.com/news/madra-salach-little-grandad-diy-class-of-2027-launch-party-hoxton-colours",
+      "published": "Wed, 02 Dec 2026 10:00:00 +0000",
+      "published_iso": "2026-12-02T10:00:00+00:00",
+      "source": "DIY Magazine",
+      "genres": [
+        "Indie"
+      ],
+      "artist": "Madra Salach and Little Grandad",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.364577+00:00"
+    },
+    {
+      "title": "Fontaines D.C. prove they’re only just getting started at London’s O2&nbsp;",
+      "link": "https://diymag.com/review/live/fontaines-dc-the-o2-london",
+      "published": "Wed, 02 Dec 2026 17:30:00 +0000",
+      "published_iso": "2026-12-02T17:30:00+00:00",
+      "source": "DIY Magazine",
+      "genres": [
+        "Indie"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:47.364517+00:00"
+    },
+    {
+      "title": "Bad Bunny Tops Spotify’s Global Streaming Rankings for Second Consecutive Year, Fifth Overall",
+      "link": "https://consequence.net/2026/12/bad-bunny-tops-spotify-global-fifth-time/",
+      "published": "Wed, 02 Dec 2026 14:53:41 +0000",
+      "published_iso": "2026-12-02T14:53:41+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652700+00:00"
+    },
+    {
+      "title": "Taylor Swift Explains Why She’s Yet to Release Her Wedding Photos",
+      "link": "https://consequence.net/2026/12/taylor-swift-explains-why-shes-yet-to-release-her-wedding-photos/",
+      "published": "Wed, 02 Dec 2026 15:00:41 +0000",
+      "published_iso": "2026-12-02T15:00:41+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Taylor Swift Explains Why She’s Yet to",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652623+00:00"
+    },
+    {
+      "title": "Ethel Cain Announces Physical Edition of Perverts, Unveils “Punish II”: Stream",
+      "link": "https://consequence.net/2026/12/ethel-cain-announces-physical-editions-of-perverts/",
+      "published": "Wed, 02 Dec 2026 15:00:46 +0000",
+      "published_iso": "2026-12-02T15:00:46+00:00",
+      "source": "Consequence",
+      "genres": [
+        "Pop",
+        "Alternative/Indie"
+      ],
+      "artist": "Ethel Cain",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652555+00:00"
+    },
+    {
+      "title": "Foo Fighters Announce 2027 North American Tour",
+      "link": "https://consequence.net/2026/12/foo-fighters-2027-north-american-take-cover-tour-dates/",
+      "published": "Wed, 02 Dec 2026 15:35:31 +0000",
+      "published_iso": "2026-12-02T15:35:31+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Foo Fighters",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652495+00:00"
+    },
+    {
+      "title": "Slayyyter Announces 2027 “wor$t man in the world tour”",
+      "link": "https://consequence.net/2026/12/slayyyter-2027-worst-man-in-the-world-arena-tour/",
+      "published": "Wed, 02 Dec 2026 15:39:34 +0000",
+      "published_iso": "2026-12-02T15:39:34+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Slayyyter",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652441+00:00"
+    },
+    {
+      "title": "Taylor Swift on Protecting Music from AI: “We Still Need Guardrails and Gatekeeping”",
+      "link": "https://consequence.net/2026/12/taylor-swift-ai-music-comments/",
+      "published": "Wed, 02 Dec 2026 16:14:45 +0000",
+      "published_iso": "2026-12-02T16:14:45+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652380+00:00"
+    },
+    {
+      "title": "John Dolmayan Reveals System of a Down’s Original Drummer Is Likely in Jail: “A Sad Story”",
+      "link": "https://consequence.net/2026/12/original-system-of-a-down-drummer-jail/",
+      "published": "Wed, 02 Dec 2026 16:17:40 +0000",
+      "published_iso": "2026-12-02T16:17:40+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "John Dolmayan",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652304+00:00"
+    },
+    {
+      "title": "Caitlin FitzGerald & Hero Fiennes Tiffin on Above the Below, Underwater Panic, and Idris Elba’s Toughest Shoot: Podcast",
+      "link": "https://consequence.net/2026/12/above-the-below-caitlin-fitzgerald-hero-fiennes-tiffin/",
+      "published": "Wed, 02 Dec 2026 16:54:33 +0000",
+      "published_iso": "2026-12-02T16:54:33+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652234+00:00"
+    },
+    {
+      "title": "Save $50 on the Nintendo Switch 2 Mario Kart World Bundle for a Limited Time",
+      "link": "https://consequence.net/2026/12/nintendo-switch-2-mario-kart-world-bundle-deal/",
+      "published": "Wed, 02 Dec 2026 17:05:15 +0000",
+      "published_iso": "2026-12-02T17:05:15+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652131+00:00"
+    },
+    {
+      "title": "U2’s 2027 World Tour: How to Get Tickets",
+      "link": "https://consequence.net/2026/12/u2-2027-the-greatest-show-on-earth-tour-how-to-get-tickets/",
+      "published": "Wed, 02 Dec 2026 17:14:11 +0000",
+      "published_iso": "2026-12-02T17:14:11+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.652058+00:00"
+    },
+    {
+      "title": "Windhand Announce 2027 World Tour and Tease New Album",
+      "link": "https://consequence.net/2026/12/windhand-2027-tour-dates-new-album/",
+      "published": "Wed, 02 Dec 2026 18:13:31 +0000",
+      "published_iso": "2026-12-02T18:13:31+00:00",
+      "source": "Consequence",
+      "genres": [
+        "Metal"
+      ],
+      "artist": "Windhand",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.651984+00:00"
+    },
+    {
+      "title": "Nick Cave: “I Fucking Hate Tribute Albums”",
+      "link": "https://consequence.net/2026/12/nick-cave-hates-tribute-albums-shane-macgowan/",
+      "published": "Wed, 02 Dec 2026 19:29:30 +0000",
+      "published_iso": "2026-12-02T19:29:30+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.651930+00:00"
+    },
+    {
+      "title": "Cloud Nothings Share New Song “That’s Life,” Announce 2027 North American Tour",
+      "link": "https://consequence.net/2026/12/cloud-nothings-thats-life-2027-north-american-tour/",
+      "published": "Wed, 02 Dec 2026 22:39:14 +0000",
+      "published_iso": "2026-12-02T22:39:14+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Cloud Nothings",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.651862+00:00"
+    },
+    {
+      "title": "Olivia Rodrigo at Seattle’s Climate Pledge Arena: Set Times, Opener & Last-Minute Ticket Options",
+      "link": "https://consequence.net/2026/12/olivia-rodrigo-seattle-climate-pledge-tickets-set-times-opener/",
+      "published": "Thu, 03 Dec 2026 00:16:26 +0000",
+      "published_iso": "2026-12-03T00:16:26+00:00",
+      "source": "Consequence",
+      "genres": [
+        "Pop"
+      ],
+      "artist": "Olivia Rodrigo at Seattle’s Climate Pledge Arena:",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.651786+00:00"
+    },
+    {
+      "title": "Slayyyter announces 41-date arena tour with The Dare, Pretty Sick and Sextile",
+      "link": "https://www.thefader.com/2026/12/02/slayyyter-2027-arena-tour-the-dare-pretty-sick-sextile",
+      "published": "Wed, 02 Dec 2026 11:10:59 -0500",
+      "published_iso": "2026-12-02T16:10:59+00:00",
+      "source": "The Fader",
+      "genres": [
+        "Hip-Hop/Pop"
+      ],
+      "artist": "Slayyyter",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.548774+00:00"
+    },
+    {
+      "title": "KATSEYE’s streams were bigger than ever in 2026",
+      "link": "https://www.thefader.com/2026/12/02/katseye-streams-2026-spotify-global-breakthrough-artist",
+      "published": "Wed, 02 Dec 2026 13:48:29 -0500",
+      "published_iso": "2026-12-02T18:48:29+00:00",
+      "source": "The Fader",
+      "genres": [
+        "Hip-Hop/Pop"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.548729+00:00"
+    },
+    {
+      "title": "Ethel Cain’s “Punish II” and other songs you need right now",
+      "link": "https://www.thefader.com/2026/12/02/other-songs-you-need-right-now-december-2-2026",
+      "published": "Wed, 02 Dec 2026 14:35:39 -0500",
+      "published_iso": "2026-12-02T19:35:39+00:00",
+      "source": "The Fader",
+      "genres": [
+        "Hip-Hop/Pop"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.548673+00:00"
+    },
+    {
+      "title": "The TooManyStrikers World Tour brought DMV crank to NYC",
+      "link": "https://www.thefader.com/2026/12/02/toomanystrikers-world-tour-nyc-review-jaeychino-slimegetem-dragnutz",
+      "published": "Wed, 02 Dec 2026 14:51:40 -0500",
+      "published_iso": "2026-12-02T19:51:40+00:00",
+      "source": "The Fader",
+      "genres": [
+        "Hip-Hop/Pop"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.548613+00:00"
+    },
+    {
+      "title": "Lana Del Rey confirms new albums are “finished” by announcing new festive single ‘Calico Christmas’",
+      "link": "https://www.nme.com/news/music/lana-del-rey-confirms-new-albums-are-finished-by-announcing-new-festive-single-calico-christmas-3977501",
+      "published": "Wed, 02 Dec 2026 10:37:56 +0000",
+      "published_iso": "2026-12-02T10:37:56+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Lana Del Rey",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.123592+00:00"
+    },
+    {
+      "title": "Death From Above 1979 tell us about hooking up with CSS and taking stock of their history",
+      "link": "https://www.nme.com/news/music/death-from-above-1979-interview-private-lives-css-3977409",
+      "published": "Wed, 02 Dec 2026 11:45:41 +0000",
+      "published_iso": "2026-12-02T11:45:41+00:00",
+      "source": "NME",
+      "genres": [
+        "Ambient/Experimental",
+        "Rock"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.123513+00:00"
+    },
+    {
+      "title": "Power metal icons Sabaton launch ‘Berserker’ arcade video game",
+      "link": "https://www.nme.com/news/gaming-news/sabaton-berserker-arcade-video-game-legends-deluxe-album-launch-3977538",
+      "published": "Wed, 02 Dec 2026 12:53:23 +0000",
+      "published_iso": "2026-12-02T12:53:23+00:00",
+      "source": "NME",
+      "genres": [
+        "Metal"
+      ],
+      "artist": "Power metal icons Sabaton",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.123426+00:00"
+    },
+    {
+      "title": "Spotify Wrapped 2026 launches – here’s how to see your top songs, artists, albums and more",
+      "link": "https://www.nme.com/news/music/spotify-wrapped-2026-launches-see-top-songs-artists-albums-and-more-3977524",
+      "published": "Wed, 02 Dec 2026 13:00:29 +0000",
+      "published_iso": "2026-12-02T13:00:29+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Spotify Wrapped 2026",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.123355+00:00"
+    },
+    {
+      "title": "Outbreak announce Manchester all-dayer celebrating 20 years of Enter Shikari",
+      "link": "https://www.nme.com/news/music/outbreak-announce-manchester-all-dayer-celebrating-20-years-of-enter-shikari-3977544",
+      "published": "Wed, 02 Dec 2026 13:44:23 +0000",
+      "published_iso": "2026-12-02T13:44:23+00:00",
+      "source": "NME",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Outbreak",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.123272+00:00"
+    },
+    {
+      "title": "The O2 apologises after fans complain of long queues and missing start of Phoebe Bridgers’ phone-free show",
+      "link": "https://www.nme.com/news/music/the-o2-apologises-after-fans-complain-of-long-queues-and-missing-start-of-phoebe-bridgers-phone-free-show-3977561",
+      "published": "Wed, 02 Dec 2026 16:08:50 +0000",
+      "published_iso": "2026-12-02T16:08:50+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.123175+00:00"
+    },
+    {
+      "title": "Fans are revisiting Michael Caine’s cult compilation of chill-out music",
+      "link": "https://www.nme.com/news/film/michael-caine-compilation-album-chill-out-music-cained-3977570",
+      "published": "Wed, 02 Dec 2026 17:13:14 +0000",
+      "published_iso": "2026-12-02T17:13:14+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.123076+00:00"
+    },
+    {
+      "title": "BRITs Critics Choice shortlist revealed for 2027",
+      "link": "https://www.nme.com/news/music/brits-critics-choice-shortlist-revealed-for-2027-3977593",
+      "published": "Thu, 03 Dec 2026 07:44:34 +0000",
+      "published_iso": "2026-12-03T07:44:34+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.122988+00:00"
+    },
+    {
+      "title": "Nick Cave explains why he turned down chance to be on Shane MacGowan tribute album – and why he never wants one for himself",
+      "link": "https://www.nme.com/news/music/nick-cave-turned-down-shane-macgowan-tribute-album-never-wants-one-3977596",
+      "published": "Thu, 03 Dec 2026 08:19:48 +0000",
+      "published_iso": "2026-12-03T08:19:48+00:00",
+      "source": "NME",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.122914+00:00"
+    },
+    {
+      "title": "Lucy Dacus announces hiatus live on stage: “I will really miss doing this and really miss seeing you guys”",
+      "link": "https://www.nme.com/news/music/lucy-dacus-announces-hiatus-live-on-stage-i-will-really-miss-doing-this-3977603",
+      "published": "Thu, 03 Dec 2026 09:03:45 +0000",
+      "published_iso": "2026-12-03T09:03:45+00:00",
+      "source": "NME",
+      "genres": [
+        "Folk/Americana"
+      ],
+      "artist": "Lucy Dacus",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:45.122805+00:00"
+    },
+    {
+      "title": "Dave Harrington Shares Cameron Winter-Approved Heavy Metal Dub Remix Album",
+      "link": "https://stereogum.com/2524613/dave-harrington-shares-cameron-winter-approved-heavy-metal-dub-remix-album/music/",
+      "published": "Wed, 02 Dec 2026 13:57:23 +0000",
+      "published_iso": "2026-12-02T13:57:23+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Metal",
+        "Reggae/Ska"
+      ],
+      "artist": "Dave Harrington",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693538+00:00"
+    },
+    {
+      "title": "The 50 Best Songs Of 2026",
+      "link": "https://stereogum.com/2523504/the-50-best-songs-of-2026/lists/year-in-review/2026-in-review/",
+      "published": "Wed, 02 Dec 2026 14:15:46 +0000",
+      "published_iso": "2026-12-02T14:15:46+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693487+00:00"
+    },
+    {
+      "title": "Ethel Cain – “Punish II”",
+      "link": "https://stereogum.com/2524617/ethel-cain-punish-ii/music/",
+      "published": "Wed, 02 Dec 2026 14:36:33 +0000",
+      "published_iso": "2026-12-02T14:36:33+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Ethel Cain",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693437+00:00"
+    },
+    {
+      "title": "Evelyn Gray – “Hang In There, Baby!” & “Distortions” (Clinic Cover)",
+      "link": "https://stereogum.com/2524638/evelyn-gray-hang-in-there-baby-distortions-clinic-cover/music/",
+      "published": "Wed, 02 Dec 2026 14:53:10 +0000",
+      "published_iso": "2026-12-02T14:53:10+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Evelyn Gray – “Hang In There, Baby!” & “Distortions” (Clinic",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693387+00:00"
+    },
+    {
+      "title": "Vera Sacra – “i told you i could do it”",
+      "link": "https://stereogum.com/2524640/vera-sacra-i-told-you-i-could-do-it/music/",
+      "published": "Wed, 02 Dec 2026 14:57:00 +0000",
+      "published_iso": "2026-12-02T14:57:00+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Vera Sacra",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693324+00:00"
+    },
+    {
+      "title": "Maceo Parker Dead At 83",
+      "link": "https://stereogum.com/2524646/maceo-parker-dead-at-83/news/",
+      "published": "Wed, 02 Dec 2026 15:47:15 +0000",
+      "published_iso": "2026-12-02T15:47:15+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693263+00:00"
+    },
+    {
+      "title": "Slayyyter Announces 2027 Arena Tour",
+      "link": "https://stereogum.com/2524703/slayyyter-announces-2027-arena-tour/news/",
+      "published": "Wed, 02 Dec 2026 16:47:12 +0000",
+      "published_iso": "2026-12-02T16:47:12+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Slayyyter",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693210+00:00"
+    },
+    {
+      "title": "Nick Cave Hates Tribute Albums",
+      "link": "https://stereogum.com/2524718/nick-cave-hates-tribute-albums/news/",
+      "published": "Wed, 02 Dec 2026 17:12:40 +0000",
+      "published_iso": "2026-12-02T17:12:40+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693146+00:00"
+    },
+    {
+      "title": "The O2 Apologizes To Phoebe Bridgers Fans Waiting Hours To Check Their Phones",
+      "link": "https://stereogum.com/2524722/the-o2-apologizes-to-phoebe-bridgers-fans-waiting-hours-to-check-their-phones/news/",
+      "published": "Wed, 02 Dec 2026 17:18:32 +0000",
+      "published_iso": "2026-12-02T17:18:32+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693098+00:00"
+    },
+    {
+      "title": "Oren Ambarchi, Johan Berthling, & Andreas Werliin Announce New Album Ghosted IV: Hear “Eptá”",
+      "link": "https://stereogum.com/2524727/oren-ambarchi-johan-berthling-andreas-werliin-announce-new-album-ghosted-iv-hear-epta/music/",
+      "published": "Wed, 02 Dec 2026 17:37:16 +0000",
+      "published_iso": "2026-12-02T17:37:16+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Oren Ambarchi, Johan Berthling, & Andreas Werliin",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.693032+00:00"
+    },
+    {
+      "title": "Nine Perfect Lives Announce Self-Titled Debut EP: Hear “Daughter”",
+      "link": "https://stereogum.com/2524730/nine-perfect-lives-announce-self-titled-debut-ep-hear-daughter/music/",
+      "published": "Wed, 02 Dec 2026 17:44:47 +0000",
+      "published_iso": "2026-12-02T17:44:47+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Nine Perfect Lives",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692966+00:00"
+    },
+    {
+      "title": "No Warning Announce New Album Soul Wounds: Hear “Past The Point” (Feat. Greg Wilmott)",
+      "link": "https://stereogum.com/2524781/no-warning-announce-new-album-soul-wounds-hear-past-the-point-feat-greg-wilmott/music/",
+      "published": "Wed, 02 Dec 2026 18:21:49 +0000",
+      "published_iso": "2026-12-02T18:21:49+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "R&B/Soul"
+      ],
+      "artist": "No Warning",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692910+00:00"
+    },
+    {
+      "title": "Four Hundred Years, Shiner, & Jawbox Members Launch New Band Opt Out",
+      "link": "https://stereogum.com/2524782/four-hundred-years-shiner-jawbox-members-announce-launch-new-band-opt-out/music/",
+      "published": "Wed, 02 Dec 2026 18:45:50 +0000",
+      "published_iso": "2026-12-02T18:45:50+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Four Hundred Years, Shiner, & Jawbox Members",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692849+00:00"
+    },
+    {
+      "title": "mmj – “dawnbird”",
+      "link": "https://stereogum.com/2524804/mmj-dawnbird/music/",
+      "published": "Wed, 02 Dec 2026 18:59:33 +0000",
+      "published_iso": "2026-12-02T18:59:33+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "mmj",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692791+00:00"
+    },
+    {
+      "title": "En Attendant Ana Announce New Album Glitch Out: Hear “The Writer Of It All – II”",
+      "link": "https://stereogum.com/2524780/en-attendant-ana-announce-new-album-glitch-out-hear-the-writer-of-it-all-ii/music/",
+      "published": "Wed, 02 Dec 2026 19:22:58 +0000",
+      "published_iso": "2026-12-02T19:22:58+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "En Attendant Ana",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692741+00:00"
+    },
+    {
+      "title": "heavensouls – “shoki in the moonlight”",
+      "link": "https://stereogum.com/2524852/heavensouls-shoki-in-the-moonlight/music/",
+      "published": "Wed, 02 Dec 2026 19:54:57 +0000",
+      "published_iso": "2026-12-02T19:54:57+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "R&B/Soul"
+      ],
+      "artist": "heavensouls",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692679+00:00"
+    },
+    {
+      "title": "The Juan MacLean Preview First New Band Song In Eight Years",
+      "link": "https://stereogum.com/2524811/the-juan-maclean-preview-first-new-band-song-in-eight-years/music/",
+      "published": "Wed, 02 Dec 2026 20:04:51 +0000",
+      "published_iso": "2026-12-02T20:04:51+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "The Juan MacLean",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692620+00:00"
+    },
+    {
+      "title": "This Is The Kit – “Lamp Post”",
+      "link": "https://stereogum.com/2524854/this-is-the-kit-lamp-post/music/",
+      "published": "Wed, 02 Dec 2026 20:13:35 +0000",
+      "published_iso": "2026-12-02T20:13:35+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "This Is The Kit",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692566+00:00"
+    },
+    {
+      "title": "Lisa O’Neill – “Paddy”",
+      "link": "https://stereogum.com/2524871/lisa-oneill-paddy/music/",
+      "published": "Wed, 02 Dec 2026 20:22:27 +0000",
+      "published_iso": "2026-12-02T20:22:27+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Lisa O’Neill",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692508+00:00"
+    },
+    {
+      "title": "Death From Above 1979 – “Escape From Steeltown”",
+      "link": "https://stereogum.com/2524877/death-from-above-1979-escape-from-steeltown/music/",
+      "published": "Wed, 02 Dec 2026 20:51:30 +0000",
+      "published_iso": "2026-12-02T20:51:30+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Death From Above 1979",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692451+00:00"
+    },
+    {
+      "title": "Erasure – “Baby On The Radio Forever”",
+      "link": "https://stereogum.com/2524891/erasure-baby-on-the-radio-forever/music/",
+      "published": "Wed, 02 Dec 2026 21:32:45 +0000",
+      "published_iso": "2026-12-02T21:32:45+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Erasure",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.692379+00:00"
+    },
+    {
+      "title": "Cameron Winter’s Heavy Metal Gets Dub Remix From Darkside’s Dave Harrington",
+      "link": "https://pitchfork.com/story/cameron-winters-heavy-metal-gets-dub-remix-from-darksides-dave-harrington/",
+      "published": "Wed, 02 Dec 2026 14:57:07 +0000",
+      "published_iso": "2026-12-02T14:57:07+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Metal",
+        "Reggae/Ska"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.485771+00:00"
+    },
+    {
+      "title": "Peaches Remixes Gelli Haha’s “Klouds Will Carry Me to Sleep”",
+      "link": "https://pitchfork.com/story/peaches-remixes-gelli-hahas-klouds-will-carry-me-to-sleep/",
+      "published": "Wed, 02 Dec 2026 15:07:16 +0000",
+      "published_iso": "2026-12-02T15:07:16+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.485714+00:00"
+    },
+    {
+      "title": "Foo Fighters Plot 2027 Tour",
+      "link": "https://pitchfork.com/story/foo-fighters-plot-2027-tour/",
+      "published": "Wed, 02 Dec 2026 15:27:03 +0000",
+      "published_iso": "2026-12-02T15:27:03+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Foo Fighters",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.485647+00:00"
+    },
+    {
+      "title": "Maceo Parker, Funk-Soul Saxophonist, Dies at 83",
+      "link": "https://pitchfork.com/story/maceo-parker-funk-soul-saxophonist-dies-at-83/",
+      "published": "Wed, 02 Dec 2026 15:59:13 +0000",
+      "published_iso": "2026-12-02T15:59:13+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "R&B/Soul"
+      ],
+      "artist": "Maceo Parker, Funk",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.485603+00:00"
+    },
+    {
+      "title": "Pitchfork to Host Tinashe for Zine Launch Event",
+      "link": "https://pitchfork.com/story/pitchfork-to-host-tinashe-for-zine-launch-event/",
+      "published": "Wed, 02 Dec 2026 16:01:39 +0000",
+      "published_iso": "2026-12-02T16:01:39+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Pop"
+      ],
+      "artist": "Pitchfork to Host Tinashe for Zine",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.485545+00:00"
+    },
+    {
+      "title": "Slayyyter Announces the Wor$t Man in the World Tour",
+      "link": "https://pitchfork.com/story/slayyyter-announces-the-wordollart-man-in-the-world-tour/",
+      "published": "Wed, 02 Dec 2026 17:13:42 +0000",
+      "published_iso": "2026-12-02T17:13:42+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Slayyyter",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.485485+00:00"
+    },
+    {
+      "title": "Naomi Scott Announces F.I.G - Live From the Bowery Ballroom",
+      "link": "https://pitchfork.com/story/naomi-scott-announces-fig-live-from-the-bowery-ballroom/",
+      "published": "Wed, 02 Dec 2026 17:52:18 +0000",
+      "published_iso": "2026-12-02T17:52:18+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Naomi Scott",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.485432+00:00"
+    },
+    {
+      "title": "Mandy, Indiana Line Up Brief U.S. Tour",
+      "link": "https://pitchfork.com/story/mandy-indiana-line-up-brief-us-tour/",
+      "published": "Wed, 02 Dec 2026 18:08:23 +0000",
+      "published_iso": "2026-12-02T18:08:23+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.485382+00:00"
+    },
+    {
+      "title": "Mastodon Cover Black Sabbath’s “Supernaut”",
+      "link": "https://pitchfork.com/story/mastodon-cover-black-sabbaths-supernaut/",
+      "published": "Thu, 03 Dec 2026 06:09:41 +0000",
+      "published_iso": "2026-12-03T06:09:41+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Mastodon",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-03T09:30:44.485324+00:00"
+    },
     {
       "title": "The most Dangerous Black Liberal EVER",
       "link": "https://www.youtube.com/watch?v=E6rjwXGTEoU",
@@ -21484,20 +22898,6 @@
       "scanned_at": "2026-11-10T15:51:22.060844+00:00"
     },
     {
-      "title": "TOMORA bring a ravey surrealist party to London’s Roundhouse",
-      "link": "https://diymag.com/review/live/tomora-roundhouse-london",
-      "published": "Mon, 02 Nov 2026 13:00:00 +0000",
-      "published_iso": "2026-11-02T13:00:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-10T15:51:21.373175+00:00"
-    },
-    {
       "title": "The Body & Cel Genesis Announce Collaborative 2027 North American Tour",
       "link": "https://consequence.net/2026/11/the-body-cel-genesis-tour-2027/",
       "published": "Mon, 09 Nov 2026 19:29:52 +0000",
@@ -22642,34 +24042,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-11-09T17:52:36.115524+00:00"
-    },
-    {
-      "title": "Robyn, Kelis among first names for Mighty Hoopla 2027",
-      "link": "https://diymag.com/news/robyn-kelis-among-first-names-for-mighty-hoopla-2027",
-      "published": "Mon, 02 Nov 2026 10:30:00 +0000",
-      "published_iso": "2026-11-02T10:30:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-09T17:52:36.002976+00:00"
-    },
-    {
-      "title": "Primavera Sound reveals 2027 day splits&nbsp;",
-      "link": "https://diymag.com/news/primavera-sound-reveals-2027-day-splits",
-      "published": "Mon, 02 Nov 2026 13:40:00 +0000",
-      "published_iso": "2026-11-02T13:40:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Indie"
-      ],
-      "artist": "Primavera Sound",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-09T17:52:36.002915+00:00"
     },
     {
       "title": "Bearded Theory announces 2027 lineup",
@@ -28790,74 +30162,6 @@
       "scanned_at": "2026-11-04T15:48:55.549533+00:00"
     },
     {
-      "title": "This List is Insane",
-      "link": "https://www.youtube.com/watch?v=Z3QCa2eUrh4",
-      "published": "2026-11-03T08:24:01+00:00",
-      "published_iso": "2026-11-03T08:24:01+00:00",
-      "source": "fantano",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "Z3QCa2eUrh4"
-      },
-      "scanned_at": "2026-11-03T15:35:28.394656+00:00"
-    },
-    {
-      "title": "Revlow - Tonight",
-      "link": "https://www.youtube.com/watch?v=XpV-clj2694",
-      "published": "2026-11-02T18:00:23+00:00",
-      "published_iso": "2026-11-02T18:00:23+00:00",
-      "source": "blanc",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Revlow",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "XpV-clj2694"
-      },
-      "scanned_at": "2026-11-03T15:33:06.061210+00:00"
-    },
-    {
-      "title": "Neon Shards x Montse Torres - Defenders",
-      "link": "https://www.youtube.com/watch?v=QDUsA0pgJ5Y",
-      "published": "2026-11-02T21:00:27+00:00",
-      "published_iso": "2026-11-02T21:00:27+00:00",
-      "source": "NewRetroWave",
-      "genres": [
-        "NewRetroWave"
-      ],
-      "artist": "Neon Shards x Montse Torres",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "QDUsA0pgJ5Y"
-      },
-      "scanned_at": "2026-11-03T15:32:45.048722+00:00"
-    },
-    {
-      "title": "Queens of the Stone Age - Perfecth ALBUM REVIEW",
-      "link": "https://www.youtube.com/watch?v=KouRFIOyqws",
-      "published": "2026-11-03T05:25:33+00:00",
-      "published_iso": "2026-11-03T05:25:33+00:00",
-      "source": "theneedledrop",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Queens of the Stone Age",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "KouRFIOyqws"
-      },
-      "scanned_at": "2026-11-03T15:32:41.054436+00:00"
-    },
-    {
       "title": "Deep & Uplifting House Mix in Brooklyn | Toribio",
       "link": "https://www.youtube.com/watch?v=RU7iSPuRQrU",
       "published": "2026-11-03T13:29:58+00:00",
@@ -28941,37 +30245,6 @@
         "video_id": "V8HVygM1Z6I"
       },
       "scanned_at": "2026-11-03T15:32:06.160128+00:00"
-    },
-    {
-      "title": "KEXP’s Dusty Henry on Jo Passed’s Tribute to Their Very Zen Cat",
-      "link": "https://omny.fm/shows/kexp-song-of-the-day/kexp-s-dusty-henry-on-jo-passed-s-tribute-to-their-very-zen-cat",
-      "published": "Tue, 03 Nov 2026 08:00:00 +0000",
-      "published_iso": "2026-11-03T08:00:00+00:00",
-      "source": "KEXP (In Our Headphones)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "audio",
-        "url": "https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/9288fb39-a861-4839-b9cf-b4f6014c26b9/audio.mp3?utm_source=Podcast&in_playlist=4ac1c451-4315-4096-ab9b-aa40002038c4"
-      },
-      "scanned_at": "2026-11-03T15:31:45.896693+00:00"
-    },
-    {
-      "title": "The Best Physical Media Releases Of October 2026",
-      "link": "https://uproxx.com/music/the-best-physical-media-releases-of-october-2026/",
-      "published": "Mon, 02 Nov 2026 18:48:52 +0000",
-      "published_iso": "2026-11-02T18:48:52+00:00",
-      "source": "Uproxx Music",
-      "genres": [
-        "Hip-Hop/Pop"
-      ],
-      "artist": "The Best Physical Media",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:12.090058+00:00"
     },
     {
       "title": "Live Report: Left Of The Dial 2026",
@@ -29118,118 +30391,6 @@
       "scanned_at": "2026-11-03T15:31:11.036785+00:00"
     },
     {
-      "title": "Andy Garcia, David Foster, Paul Anka Lead Kennedy Center Honors",
-      "link": "https://www.rollingstone.com/music/music-news/andy-garcia-david-foster-paul-anka-kennedy-center-honors-1235651317/",
-      "published": "Mon, 02 Nov 2026 17:49:03 +0000",
-      "published_iso": "2026-11-02T17:49:03+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:06.284175+00:00"
-    },
-    {
-      "title": "Timbaland Sues Ex-Managers for $15 Million, Fires Back at Claim He Blew Fortune",
-      "link": "https://www.rollingstone.com/music/music-news/timbaland-sues-ex-managers-lawsuit-1235651347/",
-      "published": "Mon, 02 Nov 2026 20:01:35 +0000",
-      "published_iso": "2026-11-02T20:01:35+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Timbaland Sues Ex",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:06.284119+00:00"
-    },
-    {
-      "title": "Steel Guitars by the Dozen: A Cultish Concert Pays Tribute to the Most Country Instrument of All",
-      "link": "https://www.rollingstone.com/music/music-features/steel-guitar-sho-bud-concert-slash-1235651450/",
-      "published": "Mon, 02 Nov 2026 21:42:26 +0000",
-      "published_iso": "2026-11-02T21:42:26+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Country"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:06.284062+00:00"
-    },
-    {
-      "title": "Trent Reznor and Atticus Ross Scored ‘The Further Mis-Adventures of Cliff Booth’",
-      "link": "https://www.rollingstone.com/music/music-news/trent-reznor-atticus-ross-misadventures-cliff-booth-1235651484/",
-      "published": "Mon, 02 Nov 2026 22:49:49 +0000",
-      "published_iso": "2026-11-02T22:49:49+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:06.283999+00:00"
-    },
-    {
-      "title": "Justin Timberlake to Drop a Docuseries Featuring Janet Jackson Discussing Super Bowl Debacle",
-      "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-docuseries-janet-jackson-super-bowl-1235651589/",
-      "published": "Mon, 02 Nov 2026 23:20:53 +0000",
-      "published_iso": "2026-11-02T23:20:53+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Justin Timberlake to",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:06.283933+00:00"
-    },
-    {
-      "title": "Dallas Cowboys Cheerleaders Drop My Chemical Romance Lawsuit, but War of Words Rages On",
-      "link": "https://www.rollingstone.com/music/music-news/my-chemical-romance-dallas-cowboys-cheerleaders-uniforms-1235651651/",
-      "published": "Tue, 03 Nov 2026 01:55:35 +0000",
-      "published_iso": "2026-11-03T01:55:35+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Dallas Cowboys Cheerleaders",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:06.283880+00:00"
-    },
-    {
-      "title": "Bruce Springsteen Backs Abdul El-Sayed for Senate: ‘A Fighter Against the Corrupt’",
-      "link": "https://www.rollingstone.com/music/music-news/bruce-springsteen-backs-abdul-el-sayed-for-senate-1235651655/",
-      "published": "Tue, 03 Nov 2026 03:05:57 +0000",
-      "published_iso": "2026-11-03T03:05:57+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Emo"
-      ],
-      "artist": "Bruce Springsteen Backs Abdul El",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:06.283832+00:00"
-    },
-    {
-      "title": "The Chicks Postpone Los Angeles Concert Hours Before Showtime Due to Illness",
-      "link": "https://www.rollingstone.com/music/music-news/the-chicks-postpone-los-angeles-concert-illness-1235651668/",
-      "published": "Tue, 03 Nov 2026 04:18:35 +0000",
-      "published_iso": "2026-11-03T04:18:35+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:06.283767+00:00"
-    },
-    {
       "title": "Mick Jagger Praises Sam Fender’s Rolling Stones Cover",
       "link": "https://www.rollingstone.com/music/music-news/mick-jagger-sam-fender-you-cant-always-get-what-you-want-1235651718/",
       "published": "Tue, 03 Nov 2026 15:22:04 +0000",
@@ -29242,193 +30403,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-11-03T15:31:06.283697+00:00"
-    },
-    {
-      "title": "Get To Know… Bathing Suits",
-      "link": "https://diymag.com/interview/get-to-know-bathing-suits",
-      "published": "Mon, 02 Nov 2026 18:08:00 +0000",
-      "published_iso": "2026-11-02T18:08:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Electronic/Dance",
-        "Ambient/Experimental",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:06.139135+00:00"
-    },
-    {
-      "title": "My Chemical Romance’s Black Parade First Anniversary Reissue to Ever Top Billboard 200",
-      "link": "https://consequence.net/2026/11/my-chemical-romance-anniversay-reissue-debut-1-billboard/",
-      "published": "Mon, 02 Nov 2026 18:06:25 +0000",
-      "published_iso": "2026-11-02T18:06:25+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840908+00:00"
-    },
-    {
-      "title": "David Mamet, Andy Garcia, Paul Anka Consent to Receive 2026 Kennedy Center Honors",
-      "link": "https://consequence.net/2026/11/2026-kennedy-center-honors-david-mamet-andy-garcia/",
-      "published": "Mon, 02 Nov 2026 18:10:36 +0000",
-      "published_iso": "2026-11-02T18:10:36+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840831+00:00"
-    },
-    {
-      "title": "Deep Purple’s Ian Gillan Gives Update After “Medical Emergency,” Band Postpones Remainder of Tour",
-      "link": "https://consequence.net/2026/11/deep-purple-ian-gillan-update-medical-emergency/",
-      "published": "Mon, 02 Nov 2026 18:44:34 +0000",
-      "published_iso": "2026-11-02T18:44:34+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840758+00:00"
-    },
-    {
-      "title": "Boy Throb Announce 2027 North American Tour",
-      "link": "https://consequence.net/2026/11/boy-throb-2027-north-american-tour/",
-      "published": "Mon, 02 Nov 2026 19:07:45 +0000",
-      "published_iso": "2026-11-02T19:07:45+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Boy Throb",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840656+00:00"
-    },
-    {
-      "title": "Godzilla Minus Zero Review: Bigger, Louder, Chonkier, and Beautiful",
-      "link": "https://consequence.net/2026/11/godzilla-minus-zero-review-takashi-yamazaki/",
-      "published": "Mon, 02 Nov 2026 19:32:08 +0000",
-      "published_iso": "2026-11-02T19:32:08+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840601+00:00"
-    },
-    {
-      "title": "A Perfect Circle’s Billy Howerdel Auctioning 120-Plus Items of Gear and Memorabilia",
-      "link": "https://consequence.net/2026/11/a-perfect-circle-billy-howerdel-auction/",
-      "published": "Mon, 02 Nov 2026 19:44:51 +0000",
-      "published_iso": "2026-11-02T19:44:51+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Emo"
-      ],
-      "artist": "A Perfect Circle’s Billy Howerdel Auctioning 120",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840539+00:00"
-    },
-    {
-      "title": "The Viral Bar Owner Who Stole Conan’s Subway Takes Episode Is Back for More",
-      "link": "https://consequence.net/2026/11/debbie-shields-subway-takes-confessions-pod/",
-      "published": "Mon, 02 Nov 2026 19:51:53 +0000",
-      "published_iso": "2026-11-02T19:51:53+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840460+00:00"
-    },
-    {
-      "title": "David Byrne Hails Argentina’s New Generation of Musicians in Latest Curated Playlist: “It’s a Moment!”",
-      "link": "https://consequence.net/2026/11/david-byrne-argentina-playlist/",
-      "published": "Mon, 02 Nov 2026 20:17:29 +0000",
-      "published_iso": "2026-11-02T20:17:29+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Punk",
-        "Electronic/Dance",
-        "New Wave/Synth"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840381+00:00"
-    },
-    {
-      "title": "Pixies Unearth Four Archival Tracks, Including Steve Albini Version of “Dig for Fire”",
-      "link": "https://consequence.net/2026/11/pixies-archival-tracks-dig-for-fire-albini/",
-      "published": "Mon, 02 Nov 2026 20:42:41 +0000",
-      "published_iso": "2026-11-02T20:42:41+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Punk"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840305+00:00"
-    },
-    {
-      "title": "Panchiko Announces 2027 US Tour Behind New Album Chimera",
-      "link": "https://consequence.net/2026/11/panchiko-2027-us-tour/",
-      "published": "Mon, 02 Nov 2026 21:43:45 +0000",
-      "published_iso": "2026-11-02T21:43:45+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Panchiko",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840226+00:00"
-    },
-    {
-      "title": "Spike Lee Invented the Red Yankees Hat That Fred Durst Made Famous: “He Didn’t Have It Before Me”",
-      "link": "https://consequence.net/2026/11/spike-lee-invented-red-yankees-hat-fred-durst/",
-      "published": "Mon, 02 Nov 2026 22:15:35 +0000",
-      "published_iso": "2026-11-02T22:15:35+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840171+00:00"
-    },
-    {
-      "title": "Tove Lo Extends “ESTRUS World Tour” with Spring 2027 US Dates",
-      "link": "https://consequence.net/2026/11/tove-lo-2027-us-tour-dates/",
-      "published": "Mon, 02 Nov 2026 22:42:03 +0000",
-      "published_iso": "2026-11-02T22:42:03+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.840086+00:00"
     },
     {
       "title": "The Cure’s Robert Smith Promises More Concerts and New Music in 2027",
@@ -29471,34 +30445,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-11-03T15:31:04.839848+00:00"
-    },
-    {
-      "title": "Detroit techno pioneer Juan Atkins has died, but his legacy lives on",
-      "link": "https://www.thefader.com/2026/11/02/juan-atkins-passed-away-64-legacy-detroit-techno",
-      "published": "Mon, 02 Nov 2026 13:00:23 -0500",
-      "published_iso": "2026-11-02T18:00:23+00:00",
-      "source": "The Fader",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.708851+00:00"
-    },
-    {
-      "title": "Yaeji’s “ddr” is a footwork-inspired healing",
-      "link": "https://www.thefader.com/2026/11/02/yaeji-ddr-new-single-footwork-paragon",
-      "published": "Mon, 02 Nov 2026 17:00:17 -0500",
-      "published_iso": "2026-11-02T22:00:17+00:00",
-      "source": "The Fader",
-      "genres": [
-        "Hip-Hop/Pop"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:04.708789+00:00"
     },
     {
       "title": "Sam Fender soundtracks 2026 John Lewis Christmas advert with cover of The Rolling Stones’ ‘You Can’t Always Get What You Want’",
@@ -29572,90 +30518,6 @@
       "scanned_at": "2026-11-03T15:31:04.459348+00:00"
     },
     {
-      "title": "Band To Watch: RIP Magic",
-      "link": "https://stereogum.com/2516252/band-to-watch-rip-magic/interviews/band-to-watch/",
-      "published": "Mon, 02 Nov 2026 17:31:04 +0000",
-      "published_iso": "2026-11-02T17:31:04+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:03.927225+00:00"
-    },
-    {
-      "title": "Joshua Idehen – “Say Less”",
-      "link": "https://stereogum.com/2516336/joshua-idehen-say-less/music/",
-      "published": "Mon, 02 Nov 2026 17:48:00 +0000",
-      "published_iso": "2026-11-02T17:48:00+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Joshua Idehen",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:03.927178+00:00"
-    },
-    {
-      "title": "Listen To Maiya Blaney’s Understated Mary Bed EP",
-      "link": "https://stereogum.com/2516313/listen-to-maiya-blaneys-understated-mary-bed-ep/music/",
-      "published": "Mon, 02 Nov 2026 18:00:12 +0000",
-      "published_iso": "2026-11-02T18:00:12+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:03.927125+00:00"
-    },
-    {
-      "title": "Kennedy Center 2026 Honorees Include Paul Anka, Barbara Mandrell, David Foster",
-      "link": "https://stereogum.com/2516347/kennedy-center-2026-honorees-include-paul-anka-barbara-mandrell-david-foster/news/",
-      "published": "Mon, 02 Nov 2026 18:06:51 +0000",
-      "published_iso": "2026-11-02T18:06:51+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:03.927064+00:00"
-    },
-    {
-      "title": "Chastity Belt – “Friends For This”",
-      "link": "https://stereogum.com/2516394/chastity-belt-friends-for-this/music/",
-      "published": "Mon, 02 Nov 2026 21:26:54 +0000",
-      "published_iso": "2026-11-02T21:26:54+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Chastity Belt",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:03.926997+00:00"
-    },
-    {
-      "title": "Justin Timberlake Prepping “Tell-All” Docuseries Featuring Janet Jackson",
-      "link": "https://stereogum.com/2516399/justin-timberlake-prepping-four-part-tell-all-docuseries-featuring-janet-jackson/news/",
-      "published": "Mon, 02 Nov 2026 22:55:32 +0000",
-      "published_iso": "2026-11-02T22:55:32+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:03.926941+00:00"
-    },
-    {
       "title": "Her New Knife – “lyre”",
       "link": "https://stereogum.com/2516407/her-new-knife-lyre/music/",
       "published": "Tue, 03 Nov 2026 13:09:40 +0000",
@@ -29698,34 +30560,6 @@
       "scanned_at": "2026-11-03T15:31:03.926735+00:00"
     },
     {
-      "title": "Trent Reznor and Atticus Ross Are Back at It (Scoring David Fincher Movies)",
-      "link": "https://pitchfork.com/story/trent-reznor-and-atticus-ross-david-fincher-mis-adventures-of-cliff-booth/",
-      "published": "Mon, 02 Nov 2026 18:39:08 +0000",
-      "published_iso": "2026-11-02T18:39:08+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:03.638009+00:00"
-    },
-    {
-      "title": "Nettspend, Gracie Abrams, Factory Floor, and More: This Week’s Pitchfork Selects Playlist",
-      "link": "https://pitchfork.com/story/nettspend-gracie-abrams-factory-floor-pitchfork-selects-playlist-songs-of-the-week/",
-      "published": "Mon, 02 Nov 2026 20:13:06 +0000",
-      "published_iso": "2026-11-02T20:13:06+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-03T15:31:03.637943+00:00"
-    },
-    {
       "title": "Charlotte Adigéry and Bolis Pupul Line Up New Album and Tour",
       "link": "https://pitchfork.com/story/charlotte-adigery-and-bolis-pupul-line-up-new-album-and-tour/",
       "published": "Tue, 03 Nov 2026 14:08:24 +0000",
@@ -29752,865 +30586,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-11-03T15:31:03.637804+00:00"
-    },
-    {
-      "title": "Abstract Rube & Kenny Segal - Through The Darkness (Official Audio)",
-      "link": "https://www.youtube.com/watch?v=oW4rjsa0QlM",
-      "published": "2026-11-02T16:00:00+00:00",
-      "published_iso": "2026-11-02T16:00:00+00:00",
-      "source": "Rhymesayers Entertainment",
-      "genres": [
-        "Ambient/Experimental"
-      ],
-      "artist": "Abstract Rube & Kenny Segal",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "oW4rjsa0QlM"
-      },
-      "scanned_at": "2026-11-02T17:30:57.864165+00:00"
-    },
-    {
-      "title": "Chanpan - speculations (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=e2eFWYYWdV0",
-      "published": "2026-11-02T12:00:16+00:00",
-      "published_iso": "2026-11-02T12:00:16+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Chanpan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "e2eFWYYWdV0"
-      },
-      "scanned_at": "2026-11-02T17:30:22.986715+00:00"
-    },
-    {
-      "title": "Chanpan - endlessly (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=P-a0yWL-u98",
-      "published": "2026-11-02T12:00:16+00:00",
-      "published_iso": "2026-11-02T12:00:16+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Chanpan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "P-a0yWL-u98"
-      },
-      "scanned_at": "2026-11-02T17:30:22.875899+00:00"
-    },
-    {
-      "title": "Chanpan - buzzin (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=mxLJxKfrCeM",
-      "published": "2026-11-02T12:00:29+00:00",
-      "published_iso": "2026-11-02T12:00:29+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Chanpan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "mxLJxKfrCeM"
-      },
-      "scanned_at": "2026-11-02T17:30:22.766480+00:00"
-    },
-    {
-      "title": "Chanpan - romantic (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=bVwSZQPjRYE",
-      "published": "2026-11-02T12:00:39+00:00",
-      "published_iso": "2026-11-02T12:00:39+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Chanpan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "bVwSZQPjRYE"
-      },
-      "scanned_at": "2026-11-02T17:30:22.651800+00:00"
-    },
-    {
-      "title": "Chanpan - Full Performance (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=dW_7LAB1zF8",
-      "published": "2026-11-02T16:00:21+00:00",
-      "published_iso": "2026-11-02T16:00:21+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Chanpan",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "dW_7LAB1zF8"
-      },
-      "scanned_at": "2026-11-02T17:30:22.545906+00:00"
-    },
-    {
-      "title": "Jungle: Tiny Desk Concert",
-      "link": "https://www.youtube.com/watch?v=73wCQRQb7v0",
-      "published": "2026-11-02T10:00:33+00:00",
-      "published_iso": "2026-11-02T10:00:33+00:00",
-      "source": "NPR Music (Tiny Desk)",
-      "genres": [
-        "R&B/Soul",
-        "Electronic/Dance"
-      ],
-      "artist": "Jungle",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "73wCQRQb7v0"
-      },
-      "scanned_at": "2026-11-02T17:30:18.867228+00:00"
-    },
-    {
-      "title": "The Womack Sisters - I Am Your Season | A COLORS SHOW",
-      "link": "https://www.youtube.com/watch?v=DuwDrPcC5fs",
-      "published": "2026-11-02T17:00:07+00:00",
-      "published_iso": "2026-11-02T17:00:07+00:00",
-      "source": "COLORS",
-      "genres": [
-        "R&B/Soul"
-      ],
-      "artist": "The Womack Sisters",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "DuwDrPcC5fs"
-      },
-      "scanned_at": "2026-11-02T17:30:02.948280+00:00"
-    },
-    {
-      "title": "RIIZE Pick Out Their Favourite Night-Time Relaxation Songs",
-      "link": "https://www.clashmusic.com/features/riize-pick-out-their-favourite-night-time-relaxation-songs/",
-      "published": "Mon, 02 Nov 2026 11:09:58 +0000",
-      "published_iso": "2026-11-02T11:09:58+00:00",
-      "source": "Clash",
-      "genres": [
-        "R&B/Soul",
-        "K-Pop/J-Pop"
-      ],
-      "artist": "RIIZE Pick Out Their Favourite Night",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.690579+00:00"
-    },
-    {
-      "title": "Tin Lung Shares Foreboding Number ‘THAT’S WHAT THE MONEY IS FOR’",
-      "link": "https://www.clashmusic.com/news/tin-lung-shares-foreboding-number-thats-what-the-money-is-for/",
-      "published": "Mon, 02 Nov 2026 11:17:54 +0000",
-      "published_iso": "2026-11-02T11:17:54+00:00",
-      "source": "Clash",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Tin Lung",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.690509+00:00"
-    },
-    {
-      "title": "Atlas Sound Returns With ‘Octoberland’ – His First New Release In 15 Years",
-      "link": "https://www.clashmusic.com/news/atlas-sound-returns-with-octoberland-his-first-new-release-in-15-years/",
-      "published": "Mon, 02 Nov 2026 12:06:44 +0000",
-      "published_iso": "2026-11-02T12:06:44+00:00",
-      "source": "Clash",
-      "genres": [
-        "General"
-      ],
-      "artist": "Atlas Sound",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.690443+00:00"
-    },
-    {
-      "title": "RAYE Will Headline BST Hyde Park 2027",
-      "link": "https://www.clashmusic.com/live/raye-will-headline-bst-hyde-park-2027/",
-      "published": "Mon, 02 Nov 2026 12:17:23 +0000",
-      "published_iso": "2026-11-02T12:17:23+00:00",
-      "source": "Clash",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.690362+00:00"
-    },
-    {
-      "title": "The Itch Share New Song ‘Planned Obsolescence’",
-      "link": "https://www.clashmusic.com/news/the-itch-share-new-song-planned-obsolescence/",
-      "published": "Mon, 02 Nov 2026 12:56:41 +0000",
-      "published_iso": "2026-11-02T12:56:41+00:00",
-      "source": "Clash",
-      "genres": [
-        "Alternative/Indie"
-      ],
-      "artist": "The Itch",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.690297+00:00"
-    },
-    {
-      "title": "Bess Atwell Introduces New Album ‘Cut A Figure’",
-      "link": "https://www.clashmusic.com/news/bess-atwell-introduces-new-album-cut-a-figure/",
-      "published": "Mon, 02 Nov 2026 14:40:11 +0000",
-      "published_iso": "2026-11-02T14:40:11+00:00",
-      "source": "Clash",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.690224+00:00"
-    },
-    {
-      "title": "Naya Yeira Finds Soulful Renewal On New EP ‘almost there’",
-      "link": "https://www.clashmusic.com/news/naya-yeira-finds-soulful-renewal-on-new-ep-almost-there/",
-      "published": "Mon, 02 Nov 2026 15:17:36 +0000",
-      "published_iso": "2026-11-02T15:17:36+00:00",
-      "source": "Clash",
-      "genres": [
-        "R&B/Soul"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.690145+00:00"
-    },
-    {
-      "title": "Their Library: Gloria de Oliveira",
-      "link": "https://www.clashmusic.com/features/their-library-gloria-de-oliveira/",
-      "published": "Mon, 02 Nov 2026 16:30:20 +0000",
-      "published_iso": "2026-11-02T16:30:20+00:00",
-      "source": "Clash",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.690056+00:00"
-    },
-    {
-      "title": "Deep Purple Postpone European Tour Following Ian Gillan Health Emergency",
-      "link": "https://www.clashmusic.com/news/deep-purple-postpone-european-tour-following-ian-gillan-health-emergency/",
-      "published": "Mon, 02 Nov 2026 17:09:44 +0000",
-      "published_iso": "2026-11-02T17:09:44+00:00",
-      "source": "Clash",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.689987+00:00"
-    },
-    {
-      "title": "Olivia Rodrigo Confirms Festive Single ‘Take Me Home (4 Christmas)’",
-      "link": "https://www.clashmusic.com/news/olivia-rodrigo-confirms-festive-single-take-me-home-4-christmas/",
-      "published": "Mon, 02 Nov 2026 17:23:44 +0000",
-      "published_iso": "2026-11-02T17:23:44+00:00",
-      "source": "Clash",
-      "genres": [
-        "General"
-      ],
-      "artist": "Olivia Rodrigo",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:26.689896+00:00"
-    },
-    {
-      "title": "Juan Atkins Showed Dance Music the Future",
-      "link": "https://www.rollingstone.com/music/music-features/juan-atkins-techno-pioneer-tribute-1235651163/",
-      "published": "Mon, 02 Nov 2026 15:26:23 +0000",
-      "published_iso": "2026-11-02T15:26:23+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Electronic/Dance",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:21.144525+00:00"
-    },
-    {
-      "title": "Watch Aerosmith Play ‘Walk This Way’ With Run-DMC at Final Hollywood Bowl Show",
-      "link": "https://www.rollingstone.com/music/music-news/aerosmith-walk-this-way-run-dmc-hollywood-bowl-1235651212/",
-      "published": "Mon, 02 Nov 2026 15:27:11 +0000",
-      "published_iso": "2026-11-02T15:27:11+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:21.144483+00:00"
-    },
-    {
-      "title": "Marty Erlichman, Barbra Streisand’s Manager Since the 1960s, Dead at 97",
-      "link": "https://www.rollingstone.com/music/music-news/marty-erlichman-barbra-streisand-manager-dead-1235651157/",
-      "published": "Mon, 02 Nov 2026 15:53:42 +0000",
-      "published_iso": "2026-11-02T15:53:42+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:21.144427+00:00"
-    },
-    {
-      "title": "How Harry Styles Took Over New York City",
-      "link": "https://www.rollingstone.com/music/music-lists/harry-styles-msg-resdiency-new-york-city-1235650490/",
-      "published": "Mon, 02 Nov 2026 16:18:32 +0000",
-      "published_iso": "2026-11-02T16:18:32+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:21.144373+00:00"
-    },
-    {
-      "title": "Britney Spears Says Kevin Federline and Jamie Lynn Spears Made Her ‘Feel Like a Slave’",
-      "link": "https://www.rollingstone.com/music/music-news/britney-spears-find-a-new-family-1235651260/",
-      "published": "Mon, 02 Nov 2026 16:32:46 +0000",
-      "published_iso": "2026-11-02T16:32:46+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:21.144324+00:00"
-    },
-    {
-      "title": "Kevin Saunderson and Derrick May Honor Belleville Three ‘Brother’ Juan Atkins",
-      "link": "https://www.rollingstone.com/music/music-news/juan-atkins-tribute-derrick-may-kevin-saunderson-techno-1235651287/",
-      "published": "Mon, 02 Nov 2026 16:43:53 +0000",
-      "published_iso": "2026-11-02T16:43:53+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:21.144268+00:00"
-    },
-    {
-      "title": "Zach Bryan’s New Song Is a Cover By an Obscure Kentucky Songwriter",
-      "link": "https://www.rollingstone.com/music/music-country/zach-bryan-covers-kentucky-hurricane-ian-noe-1235651328/",
-      "published": "Mon, 02 Nov 2026 16:59:21 +0000",
-      "published_iso": "2026-11-02T16:59:21+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Zach Bryan’s New Song Is a",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:21.144214+00:00"
-    },
-    {
-      "title": "Kings of Leon, Ella Langley, Flo Rida Tapped for Morgan Wallen’s Sand in My Boots Fest",
-      "link": "https://www.rollingstone.com/music/music-country/morgan-wallen-kings-of-leon-sand-in-my-boots-lineup-1235651282/",
-      "published": "Mon, 02 Nov 2026 17:00:28 +0000",
-      "published_iso": "2026-11-02T17:00:28+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:21.144159+00:00"
-    },
-    {
-      "title": "Rock Werchter adds Turnstile and Massive Attack to 2027 lineup&nbsp;",
-      "link": "https://diymag.com/news/belgium-rock-werchter-festival-turnstile-massive-attack-2027-lineup",
-      "published": "Mon, 02 Nov 2026 11:52:00 +0000",
-      "published_iso": "2026-11-02T11:52:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:20.144741+00:00"
-    },
-    {
-      "title": "CHVRCHES drop soaring new single ‘Overthinker’",
-      "link": "https://diymag.com/news/chvrches-overthinker-new-album-all-the-kings-men",
-      "published": "Mon, 02 Nov 2026 12:21:00 +0000",
-      "published_iso": "2026-11-02T12:21:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "New Wave/Synth"
-      ],
-      "artist": "CHVRCHES",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:20.144693+00:00"
-    },
-    {
-      "title": "RAYE announced as second headliner for BST Hyde Park 2027",
-      "link": "https://diymag.com/news/raye-announced-as-second-headliner-for-bst-hyde-park-2027",
-      "published": "Mon, 02 Nov 2026 12:32:00 +0000",
-      "published_iso": "2026-11-02T12:32:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:20.144640+00:00"
-    },
-    {
-      "title": "Steven Tyler Refutes Bill Burr’s Claim of Final Shows: “You Can’t Get Rid of Aerosmith”",
-      "link": "https://consequence.net/2026/11/steven-tyler-you-cant-get-rid-of-aerosmith/",
-      "published": "Mon, 02 Nov 2026 14:49:23 +0000",
-      "published_iso": "2026-11-02T14:49:23+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.571665+00:00"
-    },
-    {
-      "title": "Sufjan Stevens Releases First New Christmas Song in Nearly 15 Years: Stream",
-      "link": "https://consequence.net/2026/11/sufjan-stevens-on-this-christmas-new-song/",
-      "published": "Mon, 02 Nov 2026 15:00:33 +0000",
-      "published_iso": "2026-11-02T15:00:33+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Sufjan Stevens",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.571574+00:00"
-    },
-    {
-      "title": "Morgan Wallen Unveils Sand In My Boots 2027 Lineup: Kings of Leon, Ella Langley, and More",
-      "link": "https://consequence.net/2026/11/sand-in-my-boots-2027-morgan-wallen-kings-of-leon-ella-langley/",
-      "published": "Mon, 02 Nov 2026 15:06:15 +0000",
-      "published_iso": "2026-11-02T15:06:15+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Morgan Wallen",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.571516+00:00"
-    },
-    {
-      "title": "Natalia Lafourcade, Carlos Santana, and Edgar Barrera Find Hope in the Face of Violence in “Hermano”",
-      "link": "https://consequence.net/2026/11/natalia-lafourcade-carlos-santana-edgar-barrera-hermano/",
-      "published": "Mon, 02 Nov 2026 15:37:37 +0000",
-      "published_iso": "2026-11-02T15:37:37+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.571455+00:00"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping Soundtrack to Feature Stevie Nicks, The Cure, and Jennifer Lawrence",
-      "link": "https://consequence.net/2026/11/the-hunger-games-sunrise-on-the-reaping-soundtrack-tracklist-stevie-nicks-the-cure/",
-      "published": "Mon, 02 Nov 2026 16:20:24 +0000",
-      "published_iso": "2026-11-02T16:20:24+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.571370+00:00"
-    },
-    {
-      "title": "Trent Reznor and Atticus Ross Scored David Fincher’s The Further Mis-Adventures of Cliff Booth",
-      "link": "https://consequence.net/2026/11/trent-reznor-atticus-ross-cliff-booth-movie/",
-      "published": "Mon, 02 Nov 2026 16:59:06 +0000",
-      "published_iso": "2026-11-02T16:59:06+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.571290+00:00"
-    },
-    {
-      "title": "Daddy Yankee Talks Biggie, Dancehall, and Coining the Term “Reggaeton” on Track Star: Watch",
-      "link": "https://consequence.net/2026/11/daddy-yankee-track-star-reggaeton/",
-      "published": "Mon, 02 Nov 2026 17:02:13 +0000",
-      "published_iso": "2026-11-02T17:02:13+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Reggae/Ska",
-        "Latin"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.571208+00:00"
-    },
-    {
-      "title": "Rachel Bilson, Arden Myrin, and Rob Riggle on Christmas at the Kringles, Drunk Santas, and Christmas Cults: Podcast",
-      "link": "https://consequence.net/2026/11/christmas-at-the-kringles-rachel-bilson-arden-myrin-rob-riggle/",
-      "published": "Mon, 02 Nov 2026 17:08:33 +0000",
-      "published_iso": "2026-11-02T17:08:33+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.571117+00:00"
-    },
-    {
-      "title": "@ share ‘Running Down Calliope’, their exclusive playlist to accompany The Cover",
-      "link": "https://www.nme.com/news/music/at-band-the-cover-playlist-3974769?utm_source=rss&utm_medium=rss&utm_campaign=at-band-the-cover-playlist",
-      "published": "Mon, 02 Nov 2026 09:30:54 +0000",
-      "published_iso": "2026-11-02T09:30:54+00:00",
-      "source": "NME",
-      "genres": [
-        "Folk/Americana",
-        "Alternative/Indie"
-      ],
-      "artist": "@",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.263029+00:00"
-    },
-    {
-      "title": "Queens Of The Stone Age announce European leg of 2027 ‘Perfecth’ world tour",
-      "link": "https://www.nme.com/news/music/queens-of-the-stone-age-announce-european-2027-perfecth-tour-buy-tickets-3974781?utm_source=rss&utm_medium=rss&utm_campaign=queens-of-the-stone-age-announce-european-2027-perfecth-tour-buy-tickets",
-      "published": "Mon, 02 Nov 2026 09:44:09 +0000",
-      "published_iso": "2026-11-02T09:44:09+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Queens Of The Stone Age",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.262957+00:00"
-    },
-    {
-      "title": "Tim Burgess’ Merch Market announces 2027 events in London, Manchester and Glasgow",
-      "link": "https://www.nme.com/news/music/tim-burgess-merch-market-announces-2027-events-london-manchester-glasgow-3974792?utm_source=rss&utm_medium=rss&utm_campaign=tim-burgess-merch-market-announces-2027-events-london-manchester-glasgow",
-      "published": "Mon, 02 Nov 2026 11:00:07 +0000",
-      "published_iso": "2026-11-02T11:00:07+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Tim Burgess’ Merch Market",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.262876+00:00"
-    },
-    {
-      "title": "BST Hyde Park 2027: RAYE announced as next headliner",
-      "link": "https://www.nme.com/news/music/bst-hyde-park-2027-raye-announced-as-next-headliner-3974801?utm_source=rss&utm_medium=rss&utm_campaign=bst-hyde-park-2027-raye-announced-as-next-headliner",
-      "published": "Mon, 02 Nov 2026 12:00:33 +0000",
-      "published_iso": "2026-11-02T12:00:33+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.262797+00:00"
-    },
-    {
-      "title": "Tributes paid after death of techno co-founder Juan Atkins, age 64: “A true visionary who opened the door for so many of us”",
-      "link": "https://www.nme.com/news/music/tributes-paid-after-death-of-techno-co-founder-juan-atkins-age-64-a-true-visionary-who-opened-the-door-for-so-many-of-us-3974814?utm_source=rss&utm_medium=rss&utm_campaign=tributes-paid-after-death-of-techno-co-founder-juan-atkins-age-64-a-true-visionary-who-opened-the-door-for-so-many-of-us",
-      "published": "Mon, 02 Nov 2026 12:35:42 +0000",
-      "published_iso": "2026-11-02T12:35:42+00:00",
-      "source": "NME",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Tributes paid after death of techno co",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.262729+00:00"
-    },
-    {
-      "title": "Mighty Hoopla celebrates 10th anniversary with huge 2027 line-up including Robyn, Pussycat Dolls, Kelis, Bebe Rexha, FLO, Nicola Roberts and more",
-      "link": "https://www.nme.com/news/music/mighty-hoopla-announces-10th-anniversary-2027-line-up-robyn-pussycat-dolls-kelis-bebe-rexha-flo-3974826?utm_source=rss&utm_medium=rss&utm_campaign=mighty-hoopla-announces-10th-anniversary-2027-line-up-robyn-pussycat-dolls-kelis-bebe-rexha-flo",
-      "published": "Mon, 02 Nov 2026 13:33:31 +0000",
-      "published_iso": "2026-11-02T13:33:31+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.262630+00:00"
-    },
-    {
-      "title": "Watch Harry Styles cover Talking Heads’ ‘Psycho Killer’ (and dress as NYC ‘pizza rat’) at final night of MSG residency",
-      "link": "https://www.nme.com/news/music/watch-harry-styles-cover-talking-heads-psycho-killer-and-dress-as-nyc-pizza-rat-at-final-night-of-msg-residency-3974850?utm_source=rss&utm_medium=rss&utm_campaign=watch-harry-styles-cover-talking-heads-psycho-killer-and-dress-as-nyc-pizza-rat-at-final-night-of-msg-residency",
-      "published": "Mon, 02 Nov 2026 17:05:36 +0000",
-      "published_iso": "2026-11-02T17:05:36+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Watch Harry Styles",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.262520+00:00"
-    },
-    {
-      "title": "Interpol announce intimate London replacement show after Bloc Party co-headline gig cancelled",
-      "link": "https://www.nme.com/news/music/interpol-london-olympia-british-airways-arc-bloc-party-replacement-show-tickets-3974851?utm_source=rss&utm_medium=rss&utm_campaign=interpol-london-olympia-british-airways-arc-bloc-party-replacement-show-tickets",
-      "published": "Mon, 02 Nov 2026 17:08:50 +0000",
-      "published_iso": "2026-11-02T17:08:50+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Interpol",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:17.262428+00:00"
-    },
-    {
-      "title": "The Alternative Number Ones: Marcy Playground’s “Sex And Candy”",
-      "link": "https://stereogum.com/2515639/the-alternative-number-ones-marcy-playgrounds-sex-and-candy/columns/the-alternative-number-ones/",
-      "published": "Mon, 02 Nov 2026 14:07:11 +0000",
-      "published_iso": "2026-11-02T14:07:11+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Punk",
-        "Emo",
-        "Grunge",
-        "Alternative/Indie",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.703348+00:00"
-    },
-    {
-      "title": "Wednesday Covered Deftones, ‘Til Tuesday, & More In Addams Family Costumes",
-      "link": "https://stereogum.com/2516273/wednesday-covered-deftones-til-tuesday-more-in-addams-family-costumes/news/",
-      "published": "Mon, 02 Nov 2026 14:37:25 +0000",
-      "published_iso": "2026-11-02T14:37:25+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.703126+00:00"
-    },
-    {
-      "title": "Techno Pioneer Juan Atkins Dead At 64",
-      "link": "https://stereogum.com/2516275/techno-pioneer-juan-atkins-dead-at-64/news/",
-      "published": "Mon, 02 Nov 2026 14:55:38 +0000",
-      "published_iso": "2026-11-02T14:55:38+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.703062+00:00"
-    },
-    {
-      "title": "Sufjan Stevens – “On This Christmas (It Only Gets Better)”",
-      "link": "https://stereogum.com/2516288/sufjan-stevens-on-this-christmas-it-only-gets-better/music/",
-      "published": "Mon, 02 Nov 2026 15:12:36 +0000",
-      "published_iso": "2026-11-02T15:12:36+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Sufjan Stevens",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.703012+00:00"
-    },
-    {
-      "title": "My Chemical Romance Land First #1 Album With The Black Parade 20 Years After Its Original Release",
-      "link": "https://stereogum.com/2516272/my-chemical-romance-land-first-1-album-with-the-black-parade-20-years-after-its-original-release/news/",
-      "published": "Mon, 02 Nov 2026 15:14:13 +0000",
-      "published_iso": "2026-11-02T15:14:13+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.702949+00:00"
-    },
-    {
-      "title": "Yaeji – “ddr”",
-      "link": "https://stereogum.com/2516296/yaeji-ddr/music/",
-      "published": "Mon, 02 Nov 2026 15:23:15 +0000",
-      "published_iso": "2026-11-02T15:23:15+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Yaeji",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.702880+00:00"
-    },
-    {
-      "title": "smush – “john dearly”",
-      "link": "https://stereogum.com/2516309/smush-john-dearly/news/",
-      "published": "Mon, 02 Nov 2026 15:45:32 +0000",
-      "published_iso": "2026-11-02T15:45:32+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "smush",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.702835+00:00"
-    },
-    {
-      "title": "Wiki Drops New Mixtape Papiseed Street Vol. 2",
-      "link": "https://stereogum.com/2516316/wiki-drops-new-mixtape-papiseed-street-vol-2/music/",
-      "published": "Mon, 02 Nov 2026 16:02:54 +0000",
-      "published_iso": "2026-11-02T16:02:54+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Wiki",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.702784+00:00"
-    },
-    {
-      "title": "Steven Tyler Addresses Bill Burr’s Claim That Aerosmith Won’t Play More Shows",
-      "link": "https://stereogum.com/2516327/steven-tyler-addresses-bill-burrs-claim-that-aerosmith-wont-play-more-shows/news/",
-      "published": "Mon, 02 Nov 2026 16:38:51 +0000",
-      "published_iso": "2026-11-02T16:38:51+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.702732+00:00"
-    },
-    {
-      "title": "Oso Oso – “the facts”",
-      "link": "https://stereogum.com/2516332/oso-oso-the-facts/music/",
-      "published": "Mon, 02 Nov 2026 16:51:09 +0000",
-      "published_iso": "2026-11-02T16:51:09+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Oso Oso",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.702652+00:00"
-    },
-    {
-      "title": "Computerwife – “Hammered”",
-      "link": "https://stereogum.com/2516335/computerwife-hammered-born-from-a-wish/music/",
-      "published": "Mon, 02 Nov 2026 17:19:06 +0000",
-      "published_iso": "2026-11-02T17:19:06+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Computerwife",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.702576+00:00"
-    },
-    {
-      "title": "Listen to Sufjan Stevens’ New Song “On This Christmas (It Only Gets Better)”",
-      "link": "https://pitchfork.com/story/listen-to-sufjan-stevens-new-song-on-this-christmas-it-only-gets-better/",
-      "published": "Mon, 02 Nov 2026 15:07:32 +0000",
-      "published_iso": "2026-11-02T15:07:32+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.395099+00:00"
-    },
-    {
-      "title": "New Music Releases and Upcoming Albums in 2026 and 2027",
-      "link": "https://pitchfork.com/news/new-album-releases/",
-      "published": "Mon, 02 Nov 2026 15:40:42 +0000",
-      "published_iso": "2026-11-02T15:40:42+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "New Music",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.395040+00:00"
-    },
-    {
-      "title": "Yaeji Plots a Dance Dance Revolution in New Single “DDR”",
-      "link": "https://pitchfork.com/story/yaeji-plots-a-dance-dance-revolution-in-new-ddr-video/",
-      "published": "Mon, 02 Nov 2026 16:27:19 +0000",
-      "published_iso": "2026-11-02T16:27:19+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Yaeji",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-02T17:29:16.394991+00:00"
     }
   ]
 }
