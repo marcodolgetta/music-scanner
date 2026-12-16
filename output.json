@@ -1,6 +1,844 @@
 {
-  "last_run": "2026-12-16T03:21:35.689251+00:00",
+  "last_run": "2026-12-16T18:34:14.345650+00:00",
   "entries": [
+    {
+      "title": "The LABEL Released a Drums Only Mix?! | 25 Days of Samples",
+      "link": "https://www.youtube.com/watch?v=9P4S8pkfBLk",
+      "published": "2026-12-16T16:00:27+00:00",
+      "published_iso": "2026-12-16T16:00:27+00:00",
+      "source": "Digging The Greats",
+      "genres": [
+        "R&B/Soul",
+        "Rock"
+      ],
+      "artist": "The LABEL Released a Drums Only Mix?! | 25 Days of",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "9P4S8pkfBLk"
+      },
+      "scanned_at": "2026-12-16T18:32:07.515892+00:00"
+    },
+    {
+      "title": "Ben Griff - Together",
+      "link": "https://www.youtube.com/watch?v=10wMahSq5AI",
+      "published": "2026-12-16T18:00:27+00:00",
+      "published_iso": "2026-12-16T18:00:27+00:00",
+      "source": "blanc",
+      "genres": [
+        "Electronic/Dance"
+      ],
+      "artist": "Ben Griff",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "10wMahSq5AI"
+      },
+      "scanned_at": "2026-12-16T18:30:38.281198+00:00"
+    },
+    {
+      "title": "cute songs to help you cope with brain rot",
+      "link": "https://www.youtube.com/watch?v=S0tikLGvuPs",
+      "published": "2026-12-16T05:04:15+00:00",
+      "published_iso": "2026-12-16T05:04:15+00:00",
+      "source": "Ambition",
+      "genres": [
+        "Jazz"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "S0tikLGvuPs"
+      },
+      "scanned_at": "2026-12-16T18:30:38.119616+00:00"
+    },
+    {
+      "title": "Honorable Mentions of 2026",
+      "link": "https://www.youtube.com/watch?v=mTkik_PXGnY",
+      "published": "2026-12-16T04:30:03+00:00",
+      "published_iso": "2026-12-16T04:30:03+00:00",
+      "source": "theneedledrop",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "mTkik_PXGnY"
+      },
+      "scanned_at": "2026-12-16T18:30:07.289610+00:00"
+    },
+    {
+      "title": "Larry June: Tiny Desk Concert",
+      "link": "https://www.youtube.com/watch?v=UTS64O3LIAM",
+      "published": "2026-12-16T10:00:19+00:00",
+      "published_iso": "2026-12-16T10:00:19+00:00",
+      "source": "NPR Music (Tiny Desk)",
+      "genres": [
+        "Reggae/Ska"
+      ],
+      "artist": "Larry June",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "UTS64O3LIAM"
+      },
+      "scanned_at": "2026-12-16T18:29:29.291104+00:00"
+    },
+    {
+      "title": "EX.823 Dave Angel & Akua",
+      "link": "https://soundcloud.com/resident-advisor/ex-823-dave-angel-akua",
+      "published": "Wed, 16 Dec 2026 14:29:14 +0000",
+      "published_iso": "2026-12-16T14:29:14+00:00",
+      "source": "RA Podcast",
+      "genres": [
+        "R&B/Soul",
+        "Electronic/Dance",
+        "Jazz",
+        "Reggae/Ska"
+      ],
+      "artist": "Unknown",
+      "link_type": "music",
+      "preview": {
+        "type": "audio",
+        "url": "https://feeds.soundcloud.com/stream/2458029561-resident-advisor-ex-823-dave-angel-akua.mp3"
+      },
+      "scanned_at": "2026-12-16T18:29:13.629898+00:00"
+    },
+    {
+      "title": "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
+      "link": "https://www.rollingstone.com/music/music-news/sara-bareilles-donates-1-million-tour-mental-health-orgs-1235676865/",
+      "published": "Wed, 16 Dec 2026 04:46:33 +0000",
+      "published_iso": "2026-12-16T04:46:33+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:32.153718+00:00"
+    },
+    {
+      "title": "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
+      "link": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-releases-lost-demos-album-1235676880/",
+      "published": "Wed, 16 Dec 2026 06:08:32 +0000",
+      "published_iso": "2026-12-16T06:08:32+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Phoebe Bridgers",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:32.153658+00:00"
+    },
+    {
+      "title": "Mae Estes Is Leading Her Own Nineties Country Revival",
+      "link": "https://www.rollingstone.com/music/music-features/mae-estes-interview-nashville-now-podcast-1235675720/",
+      "published": "Wed, 16 Dec 2026 13:29:11 +0000",
+      "published_iso": "2026-12-16T13:29:11+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "Country"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:32.153612+00:00"
+    },
+    {
+      "title": "Mick Jagger May Be Launching a Rare Solo Tour. We Have 13 Bits of Advice",
+      "link": "https://www.rollingstone.com/music/music-features/mick-jagger-solo-tour-advice-1235676503/",
+      "published": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "published_iso": "2026-12-16T14:00:00+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "Rock"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:32.153556+00:00"
+    },
+    {
+      "title": "Sex Pistols Cancel Shows After Guitarist Steve Jones Taken to Hospital",
+      "link": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-hospital-cancel-shows-1235676930/",
+      "published": "Wed, 16 Dec 2026 14:39:57 +0000",
+      "published_iso": "2026-12-16T14:39:57+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:32.153491+00:00"
+    },
+    {
+      "title": "Doechii’s Label TDE Responds to Gotye Lawsuit, Says It Didn’t Know Payments Weren’t Made",
+      "link": "https://www.rollingstone.com/music/music-news/doechii-label-tde-gotye-lawsuit-response-1235676918/",
+      "published": "Wed, 16 Dec 2026 14:52:11 +0000",
+      "published_iso": "2026-12-16T14:52:11+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:32.153431+00:00"
+    },
+    {
+      "title": "Dolly Parton to Receive Posthumous Award Honoring Military and Veteran Support",
+      "link": "https://www.rollingstone.com/music/music-news/dolly-parton-posthumous-honor-military-veteran-support-1235676928/",
+      "published": "Wed, 16 Dec 2026 15:54:54 +0000",
+      "published_iso": "2026-12-16T15:54:54+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:32.153358+00:00"
+    },
+    {
+      "title": "The Rock & Roll Reincarnation of Nine Perfect Lives",
+      "link": "https://www.rollingstone.com/music/music-features/nine-perfect-lives-new-music-interview-1235672598/",
+      "published": "Wed, 16 Dec 2026 17:11:36 +0000",
+      "published_iso": "2026-12-16T17:11:36+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "Rock"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:32.153281+00:00"
+    },
+    {
+      "title": "DIY’s Albums of the Year 2026",
+      "link": "https://diymag.com/feature/diy-albums-of-the-year-2026",
+      "published": "Wed, 16 Dec 2026 17:00:00 +0000",
+      "published_iso": "2026-12-16T17:00:00+00:00",
+      "source": "DIY Magazine",
+      "genres": [
+        "Indie"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:31.451302+00:00"
+    },
+    {
+      "title": "Milo J, Morat, and Bad Gyal Among First Acts Announced for Spain’s GranCa Live Fest 2027",
+      "link": "https://consequence.net/2026/12/granca-live-fest-2027-milo-j-morat-bad-gyal/",
+      "published": "Wed, 16 Dec 2026 13:16:57 +0000",
+      "published_iso": "2026-12-16T13:16:57+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.173070+00:00"
+    },
+    {
+      "title": "Rookie of the Year Westside Cowboy Don’t Need a Second Take",
+      "link": "https://consequence.net/2026/12/westside-cowboy-interview-rookie-of-the-year/",
+      "published": "Wed, 16 Dec 2026 14:00:38 +0000",
+      "published_iso": "2026-12-16T14:00:38+00:00",
+      "source": "Consequence",
+      "genres": [
+        "Alternative/Indie",
+        "Rock"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172989+00:00"
+    },
+    {
+      "title": "Sex Pistols’ Steve Jones Rushed to Hospital Minutes Before Show",
+      "link": "https://consequence.net/2026/12/sex-pistols-steve-jones-rushed-to-hospital/",
+      "published": "Wed, 16 Dec 2026 14:32:58 +0000",
+      "published_iso": "2026-12-16T14:32:58+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172916+00:00"
+    },
+    {
+      "title": "Jorge Drexler on his Remarkable 2026 and the Perils of Standing Still: “I Fear Becoming a Statue of Myself”",
+      "link": "https://consequence.net/2026/12/jorge-drexler-remarkable-2026-interview/",
+      "published": "Wed, 16 Dec 2026 14:40:05 +0000",
+      "published_iso": "2026-12-16T14:40:05+00:00",
+      "source": "Consequence",
+      "genres": [
+        "Latin"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172846+00:00"
+    },
+    {
+      "title": "Phoebe Bridgers Releases lost demos Collection on DSPs: Stream",
+      "link": "https://consequence.net/2026/12/phoebe-bridgers-lost-demos-stream/",
+      "published": "Wed, 16 Dec 2026 15:06:42 +0000",
+      "published_iso": "2026-12-16T15:06:42+00:00",
+      "source": "Consequence",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Phoebe Bridgers",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172760+00:00"
+    },
+    {
+      "title": "New Full-Size Sphere to Be Built at Universal Orlando Resort",
+      "link": "https://consequence.net/2026/12/sphere-universal-orlando-resort/",
+      "published": "Wed, 16 Dec 2026 15:12:06 +0000",
+      "published_iso": "2026-12-16T15:12:06+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "New Full",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172702+00:00"
+    },
+    {
+      "title": "Hans Zimmer Leads Epic Performance of “Desert Chant” from Dune: Part Three on Fallon: Watch",
+      "link": "https://consequence.net/2026/12/hans-zimmer-desert-chant-dune-part-three-tonight-show-fallon/",
+      "published": "Wed, 16 Dec 2026 15:47:49 +0000",
+      "published_iso": "2026-12-16T15:47:49+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172637+00:00"
+    },
+    {
+      "title": "Deryck Whibley Turns Sum 41’s “Fat Lip” Into Acoustic Anthem for Debut Solo Album: Stream",
+      "link": "https://consequence.net/2026/12/deryck-whibley-sum-41-fat-lip-acoustic/",
+      "published": "Wed, 16 Dec 2026 16:06:26 +0000",
+      "published_iso": "2026-12-16T16:06:26+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172556+00:00"
+    },
+    {
+      "title": "Deftones Get Sacramento’s Key to the City… Again",
+      "link": "https://consequence.net/2026/12/deftones-sacramento-key-to-city-again/",
+      "published": "Wed, 16 Dec 2026 16:15:59 +0000",
+      "published_iso": "2026-12-16T16:15:59+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172482+00:00"
+    },
+    {
+      "title": "Doechii Responds to Gotye’s “Anxiety” Sample Lawsuit, Blames Capitol Records",
+      "link": "https://consequence.net/2026/12/doechii-statement-gotye-anxiety-sample-lawsuit/",
+      "published": "Wed, 16 Dec 2026 17:05:21 +0000",
+      "published_iso": "2026-12-16T17:05:21+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Doechii Responds to Gotye’s “Anxiety",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172413+00:00"
+    },
+    {
+      "title": "New Spinal Tap-Inspired Study Reveals Metal Vocalists Die at Higher Rate Than Drummers",
+      "link": "https://consequence.net/2026/12/spinal-tap-study-metal-vocalists-die-at-higher-rate-than-drummers/",
+      "published": "Wed, 16 Dec 2026 17:09:28 +0000",
+      "published_iso": "2026-12-16T17:09:28+00:00",
+      "source": "Consequence",
+      "genres": [
+        "Metal"
+      ],
+      "artist": "New Spinal",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172342+00:00"
+    },
+    {
+      "title": "Nicole Atkins on the Beauty of Drama, Finding Her Way Back to Music, and Working with Wilco’s Pat Sansone: Podcast",
+      "link": "https://consequence.net/2026/12/nicole-atkins-drama-interview-podcast/",
+      "published": "Wed, 16 Dec 2026 17:20:53 +0000",
+      "published_iso": "2026-12-16T17:20:53+00:00",
+      "source": "Consequence",
+      "genres": [
+        "Folk/Americana"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172270+00:00"
+    },
+    {
+      "title": "Nintendo’s Switch 2 Sports Resort Bundle Is $50 Off Ahead of Christmas",
+      "link": "https://consequence.net/2026/12/nintendo-switch-2-sports-resort-bundle-christmas-deal/",
+      "published": "Wed, 16 Dec 2026 18:20:13 +0000",
+      "published_iso": "2026-12-16T18:20:13+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.172154+00:00"
+    },
+    {
+      "title": "xaviersobased’s “versace sirron” and other songs you need right now",
+      "link": "https://www.thefader.com/2026/12/16/songs-you-need-in-your-life-this-week-december-16-2026",
+      "published": "Wed, 16 Dec 2026 12:20:12 -0500",
+      "published_iso": "2026-12-16T17:20:12+00:00",
+      "source": "The Fader",
+      "genres": [
+        "Hip-Hop/Pop"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:30.100375+00:00"
+    },
+    {
+      "title": "How festival and tour leaks are splitting opinion: good for fans or unfair to artists and promoters?",
+      "link": "https://www.nme.com/news/music/fesitval-gig-line-up-leaks-gavin-leigh-davis-artist-industry-reaction-3978827",
+      "published": "Wed, 16 Dec 2026 08:00:32 +0000",
+      "published_iso": "2026-12-16T08:00:32+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781853+00:00"
+    },
+    {
+      "title": "Phoebe Bridgers officially releases ‘Lost Demos’",
+      "link": "https://www.nme.com/news/music/phoebe-bridgers-officially-releases-lost-demos-3979051",
+      "published": "Wed, 16 Dec 2026 09:36:36 +0000",
+      "published_iso": "2026-12-16T09:36:36+00:00",
+      "source": "NME",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Phoebe Bridgers officially",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781747+00:00"
+    },
+    {
+      "title": "TV licence fee to be scrapped in favour of every UK household paying £150 to fund BBC",
+      "link": "https://www.nme.com/news/tv/tv-licence-fee-reform-universal-tax-bbc-fund-andy-burnham-proposal-3979055",
+      "published": "Wed, 16 Dec 2026 10:13:21 +0000",
+      "published_iso": "2026-12-16T10:13:21+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781674+00:00"
+    },
+    {
+      "title": "Glastonbury 2027 to contribute £1 ticket levy to LIVE Trust, supporting grassroots venues and artists",
+      "link": "https://www.nme.com/news/music/glastonbury-2027-contributes-ticket-levy-live-trust-supporting-grassroots-venues-artists-3979061",
+      "published": "Wed, 16 Dec 2026 10:37:49 +0000",
+      "published_iso": "2026-12-16T10:37:49+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781589+00:00"
+    },
+    {
+      "title": "Slipknot officially embrace ‘Samples’ nickname for Craig Jones replacement member",
+      "link": "https://www.nme.com/news/music/slipknot-embrace-samples-nickname-for-craig-jones-replacement-member-3979071",
+      "published": "Wed, 16 Dec 2026 11:47:40 +0000",
+      "published_iso": "2026-12-16T11:47:40+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781493+00:00"
+    },
+    {
+      "title": "Sex Pistols feat Frank Carter cancel shows after Steve Jones hospitalised: “I’m gutted for all of us”",
+      "link": "https://www.nme.com/news/music/sex-pistols-frank-carter-cancel-shows-after-steve-jones-hospitalised-3979087",
+      "published": "Wed, 16 Dec 2026 12:39:44 +0000",
+      "published_iso": "2026-12-16T12:39:44+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781407+00:00"
+    },
+    {
+      "title": "Lady Gaga talks starring in “high art” ‘The Witcher 4’: “It’s kinda punk rock”",
+      "link": "https://www.nme.com/news/gaming-news/lady-gaga-witcher-4-interview-aurelia-ciri-cast-release-3979095",
+      "published": "Wed, 16 Dec 2026 13:14:11 +0000",
+      "published_iso": "2026-12-16T13:14:11+00:00",
+      "source": "NME",
+      "genres": [
+        "Punk",
+        "Pop",
+        "Rock"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781307+00:00"
+    },
+    {
+      "title": "Milton Keynes National Bowl sold to football club",
+      "link": "https://www.nme.com/news/music/milton-keynes-national-bowl-sold-to-football-club-3979100",
+      "published": "Wed, 16 Dec 2026 14:06:59 +0000",
+      "published_iso": "2026-12-16T14:06:59+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781208+00:00"
+    },
+    {
+      "title": "Justin Timberlake addresses Britney Spears’ abortion, claiming he was “misconstrued” in her memoir",
+      "link": "https://www.nme.com/news/music/justin-timberlake-addresses-britney-spears-abortion-says-he-was-misconstrued-in-memoir-3979130",
+      "published": "Wed, 16 Dec 2026 16:16:29 +0000",
+      "published_iso": "2026-12-16T16:16:29+00:00",
+      "source": "NME",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781119+00:00"
+    },
+    {
+      "title": "Weezer follow Geese in teaming up with Sub Sun to design sunglasses",
+      "link": "https://www.nme.com/news/music/weezer-follow-geese-in-teaming-up-with-sub-sun-to-design-sunglasses-3979136",
+      "published": "Wed, 16 Dec 2026 17:03:38 +0000",
+      "published_iso": "2026-12-16T17:03:38+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.781007+00:00"
+    },
+    {
+      "title": "CMAT Makes Hot 100 Debut Thanks To Elton John’s “Step Into Christmas” Remake",
+      "link": "https://stereogum.com/2541648/cmat-makes-hot-100-debut-thanks-to-elton-johns-step-into-christmas-remake/news/",
+      "published": "Tue, 15 Dec 2026 21:21:26 +0000",
+      "published_iso": "2026-12-15T21:21:26+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "CMAT Makes Hot 100",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349667+00:00"
+    },
+    {
+      "title": "The 10 Best Experimental Albums Of 2026",
+      "link": "https://stereogum.com/2541078/the-10-best-experimental-albums-of-2026/lists/year-in-review/2026-in-review/",
+      "published": "Wed, 16 Dec 2026 14:22:48 +0000",
+      "published_iso": "2026-12-16T14:22:48+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Ambient/Experimental"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349606+00:00"
+    },
+    {
+      "title": "Helena Deland – “Great Dreams”",
+      "link": "https://stereogum.com/2540902/helena-deland-great-dreams/music/",
+      "published": "Wed, 16 Dec 2026 14:32:03 +0000",
+      "published_iso": "2026-12-16T14:32:03+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Helena Deland",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349552+00:00"
+    },
+    {
+      "title": "mercury – “Warning Sound”",
+      "link": "https://stereogum.com/2541629/mercury-warning-sound/music/",
+      "published": "Wed, 16 Dec 2026 14:37:08 +0000",
+      "published_iso": "2026-12-16T14:37:08+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "mercury",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349497+00:00"
+    },
+    {
+      "title": "Tindersticks – “Intimacy”",
+      "link": "https://stereogum.com/2541669/tindersticks-intimacy/music/",
+      "published": "Wed, 16 Dec 2026 14:38:25 +0000",
+      "published_iso": "2026-12-16T14:38:25+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Tindersticks",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349447+00:00"
+    },
+    {
+      "title": "David Byrne, Jason Isbell, Clairo, & More Play The Ally Coalition Talent Show 2026",
+      "link": "https://stereogum.com/2542103/david-byrne-jason-isbell-clairo-more-play-the-ally-coalition-talent-show-2026/news/",
+      "published": "Wed, 16 Dec 2026 14:41:02 +0000",
+      "published_iso": "2026-12-16T14:41:02+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349395+00:00"
+    },
+    {
+      "title": "David Bowie Honored By United Nations, Hogwarts",
+      "link": "https://stereogum.com/2542111/david-bowie-honored-by-united-nations-hogwarts/news/",
+      "published": "Wed, 16 Dec 2026 15:07:58 +0000",
+      "published_iso": "2026-12-16T15:07:58+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349326+00:00"
+    },
+    {
+      "title": "Phoebe Bridgers’ Lost Demos Are Now On Streaming",
+      "link": "https://stereogum.com/2542109/phoebe-bridgers-lost-demos-are-now-on-streaming/news/",
+      "published": "Wed, 16 Dec 2026 15:11:06 +0000",
+      "published_iso": "2026-12-16T15:11:06+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349267+00:00"
+    },
+    {
+      "title": "Download Sorry’s New Surprise Mixtape Ass",
+      "link": "https://stereogum.com/2542121/download-sorrys-new-surprise-mixtape-ass/music/",
+      "published": "Wed, 16 Dec 2026 15:44:07 +0000",
+      "published_iso": "2026-12-16T15:44:07+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349187+00:00"
+    },
+    {
+      "title": "FKA twigs Makes Hot 100 Debut With Don Toliver & Tame Impala Collab",
+      "link": "https://stereogum.com/2542119/fka-twigs-makes-hot-100-debut-with-don-toliver-tame-impala-collab/news/",
+      "published": "Wed, 16 Dec 2026 15:58:18 +0000",
+      "published_iso": "2026-12-16T15:58:18+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "FKA twigs Makes Hot 100",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349128+00:00"
+    },
+    {
+      "title": "Converge’s Saddest Day Fest Wasn’t Sad At All",
+      "link": "https://stereogum.com/2541623/converges-saddest-day-fest-wasnt-sad-at-all/reviews/concert-review/",
+      "published": "Wed, 16 Dec 2026 16:19:10 +0000",
+      "published_iso": "2026-12-16T16:19:10+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349073+00:00"
+    },
+    {
+      "title": "Doechii’s Label TDE Responds To Gotye’s “Anxiety” Lawsuit, Says It’s Capitol’s Responsibility",
+      "link": "https://stereogum.com/2542125/doechiis-label-tde-responds-to-gotyes-anxiety-lawsuit-says-its-capitols-responsibility/news/",
+      "published": "Wed, 16 Dec 2026 16:49:47 +0000",
+      "published_iso": "2026-12-16T16:49:47+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.349010+00:00"
+    },
+    {
+      "title": "Cameo Co-Founder Nathan Leftenant Dead At 73",
+      "link": "https://stereogum.com/2542133/cameo-co-founder-nathan-leftenant-dead-at-73/news/",
+      "published": "Wed, 16 Dec 2026 17:17:10 +0000",
+      "published_iso": "2026-12-16T17:17:10+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Cameo Co",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.348928+00:00"
+    },
+    {
+      "title": "Sphere Planned For Orlando",
+      "link": "https://stereogum.com/2542194/sphere-planned-for-orlando/news/",
+      "published": "Wed, 16 Dec 2026 17:46:23 +0000",
+      "published_iso": "2026-12-16T17:46:23+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.348870+00:00"
+    },
+    {
+      "title": "Hot Joy Announce Debut Album Passing Day: Hear “Mean Again”",
+      "link": "https://stereogum.com/2542270/hot-joy-announce-debut-album-passing-day-hear-mean-again/music/",
+      "published": "Wed, 16 Dec 2026 18:13:31 +0000",
+      "published_iso": "2026-12-16T18:13:31+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Hot Joy",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.348810+00:00"
+    },
+    {
+      "title": "Phoebe Bridgers Drops Dozens of Lost Weekend Demos",
+      "link": "https://pitchfork.com/story/phoebe-bridgers-drops-dozens-of-lost-weekend-demos/",
+      "published": "Wed, 16 Dec 2026 10:56:13 +0000",
+      "published_iso": "2026-12-16T10:56:13+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Emo"
+      ],
+      "artist": "Phoebe Bridgers",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.084898+00:00"
+    },
+    {
+      "title": "Twisted Teens Plot 2027 European Tour",
+      "link": "https://pitchfork.com/story/twisted-teens-plot-2027-european-tour/",
+      "published": "Wed, 16 Dec 2026 13:47:26 +0000",
+      "published_iso": "2026-12-16T13:47:26+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Electronic/Dance",
+        "Rock"
+      ],
+      "artist": "Twisted Teens",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.084847+00:00"
+    },
+    {
+      "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
+      "link": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
+      "published": "Wed, 16 Dec 2026 14:48:05 +0000",
+      "published_iso": "2026-12-16T14:48:05+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.084795+00:00"
+    },
+    {
+      "title": "Mdou Moctar Sets Solo U.S. Tour Dates",
+      "link": "https://pitchfork.com/story/mdou-moctar-sets-solo-us-tour-dates/",
+      "published": "Wed, 16 Dec 2026 17:43:00 +0000",
+      "published_iso": "2026-12-16T17:43:00+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Mdou Moctar",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-16T18:28:29.084731+00:00"
+    },
     {
       "title": "Most Disappointing Albums of 2026",
       "link": "https://www.youtube.com/watch?v=WbyuIZfZRcs",
@@ -17436,21 +18274,6 @@
       "scanned_at": "2026-11-25T18:14:00.081334+00:00"
     },
     {
-      "title": "Black Country, New Road and ENO’s sublime showing breathes hope into London Coliseum opera programme",
-      "link": "https://diymag.com/review/live/black-country-new-road-eno-london-coliseum",
-      "published": "Mon, 16 Nov 2026 11:00:00 +0000",
-      "published_iso": "2026-11-16T11:00:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Country",
-        "Classical"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-25T18:14:00.060356+00:00"
-    },
-    {
       "title": "Royal Blood: Eye Of The Tiger",
       "link": "https://diymag.com/cover-feature/royal-blood-dead-company-november-2026",
       "published": "Wed, 25 Nov 2026 17:30:00 +0000",
@@ -24836,23 +25659,6 @@
       "scanned_at": "2026-11-18T16:45:02.793283+00:00"
     },
     {
-      "title": "Oli Allen - Talk That Funk",
-      "link": "https://www.youtube.com/watch?v=n7kpz5vGCeY",
-      "published": "2026-11-16T18:00:24+00:00",
-      "published_iso": "2026-11-16T18:00:24+00:00",
-      "source": "blanc",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Oli Allen",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "n7kpz5vGCeY"
-      },
-      "scanned_at": "2026-11-17T17:10:10.352444+00:00"
-    },
-    {
       "title": "Baby Wave - Country Roads [Official Video]",
       "link": "https://www.youtube.com/watch?v=epRPOCLn-PY",
       "published": "2026-11-17T14:36:43+00:00",
@@ -24870,23 +25676,6 @@
         "video_id": "epRPOCLn-PY"
       },
       "scanned_at": "2026-11-17T17:09:42.875424+00:00"
-    },
-    {
-      "title": "Timecop1983 - The Lost Signal",
-      "link": "https://www.youtube.com/watch?v=YT0jLNuFSP4",
-      "published": "2026-11-16T17:56:26+00:00",
-      "published_iso": "2026-11-16T17:56:26+00:00",
-      "source": "NewRetroWave",
-      "genres": [
-        "NewRetroWave"
-      ],
-      "artist": "Timecop1983",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "YT0jLNuFSP4"
-      },
-      "scanned_at": "2026-11-17T17:09:39.525476+00:00"
     },
     {
       "title": "NewRetroWave TV - (Synthwave / Retrowave) - Session 1",
@@ -24989,123 +25778,6 @@
         "url": "https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/daa28861-3b86-4935-bc06-b50401797dd1/audio.mp3?utm_source=Podcast&in_playlist=4ac1c451-4315-4096-ab9b-aa40002038c4"
       },
       "scanned_at": "2026-11-17T17:08:45.040150+00:00"
-    },
-    {
-      "title": "Freechild, Forged by Fire: Kevin Moon Interviewed",
-      "link": "https://www.clashmusic.com/features/freechild-forged-by-fire-kevin-moon-interviewed/",
-      "published": "Mon, 16 Nov 2026 13:32:26 +0000",
-      "published_iso": "2026-11-16T13:32:26+00:00",
-      "source": "Clash",
-      "genres": [
-        "Folk/Americana",
-        "K-Pop/J-Pop"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:03.922171+00:00"
-    },
-    {
-      "title": "How Deux Visages Are Learning To Live With The Noise",
-      "link": "https://www.clashmusic.com/features/how-deux-visages-are-learning-to-live-with-the-noise/",
-      "published": "Mon, 16 Nov 2026 14:33:23 +0000",
-      "published_iso": "2026-11-16T14:33:23+00:00",
-      "source": "Clash",
-      "genres": [
-        "Ambient/Experimental",
-        "Alternative/Indie",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:03.922116+00:00"
-    },
-    {
-      "title": "RAYE, Rosalía, Phoebe Bridgers Lead The 2027 Grammy Nominations",
-      "link": "https://www.clashmusic.com/news/raye-rosalia-phoebe-bridgers-lead-the-2027-grammy-nominations/",
-      "published": "Mon, 16 Nov 2026 15:10:12 +0000",
-      "published_iso": "2026-11-16T15:10:12+00:00",
-      "source": "Clash",
-      "genres": [
-        "Emo"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:03.922057+00:00"
-    },
-    {
-      "title": "MUSE Deliver Epic Tour De Force Into The Future",
-      "link": "https://www.clashmusic.com/features/muse-deliver-epic-tour-de-force-into-the-future/",
-      "published": "Mon, 16 Nov 2026 15:40:47 +0000",
-      "published_iso": "2026-11-16T15:40:47+00:00",
-      "source": "Clash",
-      "genres": [
-        "Alternative/Indie",
-        "Rock"
-      ],
-      "artist": "MUSE",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:03.921990+00:00"
-    },
-    {
-      "title": "Sekou Shares Soulful Festive Bauble ‘This Christmas’",
-      "link": "https://www.clashmusic.com/news/sekou-shares-soulful-festive-bauble-this-christmas/",
-      "published": "Mon, 16 Nov 2026 15:51:04 +0000",
-      "published_iso": "2026-11-16T15:51:04+00:00",
-      "source": "Clash",
-      "genres": [
-        "R&B/Soul"
-      ],
-      "artist": "Sekou",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:03.921934+00:00"
-    },
-    {
-      "title": "bdrmm Channel Industrial Paranoia On New Single ‘Amuse Yourself’",
-      "link": "https://www.clashmusic.com/news/bdrmm-channel-industrial-paranoia-on-new-single-amuse-yourself/",
-      "published": "Mon, 16 Nov 2026 17:21:01 +0000",
-      "published_iso": "2026-11-16T17:21:01+00:00",
-      "source": "Clash",
-      "genres": [
-        "Electronic/Dance",
-        "Classical"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:03.921879+00:00"
-    },
-    {
-      "title": "RÓIS Shares New Song ‘PORT NA H-EALA’",
-      "link": "https://www.clashmusic.com/news/rois-shares-new-song-port-na-h-eala/",
-      "published": "Mon, 16 Nov 2026 17:47:26 +0000",
-      "published_iso": "2026-11-16T17:47:26+00:00",
-      "source": "Clash",
-      "genres": [
-        "General"
-      ],
-      "artist": "RÓIS",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:03.921821+00:00"
-    },
-    {
-      "title": "Desire Shares New Single ‘Deep End’",
-      "link": "https://www.clashmusic.com/news/desire-shares-new-single-deep-end/",
-      "published": "Mon, 16 Nov 2026 18:15:47 +0000",
-      "published_iso": "2026-11-16T18:15:47+00:00",
-      "source": "Clash",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Desire",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:03.921766+00:00"
     },
     {
       "title": "nimino Confirms New EP ‘Keep Me Awake’",
@@ -25516,20 +26188,6 @@
       "scanned_at": "2026-11-17T17:08:01.973421+00:00"
     },
     {
-      "title": "Beyoncé is the first artist to hit 100 Grammy nominations",
-      "link": "https://www.thefader.com/2026/11/16/beyonce-breaks-grammy-record-100-nominations",
-      "published": "Mon, 16 Nov 2026 12:31:45 -0500",
-      "published_iso": "2026-11-16T17:31:45+00:00",
-      "source": "The Fader",
-      "genres": [
-        "Hip-Hop/Pop"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:01.917103+00:00"
-    },
-    {
       "title": "The Opener: Orca’s easygoing dreampop lingers on the little details",
       "link": "https://www.thefader.com/2026/11/16/the-opener-orca-dreampop-shed",
       "published": "Mon, 16 Nov 2026 14:22:54 -0500",
@@ -25696,34 +26354,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-11-17T17:08:01.808985+00:00"
-    },
-    {
-      "title": "Hot Chip – “Me In Your Head” (Feat. Beth Ditto)",
-      "link": "https://stereogum.com/2518333/hot-chip-me-in-your-head-feat-beth-ditto/music/",
-      "published": "Mon, 16 Nov 2026 17:43:55 +0000",
-      "published_iso": "2026-11-16T17:43:55+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Hot Chip",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:01.579485+00:00"
-    },
-    {
-      "title": "Jura – “Keep Driving, Son” (Feat. ML Buch, Ydegirl, Clarissa Connelly, & Helene Due)",
-      "link": "https://stereogum.com/2518285/jura-keep-driving-son-feat-ml-buch-ydegirl-clarissa-connelly-helene-due/music/",
-      "published": "Mon, 16 Nov 2026 17:54:18 +0000",
-      "published_iso": "2026-11-16T17:54:18+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Jura",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:01.579445+00:00"
     },
     {
       "title": "Outbreak Festival Announces 2027 Lineup Curated By Hayley Williams",
@@ -25908,20 +26538,6 @@
       "scanned_at": "2026-11-17T17:08:01.578874+00:00"
     },
     {
-      "title": "Ty Segall Is Taking Chrome on the Road",
-      "link": "https://pitchfork.com/story/ty-segall-taking-chrome-on-the-road/",
-      "published": "Mon, 16 Nov 2026 18:08:18 +0000",
-      "published_iso": "2026-11-16T18:08:18+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-17T17:08:01.396034+00:00"
-    },
-    {
       "title": "TV on the Radio to Headline Music Hall of Williamsburg’s Final Shows",
       "link": "https://pitchfork.com/story/tv-on-the-radio-to-headline-music-hall-of-williamsburgs-final-shows/",
       "published": "Mon, 16 Nov 2026 21:48:50 +0000",
@@ -25990,864 +26606,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-11-17T17:08:01.395846+00:00"
-    },
-    {
-      "title": "Beats|EFDTV|Shuffle|Gaming|Radio - Live",
-      "link": "https://www.youtube.com/watch?v=Fj3FbiDc3hw",
-      "published": "2026-11-16T17:03:31+00:00",
-      "published_iso": "2026-11-16T17:03:31+00:00",
-      "source": "ElFamosoDemon",
-      "genres": [
-        "Emo"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "Fj3FbiDc3hw"
-      },
-      "scanned_at": "2026-11-16T17:34:59.383174+00:00"
-    },
-    {
-      "title": "Jonathan Hultén - Wasteland (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=4zW-yEp3mUA",
-      "published": "2026-11-16T12:00:06+00:00",
-      "published_iso": "2026-11-16T12:00:06+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "4zW-yEp3mUA"
-      },
-      "scanned_at": "2026-11-16T17:34:13.898518+00:00"
-    },
-    {
-      "title": "Jonathan Hultén - Where Devils Weep (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=KzXDJELwhTM",
-      "published": "2026-11-16T12:00:07+00:00",
-      "published_iso": "2026-11-16T12:00:07+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "KzXDJELwhTM"
-      },
-      "scanned_at": "2026-11-16T17:34:13.807564+00:00"
-    },
-    {
-      "title": "Jonathan Hultén - …And The Pillars Tremble (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=g1wKae4Snvk",
-      "published": "2026-11-16T12:00:17+00:00",
-      "published_iso": "2026-11-16T12:00:17+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "g1wKae4Snvk"
-      },
-      "scanned_at": "2026-11-16T17:34:13.715058+00:00"
-    },
-    {
-      "title": "Jonathan Hultén - Chrysalis Of Night (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=Et_coGZFGKk",
-      "published": "2026-11-16T12:00:32+00:00",
-      "published_iso": "2026-11-16T12:00:32+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "Et_coGZFGKk"
-      },
-      "scanned_at": "2026-11-16T17:34:13.644877+00:00"
-    },
-    {
-      "title": "Jonathan Hultén - Riverflame (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=QoR0gzAjLW8",
-      "published": "2026-11-16T14:00:04+00:00",
-      "published_iso": "2026-11-16T14:00:04+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "QoR0gzAjLW8"
-      },
-      "scanned_at": "2026-11-16T17:34:13.564297+00:00"
-    },
-    {
-      "title": "Jonathan Hultén - Full Performance (Live on KEXP)",
-      "link": "https://www.youtube.com/watch?v=lhUZYnTaVQk",
-      "published": "2026-11-16T16:00:01+00:00",
-      "published_iso": "2026-11-16T16:00:01+00:00",
-      "source": "KEXP (YouTube)",
-      "genres": [
-        "Eclectic/Radio Pick"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "lhUZYnTaVQk"
-      },
-      "scanned_at": "2026-11-16T17:34:13.466057+00:00"
-    },
-    {
-      "title": "Gracie's Corner: Tiny Desk Concert",
-      "link": "https://www.youtube.com/watch?v=DZ4-X4T7qyw",
-      "published": "2026-11-16T10:00:10+00:00",
-      "published_iso": "2026-11-16T10:00:10+00:00",
-      "source": "NPR Music (Tiny Desk)",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Folk/Americana"
-      ],
-      "artist": "Gracie's Corner",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "DZ4-X4T7qyw"
-      },
-      "scanned_at": "2026-11-16T17:34:07.892218+00:00"
-    },
-    {
-      "title": "Jennifer Lopez Teases New Music on ‘Fallon’: ‘This Does Feel Like a Happy Era’",
-      "link": "https://www.rollingstone.com/music/music-news/jennifer-lopez-new-music-tease-fallon-las-vegas-1235658777/",
-      "published": "Mon, 16 Nov 2026 07:37:04 +0000",
-      "published_iso": "2026-11-16T07:37:04+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Jennifer Lopez",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528926+00:00"
-    },
-    {
-      "title": "Raye, Rosalía, and Ella Langley Lead 2027 Grammy Nominees",
-      "link": "https://www.rollingstone.com/music/music-news/grammy-nominations-2027-full-list-1235658661/",
-      "published": "Mon, 16 Nov 2026 12:16:13 +0000",
-      "published_iso": "2026-11-16T12:16:13+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528895+00:00"
-    },
-    {
-      "title": "Where the Hell Is Harry? And More of This Year’s Biggest Grammys Snubs and Surprises",
-      "link": "https://www.rollingstone.com/music/music-lists/grammys-nominations-snubs-surprises-harry-styles-noah-kahan-1235658612/",
-      "published": "Mon, 16 Nov 2026 14:00:01 +0000",
-      "published_iso": "2026-11-16T14:00:01+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528860+00:00"
-    },
-    {
-      "title": "Beyoncé Makes History as First Artist to Earn 100 Grammy Award Nominations",
-      "link": "https://www.rollingstone.com/music/music-news/beyonce-first-artist-100-grammy-nominations-1235658793/",
-      "published": "Mon, 16 Nov 2026 14:45:08 +0000",
-      "published_iso": "2026-11-16T14:45:08+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528818+00:00"
-    },
-    {
-      "title": "Will Miranda Lambert Break the Producer of the Year Glass Ceiling?",
-      "link": "https://www.rollingstone.com/music/music-news/miranda-lambert-grammys-producer-of-the-year-nomination-1235658684/",
-      "published": "Mon, 16 Nov 2026 14:45:40 +0000",
-      "published_iso": "2026-11-16T14:45:40+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528781+00:00"
-    },
-    {
-      "title": "Don’t Be Surprised That BTS Aren’t Nominated for the 2027 Grammys",
-      "link": "https://www.rollingstone.com/music/music-news/bts-reminder-2027-grammy-awards-did-not-submit-1235658790/",
-      "published": "Mon, 16 Nov 2026 14:50:47 +0000",
-      "published_iso": "2026-11-16T14:50:47+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528740+00:00"
-    },
-    {
-      "title": "Aloe Blacc Forms Supergroup Mudkings With Robert Randolph, G. Love, Sam Hollander, and Johnny Black",
-      "link": "https://www.rollingstone.com/music/music-news/aloe-blacc-forms-supergroup-mudkings-robert-randolph-g-love-1235658773/",
-      "published": "Mon, 16 Nov 2026 15:00:00 +0000",
-      "published_iso": "2026-11-16T15:00:00+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Aloe Blacc",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528696+00:00"
-    },
-    {
-      "title": "The Country Grammys’ Odd Gender Split: Women Are ‘Contemporary,’ Men Are ‘Traditional’",
-      "link": "https://www.rollingstone.com/music/music-country/2027-grammy-nominations-country-album-men-women-split-1235658757/",
-      "published": "Mon, 16 Nov 2026 15:54:46 +0000",
-      "published_iso": "2026-11-16T15:54:46+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Country"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528664+00:00"
-    },
-    {
-      "title": "Watch Buffalo Springfield Come Together for the First Time in Many Years",
-      "link": "https://www.rollingstone.com/music/music-features/buffalo-springfield-richie-furay-documentary-1235652260/",
-      "published": "Mon, 16 Nov 2026 16:00:00 +0000",
-      "published_iso": "2026-11-16T16:00:00+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528615+00:00"
-    },
-    {
-      "title": "Dolly Parton Competes Against Herself in One of the 2027 Grammys’ Country Categories",
-      "link": "https://www.rollingstone.com/music/music-country/dolly-parton-2027-grammy-nominations-1235659027/",
-      "published": "Mon, 16 Nov 2026 16:48:06 +0000",
-      "published_iso": "2026-11-16T16:48:06+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Country"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:33:01.528570+00:00"
-    },
-    {
-      "title": "Rosalía Looks to Cap Off Triumphant LUX Era at 2027 Grammys, Vies for Nine Awards Including Album of the Year",
-      "link": "https://consequence.net/2026/11/rosalia-lux-2027-grammy-awards-nine-nominations/",
-      "published": "Mon, 16 Nov 2026 14:10:42 +0000",
-      "published_iso": "2026-11-16T14:10:42+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Latin",
-        "Pop",
-        "Alternative/Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223716+00:00"
-    },
-    {
-      "title": "Grammys 2027: Phoebe Bridgers, Angine de Poitrine, Geese, Bruce Springsteen Among Rock Nominees",
-      "link": "https://consequence.net/2026/11/grammys-2027-rock-nominees/",
-      "published": "Mon, 16 Nov 2026 14:14:11 +0000",
-      "published_iso": "2026-11-16T14:14:11+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223659+00:00"
-    },
-    {
-      "title": "Grammys 2027: Anthrax, Mastodon, Megadeth Among Metal Nominees",
-      "link": "https://consequence.net/2026/11/grammys-2027-metal-nominees/",
-      "published": "Mon, 16 Nov 2026 14:50:11 +0000",
-      "published_iso": "2026-11-16T14:50:11+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Metal"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223612+00:00"
-    },
-    {
-      "title": "Dolly Parton Receives Three Posthumous Nominations for 2027 Grammys",
-      "link": "https://consequence.net/2026/11/dolly-parton-grammy-nominations-posthumous/",
-      "published": "Mon, 16 Nov 2026 14:51:20 +0000",
-      "published_iso": "2026-11-16T14:51:20+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Country"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223569+00:00"
-    },
-    {
-      "title": "Grammys Expand Latin Music Recognition in 2027 with First-Ever Best Latin Song Award, Nominate Rosalía, Karol G",
-      "link": "https://consequence.net/2026/11/grammys-best-latin-song-rosalia-karol-g/",
-      "published": "Mon, 16 Nov 2026 14:51:46 +0000",
-      "published_iso": "2026-11-16T14:51:46+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Latin"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223522+00:00"
-    },
-    {
-      "title": "Grammys 2027 Nominations Revealed: Rosalía, Olivia Rodrigo, Phoebe Bridgers & Raye Among Top Contenders",
-      "link": "https://consequence.net/2026/11/grammys-2027-nominations-list/",
-      "published": "Mon, 16 Nov 2026 14:51:51 +0000",
-      "published_iso": "2026-11-16T14:51:51+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223465+00:00"
-    },
-    {
-      "title": "Robert Pattinson Cast as the Next James Bond",
-      "link": "https://consequence.net/2026/11/robert-pattinson-cast-next-james-bond/",
-      "published": "Mon, 16 Nov 2026 15:19:17 +0000",
-      "published_iso": "2026-11-16T15:19:17+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223414+00:00"
-    },
-    {
-      "title": "Megadeth Announce 2027 North American Farewell Tour with Anthrax and Kerry King",
-      "link": "https://consequence.net/2026/11/megadeth-2027-north-american-farewell-tour/",
-      "published": "Mon, 16 Nov 2026 15:52:40 +0000",
-      "published_iso": "2026-11-16T15:52:40+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Megadeth",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223371+00:00"
-    },
-    {
-      "title": "Best Early Black Friday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats",
-      "link": "https://consequence.net/2026/11/best-black-friday-bluetooth-speaker-deals-2026/",
-      "published": "Mon, 16 Nov 2026 16:00:57 +0000",
-      "published_iso": "2026-11-16T16:00:57+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223330+00:00"
-    },
-    {
-      "title": "Kanye West’s Bully Up for Best Rap Album at 2027 Grammys After AI Controversies",
-      "link": "https://consequence.net/2026/11/kanye-west-bully-grammy-ai-controversies/",
-      "published": "Mon, 16 Nov 2026 16:20:21 +0000",
-      "published_iso": "2026-11-16T16:20:21+00:00",
-      "source": "Consequence",
-      "genres": [
-        "Hip-Hop/Rap"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223279+00:00"
-    },
-    {
-      "title": "Fred Armisen Could Win a Grammy for Trying Out a Distortion Pedal at a Music Store",
-      "link": "https://consequence.net/2026/11/fred-armisen-best-comedy-album-grammy-100-sound-effects/",
-      "published": "Mon, 16 Nov 2026 16:27:17 +0000",
-      "published_iso": "2026-11-16T16:27:17+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223220+00:00"
-    },
-    {
-      "title": "2027 Grammys Snubs: Harry Styles, Noah Kahan, Steve Lacy, and More",
-      "link": "https://consequence.net/2026/11/2027-grammys-snubs-harry-styles-noah-kahan-steve-lacy/",
-      "published": "Mon, 16 Nov 2026 16:33:53 +0000",
-      "published_iso": "2026-11-16T16:33:53+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223166+00:00"
-    },
-    {
-      "title": "Counting Crows and Our Lady Peace Talk Anniversaries and Setlists at Bourbon & Beyond 2026: Podcast",
-      "link": "https://consequence.net/2026/11/counting-crows-lady-peace-podcast/",
-      "published": "Mon, 16 Nov 2026 16:36:56 +0000",
-      "published_iso": "2026-11-16T16:36:56+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.223109+00:00"
-    },
-    {
-      "title": "Here are all the 2027 Grammy nominees",
-      "link": "https://www.thefader.com/2026/11/16/2027-grammy-nominations-raye-underscores",
-      "published": "Mon, 16 Nov 2026 10:42:00 -0500",
-      "published_iso": "2026-11-16T15:42:00+00:00",
-      "source": "The Fader",
-      "genres": [
-        "Hip-Hop/Pop"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.189171+00:00"
-    },
-    {
-      "title": "Dave Grohl tells us about Foo Fighters’ all-star 2027 UK and European stadium tour",
-      "link": "https://www.nme.com/news/music/foo-fighters-2027-uk-european-tour-interview-dates-tickets-support-acts-3975793",
-      "published": "Mon, 16 Nov 2026 09:08:31 +0000",
-      "published_iso": "2026-11-16T09:08:31+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Dave Grohl tells us about Foo Fighters’ all",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.068522+00:00"
-    },
-    {
-      "title": "Dive into Sasha Keable’s world of R&B with ‘Act Right’, an exclusive playlist to accompany The Cover",
-      "link": "https://www.nme.com/news/music/sasha-keable-the-cover-playlist-3976012",
-      "published": "Mon, 16 Nov 2026 09:30:26 +0000",
-      "published_iso": "2026-11-16T09:30:26+00:00",
-      "source": "NME",
-      "genres": [
-        "R&B/Soul"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.068444+00:00"
-    },
-    {
-      "title": "Watch Garbage bring Palestinian solidarity and Mariachi-infused bangers to 90,000 fans in Mexico",
-      "link": "https://www.nme.com/news/music/watch-garbage-bring-palestinian-solidarity-and-mariachi-infused-bangers-to-90000-fans-in-mexico-3976052",
-      "published": "Mon, 16 Nov 2026 10:25:42 +0000",
-      "published_iso": "2026-11-16T10:25:42+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.068371+00:00"
-    },
-    {
-      "title": "Peter Hook tells Rock & Roll Hall Of Fame why New Order will never get back together (without Oasis reunion money)",
-      "link": "https://www.nme.com/news/music/peter-hook-tells-rock-roll-hall-of-fame-why-new-order-will-never-get-back-together-without-oasis-reunion-money-3976071",
-      "published": "Mon, 16 Nov 2026 11:28:12 +0000",
-      "published_iso": "2026-11-16T11:28:12+00:00",
-      "source": "NME",
-      "genres": [
-        "Emo",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.068296+00:00"
-    },
-    {
-      "title": "LCD Soundsystem announce huge Manchester show for summer 2027 as live music returns to Platt Fields Park",
-      "link": "https://www.nme.com/news/music/lcd-soundsystem-announce-huge-manchester-show-for-summer-2027-as-live-music-returns-to-platt-fields-park-3976079",
-      "published": "Mon, 16 Nov 2026 12:00:47 +0000",
-      "published_iso": "2026-11-16T12:00:47+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "LCD Soundsystem",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.068221+00:00"
-    },
-    {
-      "title": "See Jack Black and St. Vincent perform with members of Metallica, Rage Against The Machine and Mötley Crüe at Iron Maiden Rock Hall induction",
-      "link": "https://www.nme.com/news/music/see-jack-black-st-vincent-perform-with-members-of-metallica-rage-against-the-machine-and-motley-crue-perform-for-iron-maiden-rock-hall-induction-3976091",
-      "published": "Mon, 16 Nov 2026 12:46:49 +0000",
-      "published_iso": "2026-11-16T12:46:49+00:00",
-      "source": "NME",
-      "genres": [
-        "Metal",
-        "Emo",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.068160+00:00"
-    },
-    {
-      "title": "Justice’s ‘Grand Theft Auto 6’ score will be the only video game soundtrack the band ever do",
-      "link": "https://www.nme.com/news/gaming-news/justice-grand-theft-auto-6-score-interview-proper-album-video-game-music-3976101",
-      "published": "Mon, 16 Nov 2026 13:14:23 +0000",
-      "published_iso": "2026-11-16T13:14:23+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.068061+00:00"
-    },
-    {
-      "title": "Muse bring a singing robot and ‘The Wow! Signal’ to The O2 in London",
-      "link": "https://www.nme.com/news/music/muse-the-o2-london-setlist-photos-footage-singing-ai-robot-3976084",
-      "published": "Mon, 16 Nov 2026 13:43:36 +0000",
-      "published_iso": "2026-11-16T13:43:36+00:00",
-      "source": "NME",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.067995+00:00"
-    },
-    {
-      "title": "Watch U2’s surprise opening performance to kick off 2026 Rock & Roll Hall of Fame induction ceremony",
-      "link": "https://www.nme.com/news/music/watch-u2-surprise-opening-performance-2026-rock-roll-hall-of-fame-ceremony-3976104",
-      "published": "Mon, 16 Nov 2026 13:43:40 +0000",
-      "published_iso": "2026-11-16T13:43:40+00:00",
-      "source": "NME",
-      "genres": [
-        "Emo",
-        "Rock"
-      ],
-      "artist": "Watch U2’s surprise opening performance to",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.067922+00:00"
-    },
-    {
-      "title": "Grammys 2027: Check out the full list of nominations here",
-      "link": "https://www.nme.com/news/music/grammys-2027-check-out-the-full-list-of-nominations-here-3976128",
-      "published": "Mon, 16 Nov 2026 16:54:56 +0000",
-      "published_iso": "2026-11-16T16:54:56+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:58.067839+00:00"
-    },
-    {
-      "title": "Grammy Nominations 2027: See The List",
-      "link": "https://stereogum.com/2518129/grammy-nominations-2027-see-the-list/news/",
-      "published": "Mon, 16 Nov 2026 12:53:21 +0000",
-      "published_iso": "2026-11-16T12:53:21+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600891+00:00"
-    },
-    {
-      "title": "The Alternative Number Ones: Fastball’s “The Way”",
-      "link": "https://stereogum.com/2517758/the-alternative-number-ones-fastballs-the-way/columns/the-alternative-number-ones/",
-      "published": "Mon, 16 Nov 2026 13:53:39 +0000",
-      "published_iso": "2026-11-16T13:53:39+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Alternative/Indie",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600857+00:00"
-    },
-    {
-      "title": "Album Of The Year Grammy Nominees 2027 Include Rosalía, Phoebe Bridgers, Taylor Swift",
-      "link": "https://stereogum.com/2518141/album-of-the-year-grammy-nominees-2027-include-rosalia-phoebe-bridgers-taylor-swift/news/",
-      "published": "Mon, 16 Nov 2026 13:58:39 +0000",
-      "published_iso": "2026-11-16T13:58:39+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600753+00:00"
-    },
-    {
-      "title": "Bob Dylan Meets The Pope In Cut-For-Time SNL Sketch",
-      "link": "https://stereogum.com/2518222/bob-dylan-meets-the-pope-in-cut-for-time-snl-sketch/news/",
-      "published": "Mon, 16 Nov 2026 14:36:10 +0000",
-      "published_iso": "2026-11-16T14:36:10+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Bob Dylan Meets The Pope In Cut",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600703+00:00"
-    },
-    {
-      "title": "Geese, Angine de Poitrine, & Tinashe Among First-Time Grammy Nominees",
-      "link": "https://stereogum.com/2518155/grammy-nominees-first-time/news/",
-      "published": "Mon, 16 Nov 2026 15:13:38 +0000",
-      "published_iso": "2026-11-16T15:13:38+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Geese, Angine de Poitrine, & Tinashe Among First",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600662+00:00"
-    },
-    {
-      "title": "heavensouls – “today i learned to fly again”",
-      "link": "https://stereogum.com/2518277/heavensouls-today-i-learned-to-fly-again/music/",
-      "published": "Mon, 16 Nov 2026 15:26:28 +0000",
-      "published_iso": "2026-11-16T15:26:28+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "R&B/Soul"
-      ],
-      "artist": "heavensouls",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600618+00:00"
-    },
-    {
-      "title": "9 Thoughts On The 2027 Grammy Nominations",
-      "link": "https://stereogum.com/2518235/9-thoughts-on-the-2027-grammy-nominations/columns/sounding-board/",
-      "published": "Mon, 16 Nov 2026 15:58:19 +0000",
-      "published_iso": "2026-11-16T15:58:19+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600575+00:00"
-    },
-    {
-      "title": "Snubbed By Grammys, John Summit Says He Will Never Submit Again: “It’s All A Fucking Joke”",
-      "link": "https://stereogum.com/2518305/snubbed-by-grammys-john-summit-says-he-will-never-submit-again-its-all-a-fucking-joke/news/",
-      "published": "Mon, 16 Nov 2026 16:37:03 +0000",
-      "published_iso": "2026-11-16T16:37:03+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600535+00:00"
-    },
-    {
-      "title": "Stephen Wilson Jr. Announces Double Album, Earns Frank Black His First Grammy Nomination, Covers Oasis At Rock Hall",
-      "link": "https://stereogum.com/2518295/stephen-wilson-jr-announces-double-album-earns-frank-black-his-first-grammy-nomination-covers-oasis-at-rock-hall/music/",
-      "published": "Mon, 16 Nov 2026 16:42:48 +0000",
-      "published_iso": "2026-11-16T16:42:48+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Rock"
-      ],
-      "artist": "Stephen Wilson Jr.",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600480+00:00"
-    },
-    {
-      "title": "bdrmm – “Amuse Yourself”",
-      "link": "https://stereogum.com/2518286/bdrmm-amuse-yourself/music/",
-      "published": "Mon, 16 Nov 2026 17:00:52 +0000",
-      "published_iso": "2026-11-16T17:00:52+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "bdrmm",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600428+00:00"
-    },
-    {
-      "title": "The Dutch Kills Announce New EP Going Dutch: Hear “We Both Can’t Be Wrong”",
-      "link": "https://stereogum.com/2518249/the-dutch-kills-announce-new-ep-going-dutch-hear-we-both-cant-be-wrong/music/",
-      "published": "Mon, 16 Nov 2026 17:29:39 +0000",
-      "published_iso": "2026-11-16T17:29:39+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "The Dutch Kills",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.600387+00:00"
-    },
-    {
-      "title": "Grammy Nominations 2027: See the Full List Here",
-      "link": "https://pitchfork.com/story/grammy-nominations-2027-see-the-full-list-here/",
-      "published": "Mon, 16 Nov 2026 12:45:22 +0000",
-      "published_iso": "2026-11-16T12:45:22+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.439311+00:00"
-    },
-    {
-      "title": "Tinashe, Slayyyter, Underscores Are Officially Grammy Nominees",
-      "link": "https://pitchfork.com/story/tinashe-slayyyter-underscores-are-officially-grammy-nominees/",
-      "published": "Mon, 16 Nov 2026 13:12:29 +0000",
-      "published_iso": "2026-11-16T13:12:29+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.439274+00:00"
-    },
-    {
-      "title": "Phoebe Bridgers, Charli XCX, Rosalía, and Geese Face Off for Best Alternative Album Grammy",
-      "link": "https://pitchfork.com/story/phoebe-bridgers-charli-xcx-rosalia-and-geese-face-off-for-best-alternative-album-grammy/",
-      "published": "Mon, 16 Nov 2026 13:35:22 +0000",
-      "published_iso": "2026-11-16T13:35:22+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Alternative/Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.439237+00:00"
-    },
-    {
-      "title": "Angine de Poitrine Nominated for Best New Artist at 2027 Grammys",
-      "link": "https://pitchfork.com/story/angine-de-poitrine-nominated-for-best-new-artist-at-2027-grammys/",
-      "published": "Mon, 16 Nov 2026 13:36:13 +0000",
-      "published_iso": "2026-11-16T13:36:13+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.439193+00:00"
-    },
-    {
-      "title": "Geese Earn First Grammy Nominations",
-      "link": "https://pitchfork.com/story/geese-earn-first-grammys-nominations/",
-      "published": "Mon, 16 Nov 2026 13:37:40 +0000",
-      "published_iso": "2026-11-16T13:37:40+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Alternative/Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.439151+00:00"
-    },
-    {
-      "title": "Kanye West’s Bully Up for Best Rap Album Grammy",
-      "link": "https://pitchfork.com/story/kanye-wests-bully-up-for-best-rap-album-grammy/",
-      "published": "Mon, 16 Nov 2026 13:54:54 +0000",
-      "published_iso": "2026-11-16T13:54:54+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Hip-Hop/Rap"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-16T17:32:57.439110+00:00"
     }
   ]
 }
