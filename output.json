@@ -1,6 +1,276 @@
 {
-  "last_run": "2026-12-26T14:35:12.196831+00:00",
+  "last_run": "2026-12-27T14:59:26.841928+00:00",
   "entries": [
+    {
+      "title": "Ode to the Ocean: Semba, Coladeira, Cumbia & Beyond with Janset",
+      "link": "https://www.youtube.com/watch?v=PctMOyGFLd8",
+      "published": "2026-12-27T10:57:36+00:00",
+      "published_iso": "2026-12-27T10:57:36+00:00",
+      "source": "MAJ",
+      "genres": [
+        "Jazz",
+        "Latin"
+      ],
+      "artist": "Ode to the Ocean",
+      "link_type": "music",
+      "preview": {
+        "type": "youtube",
+        "video_id": "PctMOyGFLd8"
+      },
+      "scanned_at": "2026-12-27T14:55:33.458044+00:00"
+    },
+    {
+      "title": "This Key West Festival Has Turned Red Dirt Music into a Destination",
+      "link": "https://www.rollingstone.com/music/music-features/2027-mile0-festival-lineup-preview-1235681680/",
+      "published": "Sat, 26 Dec 2026 14:30:00 +0000",
+      "published_iso": "2026-12-26T14:30:00+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:24.522430+00:00"
+    },
+    {
+      "title": "Charley Crockett Gifts New Song ‘Amarillo Slim’ on Christmas",
+      "link": "https://www.rollingstone.com/music/music-country/charley-crockett-new-song-amarillo-slim-christmas-1235683547/",
+      "published": "Sat, 26 Dec 2026 17:43:37 +0000",
+      "published_iso": "2026-12-26T17:43:37+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "Rock"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:24.522389+00:00"
+    },
+    {
+      "title": "Everything We Know About Lana Del Rey’s Tenth Album",
+      "link": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
+      "published": "Sat, 26 Dec 2026 19:45:55 +0000",
+      "published_iso": "2026-12-26T19:45:55+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "Folk/Americana"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:24.522351+00:00"
+    },
+    {
+      "title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
+      "link": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+      "published": "Sat, 26 Dec 2026 20:40:26 +0000",
+      "published_iso": "2026-12-26T20:40:26+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Doja Cat Surprise",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:24.522310+00:00"
+    },
+    {
+      "title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
+      "link": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+      "published": "Sun, 27 Dec 2026 12:33:54 +0000",
+      "published_iso": "2026-12-27T12:33:54+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Frank Ocean",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:24.522274+00:00"
+    },
+    {
+      "title": "Troubadour Jesse Ahern Wants Other Artists to Stand With the Working Class",
+      "link": "https://www.rollingstone.com/music/music-features/jesse-ahern-protest-songs-dropkick-murphys-1235682800/",
+      "published": "Sun, 27 Dec 2026 14:30:00 +0000",
+      "published_iso": "2026-12-27T14:30:00+00:00",
+      "source": "Rolling Stone",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:24.522229+00:00"
+    },
+    {
+      "title": "China Cancels Traveling Production of Hamilton",
+      "link": "https://consequence.net/2026/12/china-cancels-traveling-production-of-hamilton/",
+      "published": "Sat, 26 Dec 2026 17:32:11 +0000",
+      "published_iso": "2026-12-26T17:32:11+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:23.032033+00:00"
+    },
+    {
+      "title": "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material",
+      "link": "https://consequence.net/2026/12/doja-cat-girljunk-mixtape-unreleased-material/",
+      "published": "Sat, 26 Dec 2026 18:04:32 +0000",
+      "published_iso": "2026-12-26T18:04:32+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Doja Cat",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:23.031987+00:00"
+    },
+    {
+      "title": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
+      "link": "https://consequence.net/2026/12/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead/",
+      "published": "Sun, 27 Dec 2026 02:18:14 +0000",
+      "published_iso": "2026-12-27T02:18:14+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:23.031943+00:00"
+    },
+    {
+      "title": "Frank Ocean Releases First New Song in Five Years",
+      "link": "https://consequence.net/2026/12/frank-ocean-new-song-my-letter/",
+      "published": "Sun, 27 Dec 2026 14:10:20 +0000",
+      "published_iso": "2026-12-27T14:10:20+00:00",
+      "source": "Consequence",
+      "genres": [
+        "General"
+      ],
+      "artist": "Frank Ocean",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:23.031888+00:00"
+    },
+    {
+      "title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
+      "link": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+      "published": "Sun, 27 Dec 2026 08:27:26 +0000",
+      "published_iso": "2026-12-27T08:27:26+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Doja Cat surprise",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:22.825256+00:00"
+    },
+    {
+      "title": "Big Audio Dynamite and Dreadzone drummer Greg Roberts dies aged 70",
+      "link": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929",
+      "published": "Sun, 27 Dec 2026 09:28:49 +0000",
+      "published_iso": "2026-12-27T09:28:49+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:22.825183+00:00"
+    },
+    {
+      "title": "Lana Del Rey previews new song and teases New Year’s Eve announcement: “Can’t wait to show you everything”",
+      "link": "https://www.nme.com/news/music/lana-del-rey-new-song-teases-new-years-eve-announcement-3979933",
+      "published": "Sun, 27 Dec 2026 10:37:22 +0000",
+      "published_iso": "2026-12-27T10:37:22+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Lana Del Rey",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:22.825112+00:00"
+    },
+    {
+      "title": "Australia’s Beyond The Valley festival cancels first two days due to extreme heat and bushfire risk",
+      "link": "https://www.nme.com/news/music/australia-beyond-the-valley-festival-cancels-first-two-days-extreme-heat-bushfire-risk-3979937",
+      "published": "Sun, 27 Dec 2026 11:38:27 +0000",
+      "published_iso": "2026-12-27T11:38:27+00:00",
+      "source": "NME",
+      "genres": [
+        "General"
+      ],
+      "artist": "Unknown",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:22.825046+00:00"
+    },
+    {
+      "title": "Doja Cat Drops Surprise Mixtape GIRLJUNK",
+      "link": "https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/",
+      "published": "Sat, 26 Dec 2026 19:43:26 +0000",
+      "published_iso": "2026-12-26T19:43:26+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Doja Cat",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:22.530901+00:00"
+    },
+    {
+      "title": "Frank Ocean Shares First New Song In Six Years",
+      "link": "https://stereogum.com/2648229/frank-ocean-shares-first-new-song-in-six-years/music/",
+      "published": "Sun, 27 Dec 2026 12:38:56 +0000",
+      "published_iso": "2026-12-27T12:38:56+00:00",
+      "source": "Stereogum",
+      "genres": [
+        "Indie/Alternative"
+      ],
+      "artist": "Frank Ocean",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:22.530856+00:00"
+    },
+    {
+      "title": "Frank Ocean Debuts New Song",
+      "link": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
+      "published": "Sun, 27 Dec 2026 13:51:38 +0000",
+      "published_iso": "2026-12-27T13:51:38+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Frank Ocean",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:22.326686+00:00"
+    },
+    {
+      "title": "Doja Cat Releases Surprise Mixtape Girljunk",
+      "link": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk/",
+      "published": "Sun, 27 Dec 2026 14:39:56 +0000",
+      "published_iso": "2026-12-27T14:39:56+00:00",
+      "source": "Pitchfork",
+      "genres": [
+        "Indie/General"
+      ],
+      "artist": "Doja Cat",
+      "link_type": "article",
+      "preview": null,
+      "scanned_at": "2026-12-27T14:54:22.326652+00:00"
+    },
     {
       "title": "The Filler B-Side Behind 7,000 Songs | 25 Days of Samples",
       "link": "https://www.youtube.com/watch?v=49PgQsJUirg",
@@ -22263,20 +22533,6 @@
       "scanned_at": "2026-11-28T16:26:23.626515+00:00"
     },
     {
-      "title": "Mad Cool unveils huge first wave of artists for 2027",
-      "link": "https://diymag.com/news/mad-cool-by-zurich-festival-2027-lineup",
-      "published": "Fri, 27 Nov 2026 13:00:00 +0000",
-      "published_iso": "2026-11-27T13:00:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Indie"
-      ],
-      "artist": "Mad Cool",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-28T16:26:23.452536+00:00"
-    },
-    {
       "title": "Ticketmaster Launches Black Friday 2026 Sale",
       "link": "https://consequence.net/2026/11/ticketmaster-black-friday-2026-sale/",
       "published": "Fri, 27 Nov 2026 19:39:16 +0000",
@@ -22448,23 +22704,6 @@
       "scanned_at": "2026-11-27T17:45:48.316251+00:00"
     },
     {
-      "title": "Ben Gorham for Aimé Leon Dore / Timberland 2026",
-      "link": "https://www.youtube.com/watch?v=Pm8_ixFfMSk",
-      "published": "2026-11-27T13:07:43+00:00",
-      "published_iso": "2026-11-27T13:07:43+00:00",
-      "source": "Aimé Leon Dore",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "Pm8_ixFfMSk"
-      },
-      "scanned_at": "2026-11-27T17:45:03.174361+00:00"
-    },
-    {
       "title": "People, I hope you know the world is ending. – A Film by Noga Erez (Clean Version)",
       "link": "https://www.youtube.com/watch?v=KrZamOg3fBo",
       "published": "2026-11-27T16:47:06+00:00",
@@ -22480,141 +22719,6 @@
         "video_id": "KrZamOg3fBo"
       },
       "scanned_at": "2026-11-27T17:43:50.755470+00:00"
-    },
-    {
-      "title": "Discip - Hard Feelings",
-      "link": "https://www.youtube.com/watch?v=YU4pFZF5078",
-      "published": "2026-11-26T18:00:02+00:00",
-      "published_iso": "2026-11-26T18:00:02+00:00",
-      "source": "blanc",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Discip",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "YU4pFZF5078"
-      },
-      "scanned_at": "2026-11-27T17:43:23.472708+00:00"
-    },
-    {
-      "title": "Job De Jong - A Special Groove (Let's Groove) Ft. George Morel",
-      "link": "https://www.youtube.com/watch?v=StsOwnRsJgA",
-      "published": "2026-11-27T00:00:22+00:00",
-      "published_iso": "2026-11-27T00:00:22+00:00",
-      "source": "blanc",
-      "genres": [
-        "Electronic/Dance"
-      ],
-      "artist": "Job De Jong",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "StsOwnRsJgA"
-      },
-      "scanned_at": "2026-11-27T17:43:23.324148+00:00"
-    },
-    {
-      "title": "Isidor - Level 1 Tokyo",
-      "link": "https://www.youtube.com/watch?v=NTj7cI0nxKk",
-      "published": "2026-11-26T20:00:29+00:00",
-      "published_iso": "2026-11-26T20:00:29+00:00",
-      "source": "NewRetroWave",
-      "genres": [
-        "Punk"
-      ],
-      "artist": "Isidor",
-      "link_type": "music",
-      "preview": {
-        "type": "youtube",
-        "video_id": "NTj7cI0nxKk"
-      },
-      "scanned_at": "2026-11-27T17:42:47.632367+00:00"
-    },
-    {
-      "title": "Watch Wu-Tang Clan Perform ‘Triumph,’ ‘Bring Da Ruckus’ at NFL Thanksgiving Halftime Show",
-      "link": "https://www.rollingstone.com/music/music-news/wu-tang-clan-nfl-thanksgiving-game-halftime-show-1235664856/",
-      "published": "Thu, 26 Nov 2026 20:21:52 +0000",
-      "published_iso": "2026-11-26T20:21:52+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Hip-Hop/Rap"
-      ],
-      "artist": "Watch Wu",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:14.558041+00:00"
-    },
-    {
-      "title": "‘Hejira’ at 50: Beck, Cameron Crowe, Clairo, and More Honor Joni Mitchell’s 1976 Masterpiece",
-      "link": "https://www.rollingstone.com/music/music-features/joni-mitchell-hejira-anniversary-1235656052/",
-      "published": "Thu, 26 Nov 2026 20:23:59 +0000",
-      "published_iso": "2026-11-26T20:23:59+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:14.557998+00:00"
-    },
-    {
-      "title": "Watch Miranda Lambert Perform Medley of Her Hits at Dallas Cowboys Halftime Show",
-      "link": "https://www.rollingstone.com/music/music-country/miranda-lambert-dallas-cowboys-halftime-show-performance-1235664551/",
-      "published": "Fri, 27 Nov 2026 00:00:49 +0000",
-      "published_iso": "2026-11-27T00:00:49+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:14.557952+00:00"
-    },
-    {
-      "title": "Olivia Rodrigo Drops Official Version of Melancholy ‘Miss This Christmas’ on Amazon Music",
-      "link": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-miss-this-christmas-amazon-music-1235664984/",
-      "published": "Fri, 27 Nov 2026 05:02:00 +0000",
-      "published_iso": "2026-11-27T05:02:00+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Olivia Rodrigo",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:14.557906+00:00"
-    },
-    {
-      "title": "Watch Justin Timberlake Reluctantly Sing Backstreet Boys on ‘Fallon’: ‘This is Sacrilegious’",
-      "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-upcoming-doc-series-interview-fallon-1235665140/",
-      "published": "Fri, 27 Nov 2026 14:33:39 +0000",
-      "published_iso": "2026-11-27T14:33:39+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Pop"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:14.557870+00:00"
-    },
-    {
-      "title": "Watch ‘Sesame Street’ Pay Homage to Mariah Carey’s ‘All I Want for Christmas Is You’",
-      "link": "https://www.rollingstone.com/music/music-news/sesame-street-mariah-carey-christmas-song-homage-1235665152/",
-      "published": "Fri, 27 Nov 2026 14:57:04 +0000",
-      "published_iso": "2026-11-27T14:57:04+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:14.557824+00:00"
     },
     {
       "title": "Former Buzzcocks Drummer Phil Barker Dead at 65",
@@ -22674,104 +22778,6 @@
       "scanned_at": "2026-11-27T17:41:14.557646+00:00"
     },
     {
-      "title": "Get To Know… Spanish Horses",
-      "link": "https://diymag.com/interview/get-to-know-spanish-horses",
-      "published": "Fri, 27 Nov 2026 00:00:00 +0000",
-      "published_iso": "2026-11-27T00:00:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Folk/Americana"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:13.344946+00:00"
-    },
-    {
-      "title": "The Neu Bulletin (Slate, PUNCHBAG, 8485)",
-      "link": "https://diymag.com/feature/the-neu-bulletin-slate-punchbag-8485",
-      "published": "Fri, 27 Nov 2026 12:20:00 +0000",
-      "published_iso": "2026-11-27T12:20:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Indie"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:13.344903+00:00"
-    },
-    {
-      "title": "Hellfest Reveals Mammoth 2027 Lineup Featuring More than 300 Bands",
-      "link": "https://consequence.net/2026/11/hellfest-2027-lineup-featuring-more-than-300-bands/",
-      "published": "Fri, 27 Nov 2026 05:07:57 +0000",
-      "published_iso": "2026-11-27T05:07:57+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Hellfest",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.573365+00:00"
-    },
-    {
-      "title": "Ed Maverick on Making Music, Making Money, and Making it Matter With New Album Sin Agua Es Ruta Yerma",
-      "link": "https://consequence.net/2026/11/ed-maverick-sin-agua-es-ruta-yerma-interview/",
-      "published": "Fri, 27 Nov 2026 14:14:41 +0000",
-      "published_iso": "2026-11-27T14:14:41+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.573298+00:00"
-    },
-    {
-      "title": "Mad Cool Festival Reveals 2027 Lineup with The Strokes, Tame Impala & Faith No More",
-      "link": "https://consequence.net/2026/11/mad-cool-festival-2027-lineup-the-strokes-tame-impala-faith-no-more/",
-      "published": "Fri, 27 Nov 2026 14:15:26 +0000",
-      "published_iso": "2026-11-27T14:15:26+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "Mad Cool Festival",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.573235+00:00"
-    },
-    {
-      "title": "The Killers’ Dave Keuning Reveals He Survived a Life-Threatening Stroke",
-      "link": "https://consequence.net/2026/11/the-killers-dave-keuning-survived-life-threatening-stroke/",
-      "published": "Fri, 27 Nov 2026 14:45:50 +0000",
-      "published_iso": "2026-11-27T14:45:50+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "The Killers’ Dave Keuning",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.573181+00:00"
-    },
-    {
-      "title": "My Favorite Pocket E-Readers Are Down to $55 for Black Friday",
-      "link": "https://consequence.net/2026/11/black-friday-pocket-e-reader-deals-xteink-x3-x4-classic/",
-      "published": "Fri, 27 Nov 2026 14:56:52 +0000",
-      "published_iso": "2026-11-27T14:56:52+00:00",
-      "source": "Consequence",
-      "genres": [
-        "General"
-      ],
-      "artist": "My Favorite Pocket E",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.573109+00:00"
-    },
-    {
       "title": "The Criterion Collection Is 50% Off on Amazon for Black Friday",
       "link": "https://consequence.net/2026/11/criterion-collection-black-friday-amazon-sale/",
       "published": "Fri, 27 Nov 2026 15:21:57 +0000",
@@ -22799,91 +22805,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-11-27T17:41:11.572986+00:00"
-    },
-    {
-      "title": "Mad Cool 2027 line-up announced with The Strokes, The xx, Tame Impala, Faith No More, ENHYPEN and loads more",
-      "link": "https://www.nme.com/news/music/mad-cool-2027-line-up-announced-the-strokes-the-xx-tame-impala-faith-no-more-enhyphen-more-3977083",
-      "published": "Fri, 27 Nov 2026 09:57:14 +0000",
-      "published_iso": "2026-11-27T09:57:14+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Mad Cool 2027 line",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.261156+00:00"
-    },
-    {
-      "title": "Courtney Love pays tribute to Kurt Cobain’s ex-girlfriend and “unsung hero of Nirvana” Tracy Marander as she battles terminal cancer",
-      "link": "https://www.nme.com/news/music/courtney-love-pays-tribute-to-kurt-cobains-ex-girlfriend-and-unsung-hero-of-nirvana-tracy-marander-as-she-battles-terminal-cancer-3977093",
-      "published": "Fri, 27 Nov 2026 11:08:12 +0000",
-      "published_iso": "2026-11-27T11:08:12+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Courtney Love pays tribute to Kurt Cobain’s ex",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.261065+00:00"
-    },
-    {
-      "title": "Billy from ‘School Of Rock’ is a country musician now – and Jack Black is on his new EP",
-      "link": "https://www.nme.com/news/film/school-of-rock-brian-falduto-jack-black-reunion-gay-country-music-3977105",
-      "published": "Fri, 27 Nov 2026 11:57:23 +0000",
-      "published_iso": "2026-11-27T11:57:23+00:00",
-      "source": "NME",
-      "genres": [
-        "Country",
-        "Rock"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.260981+00:00"
-    },
-    {
-      "title": "Lana Del Rey shares Thanksgiving update on incoming new albums: “It feels meant to be – it makes me wonder where I would even go after this”",
-      "link": "https://www.nme.com/news/music/lana-del-rey-shares-thanksgiving-update-on-incoming-new-albums-it-feels-meant-to-be-it-makes-me-wonder-where-i-would-even-go-after-this-3977104",
-      "published": "Fri, 27 Nov 2026 11:58:34 +0000",
-      "published_iso": "2026-11-27T11:58:34+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Lana Del Rey",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.260911+00:00"
-    },
-    {
-      "title": "Echo & The Bunnymen and Happy Mondays announce joint 2027 UK ‘greatest hits’ tour",
-      "link": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-      "published": "Fri, 27 Nov 2026 12:30:21 +0000",
-      "published_iso": "2026-11-27T12:30:21+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Echo & The Bunnymen and Happy Mondays",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.260838+00:00"
-    },
-    {
-      "title": "Watch Cage The Elephant’s stripped-back cover of Fontaines D.C. and Rosalía’s ‘Where Is Gone?’",
-      "link": "https://www.nme.com/news/music/watch-cage-the-elephants-stripped-back-cover-of-fontaines-d-c-and-rosalias-where-is-gone-3977128",
-      "published": "Fri, 27 Nov 2026 14:49:09 +0000",
-      "published_iso": "2026-11-27T14:49:09+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Watch Cage The Elephant’s stripped-back",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:11.260773+00:00"
     },
     {
       "title": "The Killers’ Dave Keuning speaks out after surviving a life-threatening stroke",
@@ -22942,48 +22863,6 @@
       "scanned_at": "2026-11-27T17:41:11.171747+00:00"
     },
     {
-      "title": "Lana Del Rey Shares Thanksgiving Update On New Albums",
-      "link": "https://stereogum.com/2522030/lana-del-rey-shares-thanksgiving-update-on-new-albums/news/",
-      "published": "Thu, 26 Nov 2026 18:15:24 +0000",
-      "published_iso": "2026-11-26T18:15:24+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Lana Del Rey",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:10.921619+00:00"
-    },
-    {
-      "title": "Toronto Musician Michael Eckert Killed In Home Invasion",
-      "link": "https://stereogum.com/2522048/toronto-musician-michael-eckert-killed-in-home-invasion/news/",
-      "published": "Thu, 26 Nov 2026 19:46:48 +0000",
-      "published_iso": "2026-11-26T19:46:48+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:10.921577+00:00"
-    },
-    {
-      "title": "Ginuwine Releases Ridiculous Videogame About Stealing His Masters Back",
-      "link": "https://stereogum.com/2522078/ginuwine-releases-ridiculous-videogame-about-stealing-his-masters-back/news/",
-      "published": "Fri, 27 Nov 2026 14:50:04 +0000",
-      "published_iso": "2026-11-27T14:50:04+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Ginuwine",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:10.921524+00:00"
-    },
-    {
       "title": "Killers Guitarist Details Recovery From Major Stroke",
       "link": "https://stereogum.com/2522105/killers-guitarist-details-recovery-from-major-stroke/news/",
       "published": "Fri, 27 Nov 2026 17:24:30 +0000",
@@ -22996,34 +22875,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-11-27T17:41:10.921472+00:00"
-    },
-    {
-      "title": "PUP Compose New Music for Sample Pack Benefitting Kids in Toronto",
-      "link": "https://pitchfork.com/story/pup-compose-new-music-for-sample-pack-benefitting-kids-in-toronto/",
-      "published": "Thu, 26 Nov 2026 17:57:07 +0000",
-      "published_iso": "2026-11-26T17:57:07+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "PUP Compose New Music for",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:10.718458+00:00"
-    },
-    {
-      "title": "Watch Wu-Tang Clan Perform the 2026 NFL Thanksgiving Day Halftime Show",
-      "link": "https://pitchfork.com/story/watch-wu-tang-clan-perform-the-nfl-thanksgiving-day-halftime-show/",
-      "published": "Thu, 26 Nov 2026 20:19:29 +0000",
-      "published_iso": "2026-11-26T20:19:29+00:00",
-      "source": "Pitchfork",
-      "genres": [
-        "Indie/General"
-      ],
-      "artist": "Watch Wu",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-27T17:41:10.718420+00:00"
     },
     {
       "title": "Pz’ Recruits Don Toliver for New Song “Subliminals”",
@@ -23066,104 +22917,6 @@
       "link_type": "article",
       "preview": null,
       "scanned_at": "2026-11-27T17:41:10.718280+00:00"
-    },
-    {
-      "title": "Football Practice and Red Dirt Music: On the Field With Oklahoma Band Keyland",
-      "link": "https://www.rollingstone.com/music/music-features/keyland-oklahoma-football-bixby-1235664441/",
-      "published": "Thu, 26 Nov 2026 15:00:00 +0000",
-      "published_iso": "2026-11-26T15:00:00+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "General"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-26T17:55:29.395743+00:00"
-    },
-    {
-      "title": "Snoop Dogg Teams Up With Feid for Thanksgiving Single ‘Gracias x Todo’",
-      "link": "https://www.rollingstone.com/music/music-news/snoop-dogg-feid-gracias-x-todo-single-thanksgiving-1235664907/",
-      "published": "Thu, 26 Nov 2026 17:40:02 +0000",
-      "published_iso": "2026-11-26T17:40:02+00:00",
-      "source": "Rolling Stone",
-      "genres": [
-        "Latin"
-      ],
-      "artist": "Snoop Dogg",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-26T17:55:29.395671+00:00"
-    },
-    {
-      "title": "Priya Ragu: Home And Away",
-      "link": "https://diymag.com/interview/priya-ragu-madras-november-2026",
-      "published": "Thu, 26 Nov 2026 17:00:00 +0000",
-      "published_iso": "2026-11-26T17:00:00+00:00",
-      "source": "DIY Magazine",
-      "genres": [
-        "Ambient/Experimental"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-26T17:55:29.283619+00:00"
-    },
-    {
-      "title": "Substance released at Don Toliver Co-Op live show could be linked to jewellery thefts and robberies, police say",
-      "link": "https://www.nme.com/news/music/substance-at-don-toliver-coop-live-show-could-be-linked-to-jewellery-thefts-police-say-3977049",
-      "published": "Thu, 26 Nov 2026 16:28:10 +0000",
-      "published_iso": "2026-11-26T16:28:10+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "Substance released at Don Toliver Co",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-26T17:55:27.441592+00:00"
-    },
-    {
-      "title": "BBC Radio 1’s Big Weekend 2027 set to take place in Brighton",
-      "link": "https://www.nme.com/news/music/bbc-radio-1s-big-weekend-2027-set-to-take-place-in-brighton-3977061",
-      "published": "Thu, 26 Nov 2026 16:43:19 +0000",
-      "published_iso": "2026-11-26T16:43:19+00:00",
-      "source": "NME",
-      "genres": [
-        "General"
-      ],
-      "artist": "BBC Radio 1’s Big Weekend 2027",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-26T17:55:27.441485+00:00"
-    },
-    {
-      "title": "Macy Gray Is Releasing Her New Album In A Microdrama",
-      "link": "https://stereogum.com/2522004/macy-gray-is-releasing-her-new-album-in-a-microdrama/news/",
-      "published": "Thu, 26 Nov 2026 16:13:09 +0000",
-      "published_iso": "2026-11-26T16:13:09+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "Unknown",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-26T17:55:27.020545+00:00"
-    },
-    {
-      "title": "DVTR – “Queen Cong”",
-      "link": "https://stereogum.com/2522018/dvtr-queen-cong/music/",
-      "published": "Thu, 26 Nov 2026 17:24:22 +0000",
-      "published_iso": "2026-11-26T17:24:22+00:00",
-      "source": "Stereogum",
-      "genres": [
-        "Indie/Alternative"
-      ],
-      "artist": "DVTR",
-      "link_type": "article",
-      "preview": null,
-      "scanned_at": "2026-11-26T17:55:27.020473+00:00"
     }
   ]
 }
